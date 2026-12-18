@@ -43,14 +43,14 @@ jobs:
             # They are fetched when an area has none, or when the workflow is run by hand with refresh ticked.
             if [ ! -f "inputs/$AREA/dem.npz" ] || [ "${{ inputs.refresh }}" = "true" ]; then
               eval "$(python3 - "$FILE" <<'PY'
-            import json, math, sys
-            a = json.load(open(sys.argv[1])); s, w, n, e = a["south"], a["west"], a["north"], a["east"]
-            m = 0.02
-            tiles = [f"{'N' if la >= 0 else 'S'}{abs(la):02d}/{'N' if la >= 0 else 'S'}{abs(la):02d}{'E' if lo >= 0 else 'W'}{abs(lo):03d}"
-                     for la in range(math.floor(s - m), math.floor(n + m) + 1) for lo in range(math.floor(w - m), math.floor(e + m) + 1)]
-            print(f'DEM="{" ".join(tiles)}"')
-            print(f'BBOX="{s},{w},{n},{e}"')
-            PY
+          import json, math, sys
+          a = json.load(open(sys.argv[1])); s, w, n, e = a["south"], a["west"], a["north"], a["east"]
+          m = 0.02
+          tiles = [f"{'N' if la >= 0 else 'S'}{abs(la):02d}/{'N' if la >= 0 else 'S'}{abs(la):02d}{'E' if lo >= 0 else 'W'}{abs(lo):03d}"
+                   for la in range(math.floor(s - m), math.floor(n + m) + 1) for lo in range(math.floor(w - m), math.floor(e + m) + 1)]
+          print(f'DEM="{" ".join(tiles)}"')
+          print(f'BBOX="{s},{w},{n},{e}"')
+          PY
               )"
               mkdir -p "/tmp/dem-$AREA"
               # Elevation: SRTM tiles from the Terrain Tiles open data set on AWS.
