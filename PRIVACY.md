@@ -15,7 +15,7 @@ If you create an account, Pisteur keeps the following so it's there on any phone
 - **Gear, planner settings and saved plans** that you enter.
 - **Crew**: if you join a crew, your name and skiing level are shown to the people in it. Your position is shared with them only while "Share where I am" is on. A plan is shared only if you choose to share it. Crew positions and shared plans are held in memory for up to 12 hours and are not written to disk.
 
-This is stored on the phone and on a private server run by the developer. It is not sold, not used for advertising, and not shared with anyone else. The app contains no advertising or analytics software.
+This is stored on the phone and on Pisteur's own service, which the developer runs on Cloudflare. It is not sold, not used for advertising, and not shared with anyone else. The app contains no advertising or analytics software.
 
 ## Location
 
