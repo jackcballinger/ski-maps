@@ -13,14 +13,17 @@ detailed one as a download, fetched from this repository's `maps` release:
 
 - `areas/<id>.json`: an area's name, its box, and the size of the app's map of it. The tiles are
   drawn in those same map coordinates, so the two must match the app's `meta.json` for the area.
-- `tools/basemap_inputs.py`: cuts the raw elevation and OpenStreetMap data down to the area.
+- `inputs/<id>/`: the elevation grid and the OpenStreetMap features for the area, cut down to
+  what the drawing needs. Kept here so a rebuild doesn't depend on anyone else's server.
+- `tools/basemap_inputs.py`: makes those from the raw elevation and OpenStreetMap data.
 - `tools/build_basemap.py`: draws the tiles, four levels from the whole area down to about 3.5 m a pixel.
 - `.github/workflows/build.yml`: fetches the data, draws every area and publishes the result.
 
 ## Building
 
 Run the **Build maps** workflow (Actions tab), or push a change to `areas/` or `tools/`. To add an
-area, add its file to `areas/` (copied from the app's `meta.json`) and run the workflow.
+area, add its file to `areas/` (copied from the app's `meta.json`) and run the workflow: it
+fetches the inputs for an area that has none. Tick "refresh" to fetch them all again.
 
 ## Where the data comes from
 

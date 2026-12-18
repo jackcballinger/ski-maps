@@ -4,6 +4,11 @@ name: Build maps
 # where the Ski app downloads them from.
 on:
   workflow_dispatch:
+    inputs:
+      refresh:
+        description: Fetch elevation and OpenStreetMap data afresh
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["areas/**", "tools/**", ".github/workflows/build.yml"]
@@ -34,33 +39,37 @@ jobs:
           echo '{}' > /tmp/packs/index.json
           for FILE in areas/*.json; do
             AREA="$(basename "$FILE" .json)"
-            eval "$(python3 - "$FILE" <<'PY'
-          import json, math, sys
-          a = json.load(open(sys.argv[1])); s, w, n, e = a["south"], a["west"], a["north"], a["east"]
-          m = 0.02
-          tiles = [f"{'N' if la >= 0 else 'S'}{abs(la):02d}/{'N' if la >= 0 else 'S'}{abs(la):02d}{'E' if lo >= 0 else 'W'}{abs(lo):03d}"
-                   for la in range(math.floor(s - m), math.floor(n + m) + 1) for lo in range(math.floor(w - m), math.floor(e + m) + 1)]
-          print(f'DEM="{" ".join(tiles)}"')
-          print(f'BBOX="{s},{w},{n},{e}"')
-          PY
-            )"
-            mkdir -p "/tmp/dem-$AREA"
-            # Elevation: SRTM tiles from the Terrain Tiles open data set on AWS.
-            for t in $DEM; do
-              curl -fsSL --retry 3 "https://s3.amazonaws.com/elevation-tiles-prod/skadi/$t.hgt.gz" | gunzip > "/tmp/dem-$AREA/$(basename "$t").hgt"
-            done
-            # The ground: OpenStreetMap, through Overpass. One mirror often says no; try the next.
-            Q="[out:json][timeout:240][maxsize:536870912];(way[\"natural\"~\"^(wood|glacier|water|scree|bare_rock)$\"]($BBOX);relation[\"natural\"~\"^(wood|glacier|water)$\"]($BBOX);way[\"landuse\"=\"forest\"]($BBOX);relation[\"landuse\"=\"forest\"]($BBOX);way[\"waterway\"~\"^(river|stream)$\"]($BBOX);way[\"building\"]($BBOX);way[\"highway\"~\"^(motorway|trunk|primary|secondary|tertiary|unclassified|residential)$\"]($BBOX);way[\"railway\"~\"^(rail|narrow_gauge|funicular)$\"]($BBOX);node[\"natural\"~\"^(peak|saddle)$\"][\"name\"]($BBOX););out geom;"
-            ok=""
-            for host in https://overpass-api.de/api/interpreter https://overpass.kumi.systems/api/interpreter https://overpass.private.coffee/api/interpreter; do
-              if curl -fsS --retry 2 --max-time 400 -A "ski-maps builder (github.com/${{ github.repository }})" --data-urlencode "data=$Q" "$host" -o "/tmp/osm-$AREA.json" && python3 -c "import json,sys; d=json.load(open(sys.argv[1])); assert d.get('elements'), 'empty'" "/tmp/osm-$AREA.json"; then ok=1; break; fi
-              echo "::warning::$host did not answer for $AREA"
-              head -c 300 "/tmp/osm-$AREA.json" 2>/dev/null || true
-              sleep 20
-            done
-            [ -n "$ok" ] || { echo "::error::No Overpass mirror answered for $AREA"; exit 1; }
-            python3 tools/basemap_inputs.py "$AREA" --dem "/tmp/dem-$AREA" --osm "/tmp/osm-$AREA.json" --out "/tmp/in-$AREA"
-            python3 tools/build_basemap.py "$AREA" --inputs "/tmp/in-$AREA" --out "/tmp/map-$AREA" --version "$VERSION"
+            # The cut-down inputs are kept in inputs/, so a rebuild doesn't lean on other people's servers.
+            # They are fetched when an area has none, or when the workflow is run by hand with refresh ticked.
+            if [ ! -f "inputs/$AREA/dem.npz" ] || [ "${{ inputs.refresh }}" = "true" ]; then
+              eval "$(python3 - "$FILE" <<'PY'
+            import json, math, sys
+            a = json.load(open(sys.argv[1])); s, w, n, e = a["south"], a["west"], a["north"], a["east"]
+            m = 0.02
+            tiles = [f"{'N' if la >= 0 else 'S'}{abs(la):02d}/{'N' if la >= 0 else 'S'}{abs(la):02d}{'E' if lo >= 0 else 'W'}{abs(lo):03d}"
+                     for la in range(math.floor(s - m), math.floor(n + m) + 1) for lo in range(math.floor(w - m), math.floor(e + m) + 1)]
+            print(f'DEM="{" ".join(tiles)}"')
+            print(f'BBOX="{s},{w},{n},{e}"')
+            PY
+              )"
+              mkdir -p "/tmp/dem-$AREA"
+              # Elevation: SRTM tiles from the Terrain Tiles open data set on AWS.
+              for t in $DEM; do
+                curl -fsSL --retry 3 "https://s3.amazonaws.com/elevation-tiles-prod/skadi/$t.hgt.gz" | gunzip > "/tmp/dem-$AREA/$(basename "$t").hgt"
+              done
+              # The ground: OpenStreetMap, through Overpass. One mirror often says no; try the next.
+              Q="[out:json][timeout:240][maxsize:536870912];(way[\"natural\"~\"^(wood|glacier|water|scree|bare_rock)$\"]($BBOX);relation[\"natural\"~\"^(wood|glacier|water)$\"]($BBOX);way[\"landuse\"=\"forest\"]($BBOX);relation[\"landuse\"=\"forest\"]($BBOX);way[\"waterway\"~\"^(river|stream)$\"]($BBOX);way[\"building\"]($BBOX);way[\"highway\"~\"^(motorway|trunk|primary|secondary|tertiary|unclassified|residential)$\"]($BBOX);way[\"railway\"~\"^(rail|narrow_gauge|funicular)$\"]($BBOX);node[\"natural\"~\"^(peak|saddle)$\"][\"name\"]($BBOX););out geom;"
+              ok=""
+              for round in 1 2 3 4; do for host in https://overpass-api.de/api/interpreter https://overpass.kumi.systems/api/interpreter https://overpass.private.coffee/api/interpreter; do
+                if curl -fsS --retry 2 --max-time 400 -A "ski-maps builder (github.com/${{ github.repository }})" --data-urlencode "data=$Q" "$host" -o "/tmp/osm-$AREA.json" && python3 -c "import json,sys; d=json.load(open(sys.argv[1])); assert d.get('elements'), 'empty'" "/tmp/osm-$AREA.json"; then ok=1; break 2; fi
+                echo "::warning::$host did not answer for $AREA"
+                head -c 300 "/tmp/osm-$AREA.json" 2>/dev/null || true
+                sleep 30
+              done; done
+              [ -n "$ok" ] || { echo "::error::No Overpass mirror answered for $AREA"; exit 1; }
+              python3 tools/basemap_inputs.py "$AREA" --dem "/tmp/dem-$AREA" --osm "/tmp/osm-$AREA.json" --out "inputs/$AREA"
+            fi
+            python3 tools/build_basemap.py "$AREA" --inputs "inputs/$AREA" --out "/tmp/map-$AREA" --version "$VERSION"
             # Stored, not squeezed: the tiles are JPEGs already.
             (cd "/tmp/map-$AREA" && zip -q -r -0 "/tmp/packs/$AREA.zip" .)
             python3 - "$AREA" "$FILE" "$VERSION" <<'PY'
@@ -82,3 +91,8 @@ jobs:
           set -euo pipefail
           gh release view maps >/dev/null 2>&1 || gh release create maps --title "Maps" --notes "The detailed maps the Ski app downloads. Rebuilt by the Build maps workflow. Map data © OpenStreetMap contributors (ODbL); elevation SRTM, NASA."
           gh release upload maps /tmp/packs/*.zip /tmp/packs/index.json --clobber
+          # Keep any inputs that were fetched this time.
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add inputs
+          git diff --cached --quiet || { git commit -q -m "Inputs fetched by the build" && git push; }
