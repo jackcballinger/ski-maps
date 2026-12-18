@@ -17,6 +17,8 @@ detailed one as a download, fetched from this repository's `maps` release:
   what the drawing needs. Kept here so a rebuild doesn't depend on anyone else's server.
 - `tools/basemap_inputs.py`: makes those from the raw elevation and OpenStreetMap data.
 - `tools/build_basemap.py`: draws the tiles, four levels from the whole area down to about 3.5 m a pixel.
+  Closer than that a picture only blurs, so it also writes `shapes.bin` (the same ground as points, for the
+  app to draw sharp at any zoom) and `shade/` (the relief shading on its own, to lay over them).
 - `.github/workflows/build.yml`: fetches the data, draws every area and publishes the result.
 
 ## Building

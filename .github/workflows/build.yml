@@ -28,7 +28,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q numpy opencv-python-headless cairocffi
+      - run: pip install -q numpy opencv-python-headless cairocffi contourpy
 
       - name: Fetch, draw and pack each area
         shell: bash
@@ -70,8 +70,8 @@ jobs:
               python3 tools/basemap_inputs.py "$AREA" --dem "/tmp/dem-$AREA" --osm "/tmp/osm-$AREA.json" --out "inputs/$AREA"
             fi
             python3 tools/build_basemap.py "$AREA" --inputs "inputs/$AREA" --out "/tmp/map-$AREA" --version "$VERSION"
-            # Stored, not squeezed: the tiles are JPEGs already.
-            (cd "/tmp/map-$AREA" && zip -q -r -0 "/tmp/packs/$AREA.zip" .)
+            # Stored, not squeezed: the tiles are JPEGs already. The shapes are the exception, and squeeze well.
+            (cd "/tmp/map-$AREA" && zip -q -r -0 "/tmp/packs/$AREA.zip" . -x shapes.bin && zip -q -9 "/tmp/packs/$AREA.zip" shapes.bin)
             python3 - "$AREA" "$FILE" "$VERSION" <<'PY'
           import json, os, sys
           area, file, version = sys.argv[1:4]
