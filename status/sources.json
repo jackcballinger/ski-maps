@@ -439,5 +439,116 @@
  "liftie/palisades": {
   "liftie": "palisades",
   "area": "palisades-tahoe"
+ },
+ "pisteur/are": {
+  "reader": "skistar",
+  "pages": [
+   "https://www.skistar.com/en/ski-destinations/are/winter-in-are/weather-and-slopes/are-by/SimpleView/",
+   "https://www.skistar.com/en/ski-destinations/are/winter-in-are/weather-and-slopes/are-bjornen/SimpleView/",
+   "https://www.skistar.com/en/ski-destinations/are/winter-in-are/weather-and-slopes/are-hogzon/SimpleView/",
+   "https://www.skistar.com/en/ski-destinations/are/winter-in-are/weather-and-slopes/duved/SimpleView/"
+  ],
+  "zone": "Europe/Stockholm",
+  "coded": true,
+  "area": "are"
+ },
+ "pisteur/trysil": {
+  "reader": "skistar",
+  "pages": [
+   "https://www.skistar.com/en/ski-destinations/trysil/winter-in-trysil/weather-and-slopes/turistsentret/SimpleView/",
+   "https://www.skistar.com/en/ski-destinations/trysil/winter-in-trysil/weather-and-slopes/hogegga/SimpleView/",
+   "https://www.skistar.com/en/ski-destinations/trysil/winter-in-trysil/weather-and-slopes/hoyfjellssentretfagerasen/SimpleView/",
+   "https://www.skistar.com/en/ski-destinations/trysil/winter-in-trysil/weather-and-slopes/skihytta/SimpleView/"
+  ],
+  "zone": "Europe/Oslo",
+  "area": "trysil"
+ },
+ "pisteur/ruka": {
+  "reader": "ruka",
+  "api": "https://www.ruka.fi/en/api/slopes_and_lifts?routes=&lifts=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23&season=winter",
+  "area": "ruka"
+ },
+ "pisteur/hakuba-valley": {
+  "reader": "hakuba-valley",
+  "page": "https://www.hakubavalley.com/en/weather_en/",
+  "resorts": [
+   "ABLE Hakuba GORYU",
+   "Hakuba47 Mountain Resort",
+   "Hakuba Happo-One Snow Resort",
+   "Hakuba Iwatake Snow Field",
+   "Tsugaike Mountain Resort"
+  ],
+  "area": "hakuba-valley"
+ },
+ "pisteur/pal-arinsal": {
+  "reader": "grandvalira-resorts",
+  "page": "https://www.palarinsal.com/en/resort/snow-report",
+  "area": "pal-arinsal"
+ },
+ "pisteur/ordino-arcalis": {
+  "reader": "grandvalira-resorts",
+  "page": "https://www.ordinoarcalis.com/en/resort/open-slopes",
+  "area": "ordino-arcalis"
+ },
+ "pisteur/bormio": {
+  "reader": "bormio",
+  "page": "https://www.bormioski.eu/info-impianti-e-piste/",
+  "panels": [
+   "Bormio"
+  ],
+  "area": "bormio"
+ },
+ "pisteur/civetta": {
+  "reader": "skicivetta",
+  "page": "https://skicivetta.com/it/live/impianti-e-piste",
+  "area": "civetta"
+ },
+ "liftie/beavercreek": {
+  "liftie": "beavercreek",
+  "area": "beaver-creek"
+ },
+ "liftie/keystone": {
+  "liftie": "keystone",
+  "area": "keystone"
+ },
+ "liftie/steamboat": {
+  "liftie": "steamboat",
+  "area": "steamboat"
+ },
+ "liftie/telluride": {
+  "liftie": "telluride",
+  "area": "telluride"
+ },
+ "liftie/heavenly": {
+  "liftie": "heavenly",
+  "area": "heavenly"
+ },
+ "liftie/stowe": {
+  "liftie": "stowe",
+  "area": "stowe"
+ },
+ "liftie/tremblant": {
+  "liftie": "tremblant",
+  "area": "mont-tremblant"
+ },
+ "liftie/madonna-di-campiglio": {
+  "liftie": "madonna-di-campiglio",
+  "area": "madonna-di-campiglio"
+ },
+ "liftie/pinzolo": {
+  "liftie": "pinzolo",
+  "area": "madonna-di-campiglio"
+ },
+ "liftie/folgarida-marilleva": {
+  "liftie": "folgarida-marilleva",
+  "area": "madonna-di-campiglio"
+ },
+ "liftie/monterosa": {
+  "liftie": "monterosa",
+  "area": "monterosa-ski"
+ },
+ "liftie/niseko": {
+  "liftie": "niseko",
+  "area": "niseko-united"
  }
 }
