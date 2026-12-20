@@ -39,7 +39,7 @@ const CASES = [
   ['mountains-ch', fixture('mountains-ch.html'), 24, 22, { name: 'Corviglia – Piz Nair', status: 'open', lift_type: null, opening_time: '08:45', closing_time: '16:30' }],
   ['corvatsch-diavolezza', fixture('corvatsch-diavolezza.html'), 18, 11, { name: 'Surlej-Murtèl', status: 'open', lift_type: 'LSB', opening_time: null, closing_time: null }],
   ['engelberg', fixture('engelberg.html'), 37, 30, { name: 'Jochstock Xpress', status: 'open', lift_type: 'chair_lift', opening_time: null, closing_time: null }],
-  ['livigno', fixture('livigno.html'), 31, 25, { name: 'Mottolino', status: 'open', lift_type: 'gondola', opening_time: null, closing_time: null }],
+  ['livigno', fixture('livigno.html'), 32, 26, { name: 'Federia (14)', status: 'open', lift_type: 'chair_lift', opening_time: null, closing_time: null }],
   ['jungfrau', json('jungfrau.json'), 62, 51, { name: 'Eigernordwand', status: 'open', lift_type: 'chair_lift', opening_time: '08:30', closing_time: '16:00' }],
 ];
 

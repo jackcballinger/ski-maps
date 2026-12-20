@@ -295,7 +295,16 @@
  "pisteur/livigno": {
   "reader": "livigno",
   "page": "https://www.skipasslivigno.com/en/lifts-and-slopes/",
-  "area": "livigno"
+  "area": "livigno",
+  "aliases": {
+   "Altavista (16)": "Alta Vista (16)",
+   "Del Sole (21)": "Sciovia del Sole (21)",
+   "Doss 18 (18)": "Doss (18)",
+   "Livigno Centro Tagliede (25)": "Livigno-Tagliede (25)",
+   "Mottolino (3)": "Mottolino Gondola (3)",
+   "Planon (2)": "Planon Skilift (2)",
+   "Valfin Monte Neve (4)": "Valfin Monte della Neve (4)"
+  }
  },
  "liftie/skiwelt": {
   "liftie": "skiwelt",
