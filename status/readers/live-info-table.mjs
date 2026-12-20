@@ -37,10 +37,12 @@ export default async function read({ site, region, lang = 'en', zone = 'Europe/V
     const hours = cell(row, 'uptime').match(/(\d{2}:\d{2})\s*-\s*(\d{2}:\d{2})/);
     // A lift given no hours is taken to keep a usual skiing day.
     const [opens, closes] = hours ? [minutes(hours[1]), minutes(hours[2])] : [8 * 60 + 30, 16 * 60 + 30];
+    // A closing time before the opening time is after midnight (Bergbahn Lech-Oberlech, 07:00 to 01:00).
+    const overnight = closes < opens;
     let state = status;
     if (status === 'open') {
-      if (now < opens) state = 'scheduled';
-      else if (now >= closes) state = 'closed';
+      if (overnight ? (now >= closes && now < opens) : now >= closes) state = 'closed';
+      else if (now < opens && !(overnight && now < closes)) state = 'scheduled';
     }
     lifts.push({ name, status: state, lift_type: cell(row, 'type') || null, opening_time: hours?.[1] ?? null, closing_time: hours?.[2] ?? null });
   }
