@@ -74,3 +74,13 @@ export function unique(lifts) {
   for (const l of lifts) { const k = l.name.toLowerCase(); const known = by.get(k); if (!known || rank[l.status] < rank[known.status]) by.set(k, l); }
   return [...by.values()];
 }
+
+/**
+ * Lifts the resort's page names differently from the map (OpenStreetMap), renamed as sources.json's
+ * "aliases" say: { "page name": "map name" }, or a list of names for a lift the map draws in sections
+ * ("Silvrettabahn": ["Silvrettabahn I", "Silvrettabahn II"]), each then given the lift's state.
+ */
+export function aliased(lifts, aliases) {
+  if (!aliases) return lifts;
+  return lifts.flatMap(l => [].concat(aliases[l.name] ?? l.name).map(name => ({ ...l, name })));
+}

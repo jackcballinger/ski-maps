@@ -1,5 +1,5 @@
 {
- "_about": "The resorts whose lift status the runner fetches, by the slug the app knows them by (an area's feeds in tools/areas.json of the app). liftie: the Liftie reader to use; reader: one of ours in status/readers.",
+ "_about": "The resorts whose lift status the runner fetches, by the slug the app knows them by (an area's feeds in tools/areas.json of the app). liftie: the Liftie reader to use; reader: one of ours in status/readers. aliases: lifts the page names differently from the map, { \"page name\": \"map name\" or [section names] }.",
  "pisteur/ski-arlberg": {
   "reader": "live-info-table",
   "site": "https://www.skiarlberg.at",
@@ -78,6 +78,236 @@
   ],
   "area": "zermatt-cervinia"
  },
+ "pisteur/ischgl-samnaun": {
+  "reader": "ischgl",
+  "page": "https://www.ischgl.com/en/winter/silvretta-arena/open-facilities",
+  "area": "ischgl-samnaun",
+  "aliases": {
+   "Silvrettabahn": [
+    "Silvrettabahn I",
+    "Silvrettabahn II"
+   ],
+   "Fimbabahn": [
+    "Fimbabahn I",
+    "Fimbabahn II"
+   ],
+   "Double-decker aerial tramway": "Twinliner",
+   "Luftseilbahn": "Luftseilbahn Samnaun",
+   "Milolift (Übungslift)": "Milolift",
+   "Alp Trider Sattelbahn": "Alp Trida Sattelbahn",
+   "Förderband Musella 1": "Förderband Musella",
+   "Förderband Musella 2": "Förderband Musella"
+  }
+ },
+ "pisteur/soelden": {
+  "reader": "oetztal",
+  "page": "https://www.soelden.com/en/live-information/status?card=lifts",
+  "area": "soelden",
+  "aliases": {
+   "Gaislachkogl I": "Gaislachkoglbahn I",
+   "Gaislachkogl II": "Gaislachkoglbahn II",
+   "Hochsölden-Rotkogl": [
+    "Rotkogl I",
+    "Rotkogl II"
+   ],
+   "Langegg": "Langeggbahn",
+   "Minilift Tiefenbach": "Mini Tiefenbach",
+   "Rosskirpl": "Roßkirplbahn",
+   "Seiterjoechl": "Seiterjöchl",
+   "Tiefenbach": "Tiefenbachbahn"
+  }
+ },
+ "pisteur/obergurgl-hochgurgl": {
+  "reader": "oetztal",
+  "page": "https://www.obergurgl.com/en/live-information/status?card=lifts",
+  "area": "obergurgl-hochgurgl",
+  "aliases": {
+   "Bruggenbodenbahn": "Bruggenbodenlift",
+   "Hochgurgl I": "Hochgurglbahn I",
+   "Hochgurgl II": "Hochgurglbahn II",
+   "Plattachbahn": "Plattachbahn I",
+   "Rosskarbahn I": "Roßkarbahn",
+   "Rosskarbahn II": "Roßkarbahn",
+   "Top - Wurmkogl I": "Top Wurmkoglbahn I",
+   "TOP - Wurmkogl II": "Top Wurmkoglbahn II",
+   "Topexpress Gurgl": "Top-Express Obergurgl-Hochgurgl",
+   "Vorder Wurmkogllift II": "Vorderer Wurmkogllift II"
+  }
+ },
+ "pisteur/stubai-glacier": {
+  "reader": "webx-feratel",
+  "page": "https://www.stubaier-gletscher.com/stubai-live/geoeffnete-anlagen/",
+  "area": "stubai-glacier",
+  "aliases": {
+   "3S Eisgrat I": "Eisgratbahn 1",
+   "3S Eisgrat II": "Eisgratbahn 2",
+   "Daunferner I": "Schlepplift Daunferner I",
+   "Daunferner II": "Schlepplift Daunferner II",
+   "Daunjoch": "4er Sesselbahn Daunjoch",
+   "Daunscharte": "Schlepplift Daunscharte",
+   "Eisjoch": "6er Sesselbahn Eisjoch",
+   "Fernau": "6er Sesselbahn Fernau",
+   "Fernau SL": "Schlepplift Fernau",
+   "Gamsgarten I": "Gamsgartenbahn I",
+   "Gamsgarten II": "Gamsgarten 2",
+   "Murmele": "6er Sessellift Murmelebahn",
+   "Pfaffengrat": "Doppelsesselbahn Pfaffengrat",
+   "Rotadl": "8er Sesselbahn Rotadl",
+   "Schaufeljoch": "Schaufeljochbahn",
+   "Wildspitz": "Doppelsesselbahn Wildspitz"
+  }
+ },
+ "pisteur/kitzsteinhorn": {
+  "reader": "kitzsteinhorn",
+  "page": "https://www.kitzsteinhorn.at/de/winter/informationen/pistenplan-oeffnungszeiten",
+  "area": "zell-am-see-kaprun",
+  "aliases": {
+   "Gletscherjet 1": "Gletscherjet I",
+   "Gletscherjet 2": "Gletscherjet II",
+   "3K K-onnection": "3K K-onnection Kaprun Kitzsteinhorn",
+   "Gletschershuttle": "Gletscher Shuttle",
+   "Kitzlift 1": "Kitzlift I",
+   "Kitzlift 2": "Kitzlift II",
+   "Lechnerberglifte": [
+    "Lechnerberg 1a",
+    "Lechnerberg 1b",
+    "Lechnerberg 2"
+   ],
+   "Magnetköpfllift": "Magnetköpflift",
+   "Maisilifte": [
+    "Maisilift I",
+    "Maisilift II"
+   ],
+   "Schneehasenlift": "Schneehasen-Lift",
+   "Sonnenkarbahn 1": "Sonnenkarbahn I"
+  }
+ },
+ "pisteur/schmitten": {
+  "reader": "schmitten",
+  "page": "https://www.schmitten.at/de/Winter-Bergerlebnis/Skifahren/Geoeffnete-Anlagen-und-Pisten",
+  "area": "zell-am-see-kaprun",
+  "aliases": {
+   "Kettingbahn": "Kettingalmbahn",
+   "Schmidolins Drachentunnel": "Schidolins Drachentunnel",
+   "zellamseeXpress Sektion I": "zellamseeXpress I",
+   "zellamseeXpress Sektion II": "zellamseeXpress II"
+  }
+ },
+ "pisteur/ski-gastein": {
+  "reader": "gastein",
+  "page": "https://www.skigastein.com/lifte-pisten-winter/",
+  "area": "ski-gastein",
+  "aliases": {
+   "10ner Kabinenbahn Kieserl I": "10er Kieserlbahn I",
+   "10ner Kabinenbahn Kieserl II": "10er Kieserlbahn II",
+   "6er Sesselbahn Kreuzkogel": "6er Kreuzkogelbahn",
+   "Buchebenlift": "Bucheben",
+   "Graukogelbahn I": "Graukogel I",
+   "Graukogelbahn II": "Graukogel II",
+   "Harbach": "6er Harbachbahn",
+   "Hohe Scharte Bahn": "Hohe Scharte",
+   "Jungeralm": "Jungeralmbahn",
+   "Kühageralm": "Kühhageralm",
+   "Panoramabahn I": "6er Panoramabahn Großarltal I",
+   "Panoramabahn II": "6er Panoramabahn Großarltal II",
+   "Sendleiten": "Sendleitenbahn",
+   "Tellerlift Rauchleiten": "Übungslift Rauchleit'n",
+   "Übungslift Fischbacherwiese": "Tellerlift Fischbacherwiese"
+  }
+ },
+ "pisteur/saas-fee": {
+  "reader": "saas-fee",
+  "page": "https://www.saas-fee.ch/en/open-lifts/all",
+  "area": "saas-fee",
+  "aliases": {
+   "Allalin 2": "Mittelallalin 2",
+   "Allalin 3": "Mittelallalin 3",
+   "Allalin 4/5": "Mittelallalin 4",
+   "Allalin 5": "Mittelallalin 5",
+   "Bodu (Saas-Balen)": "Bodu",
+   "Kreuzboden - Hohsaas": "Gondelbahn Kreuzboden - Hohsaas",
+   "Saas-Grund - Kreuzboden": "Gondelbahn Saas-Grund - Kreuzboden",
+   "Metro Alpin": "Metro Alpin, Métro alpin",
+   "Plattjen (nur Fussgänger)": "Plattjen",
+   "Spielboden": "Spielbodenbahn",
+   "Spielboden 2. Sektion": "Spielbodenbahm",
+   "Ziebel (village lift)": "Ziebel"
+  }
+ },
+ "pisteur/corviglia": {
+  "reader": "mountains-ch",
+  "page": "https://www.mountains.ch/en/facilities",
+  "area": "st-moritz",
+  "aliases": {
+   "Alp Giop – Munt da San Murezzan": "Alp Giop",
+   "Sass Runzöl": "Saas Runzöl",
+   "St.Moritz Bad – Signal": "Signalbahn",
+   "St.Moritz Dorf – Chantarella": "St.Moritz-Chantarella"
+  }
+ },
+ "pisteur/corvatsch-diavolezza": {
+  "reader": "corvatsch-diavolezza",
+  "page": "https://www.corvatsch-diavolezza.ch/en/current-news/facilities-and-slopes",
+  "area": "st-moritz",
+  "aliases": {
+   "Lagalb": "Lagalp, Luftseilbahn Lagalb",
+   "Mandra": "Mandras",
+   "Sils-Furtschellas": "Sils-Furtschellas, Segl-Furtschellas"
+  }
+ },
+ "pisteur/jungfrau": {
+  "reader": "jungfrau",
+  "api": "https://www.jungfrau.ch/api/live-data/resort?locale=en",
+  "area": "jungfrau",
+  "aliases": {
+   "Grindelwald Grund – Männlichen": "Männlichenbahn",
+   "Wengen – Männlichen": "Wengen LWM",
+   "Männlichen": "Sesselbahn Männlichen",
+   "Figeler": "Figeller",
+   "Grindelwald – Bort": "Firstbahn",
+   "Bort – Schreckfeld": "Firstbahn",
+   "Schreckfeld – First": "Firstbahn",
+   "Mürren – Allmendhubel": "Allmendhubelbahn"
+  }
+ },
+ "pisteur/engelberg-titlis": {
+  "reader": "engelberg",
+  "page": "https://www.engelberg.ch/en/open-trails/",
+  "area": "engelberg-titlis",
+  "aliases": {
+   "Cable car Untertrübsee – Trübsee": "Älplerseil (Luftseilbahn Untertrübsee-Trübsee)",
+   "Chairlift Ice Flyer": "Sessellift Ice Flyer",
+   "Eggenlift": "Skilift Eggen",
+   "Engelberg – Gerschnialp": "Standseilbahn Engelberg-Gerschnialp",
+   "Engelberg – Ristis": "Luftseilbahn Engelberg-Ristis",
+   "Engstlenalp – Jochpass": "Sesselbahn Engstlensee - Jochpass",
+   "Gerschni T-bar": "Skilift Gerschnialp",
+   "Jochstock Xpress": "Sessellift Jochstock-Xpress",
+   "Rindertitlis – Laubersgrat": "Sessellift Rindertitlis-Laubersgrat",
+   "Ristis – Brunnihütte": "Sessellift Ristis-Brunnihütte",
+   "Schonegg": "Skilift Brunnihütte-Schonegg",
+   "TITLIS Connect Stand – Titlis": "Titlis Connect",
+   "TITLIS Rotair Stand – Titlis": "Luftseilbahn Titlis-Rotair",
+   "TITLIS Xpress Engelberg – Trübsee": "TITLIS Xpress (Engelberg-Trübsee-Stand)",
+   "TITLIS Xpress Trübsee – Stand": "Gondelbahn Trübsee-Stand (TITLIS-Xpress)",
+   "Trübsee Hopper": "Sessellift Trübsee-Hopper",
+   "Untertrübsee T-bar": "Skilift Untertrübsee"
+  }
+ },
+ "pisteur/livigno": {
+  "reader": "livigno",
+  "page": "https://www.skipasslivigno.com/en/lifts-and-slopes/",
+  "area": "livigno",
+  "aliases": {
+   "Altavista (16)": "Alta Vista (16)",
+   "Del Sole (21)": "Sciovia del Sole (21)",
+   "Doss 18 (18)": "Doss (18)",
+   "Livigno Centro Tagliede (25)": "Livigno-Tagliede (25)",
+   "Mottolino (3)": "Mottolino Gondola (3)",
+   "Planon (2)": "Planon Skilift (2)",
+   "Valfin Monte Neve (4)": "Valfin Monte della Neve (4)"
+  }
+ },
  "liftie/skiwelt": {
   "liftie": "skiwelt",
   "area": "kitzski-skiwelt"
@@ -133,5 +363,81 @@
  "liftie/snowbird": {
   "liftie": "snowbird",
   "area": "alta-snowbird"
+ },
+ "liftie/vail": {
+  "liftie": "vail",
+  "area": "vail",
+  "aliases": {
+   "Earl's Express #38": "Earl's Express Lift",
+   "Pete's Express #39": "Pete's Express Lift",
+   "Skyline Express #37": "Skyline Express Lift",
+   "Orient Express #21": "Orient Express Lift",
+   "Tea Cup Express #36": "Tea Cup Express Lift",
+   "Wapiti Platter #24": "Wapiti",
+   "Game Creek Express #7": "Game Creek Express Lift",
+   "Highline Express #10": "Highline Express Lift",
+   "Riva Bahn Express #6": "Riva Bahn Express Lift",
+   "Elvis Bahn #25": "Elvis Bahn",
+   "Rip's Ride Carpet #29": "Rip's Ride Carpet",
+   "Eagle Bahn Gondola #19": "Eagle Bahn Gondola",
+   "Avanti Express #2": "Avanti Express Lift",
+   "Born Free Express #8": "Born Free Express Lift",
+   "Pride Express #26": "Pride Express Lift",
+   "Cascade Village #20": "Cascade Village Lift",
+   "Little Eagle #15": "Little Eagle",
+   "Black Forest #27": "Black Forest",
+   "Wildwood Express #3": "Wildwood Express Lift",
+   "Mongolia Platter #22": "Mongolia",
+   "Northwoods Express #11": "Northwoods Express Lift",
+   "Sourdough Express #14": "Sourdough Express Lift",
+   "Sun Down Express #17": "Sun Down Express",
+   "High Noon Express #5": "High Noon Express Lift",
+   "Sun Up Express #9": "Sun Up Express Lift",
+   "Mountaintop Express #4": "Mountain Top Express Lift"
+  }
+ },
+ "liftie/breck": {
+  "liftie": "breck",
+  "area": "breckenridge"
+ },
+ "liftie/jackson-hole": {
+  "liftie": "jackson-hole",
+  "area": "jackson-hole",
+  "aliases": {
+   "Sweetwater Gondola": [
+    "Sweetwater Gondola Lower",
+    "Sweetwater Gondola Upper"
+   ],
+   "Sublette Quad": "Sublette Quad Chair",
+   "Thunder Quad": "Thunder Quad Chair",
+   "Apres Vous Quad": "Apres Vous High Speed Quad",
+   "Casper Quad": "Casper Bowl High Speed Quad",
+   "Teewinot Quad": "Teewinot High Speed Quad",
+   "Teton Quad": "Teton Lift"
+  }
+ },
+ "liftie/mammoth-lakes": {
+  "liftie": "mammoth-lakes",
+  "area": "mammoth",
+  "aliases": {
+   "Broadway Express 1": "Broadway Express",
+   "Stump Alley Express 2": "Stump Alley Express",
+   "Face Lift Express 3": "Face Lift Express",
+   "Roller Coaster Express 4": "Roller Coaster Express",
+   "Unbound Express 6": "Unbound Express",
+   "Cloud Nine Express 9": "Cloud Nine Express",
+   "Gold Rush Express 10": "Gold Rush Express",
+   "Discovery Express 11": "Discovery Express",
+   "Eagle Express 15": "Eagle Express",
+   "Canyon Express 16": "Canyon Express",
+   "Schoolyard Express 17": "Schoolyard Express",
+   "High 5 Express": "High Five Express",
+   "Panorama Lower": "Panorama Gondola Lower",
+   "Panorama Upper": "Panorama Gondola Upper"
+  }
+ },
+ "liftie/palisades": {
+  "liftie": "palisades",
+  "area": "palisades-tahoe"
  }
 }
