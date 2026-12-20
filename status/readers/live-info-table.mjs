@@ -3,11 +3,21 @@
 //
 // In sources.json: { "reader": "live-info-table", "site": "https://www.skiarlberg.at", "region": 3 }
 //
-// Each row names the lift, says "open" or "closed" and gives its hours ("08:30 - 16:00").
+// Each row names the lift, says "open" or "closed" and gives its hours ("08:30 - 16:00"). "Open" there
+// means running today, all day long, so it's turned into what it is now (in the resort's time zone):
+// not yet open before its hours, closed after them.
 
 const STATES = { open: 'open', closed: 'closed', 'in operation': 'open', 'not in operation': 'closed' };
 
-export default async function read({ site, region, lang = 'en' }) {
+// Minutes after midnight now in [zone].
+function minutesNow(zone) {
+  const [h, m] = new Intl.DateTimeFormat('en-GB', { timeZone: zone, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date()).split(':').map(Number);
+  return h * 60 + m;
+}
+const minutes = hhmm => { const [h, m] = hhmm.split(':').map(Number); return h * 60 + m; };
+
+export default async function read({ site, region, lang = 'en', zone = 'Europe/Vienna' }) {
+  const now = minutesNow(zone);
   const url = `${site}/${lang}/live-info/table/lifts?regionId=${region}&loadMore=1&orderState=ASC`;
   const res = await fetch(url, {
     method: 'POST',
@@ -25,7 +35,14 @@ export default async function read({ site, region, lang = 'en' }) {
     const status = STATES[cell(row, 'state').toLowerCase()];
     if (!name || !status) continue;
     const hours = cell(row, 'uptime').match(/(\d{2}:\d{2})\s*-\s*(\d{2}:\d{2})/);
-    lifts.push({ name, status, lift_type: cell(row, 'type') || null, opening_time: hours?.[1] ?? null, closing_time: hours?.[2] ?? null });
+    // A lift given no hours is taken to keep a usual skiing day.
+    const [opens, closes] = hours ? [minutes(hours[1]), minutes(hours[2])] : [8 * 60 + 30, 16 * 60 + 30];
+    let state = status;
+    if (status === 'open') {
+      if (now < opens) state = 'scheduled';
+      else if (now >= closes) state = 'closed';
+    }
+    lifts.push({ name, status: state, lift_type: cell(row, 'type') || null, opening_time: hours?.[1] ?? null, closing_time: hours?.[2] ?? null });
   }
   return lifts;
 }
