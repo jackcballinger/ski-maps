@@ -586,7 +586,15 @@
    55
   ],
   "area": "andermatt-sedrun",
-  "zone": "Europe/Zurich"
+  "zone": "Europe/Zurich",
+  "aliases": {
+   "Gütsch-Express": [
+    "Gütsch-Express (Andermatt-Nätschen)",
+    "Gütsch-Express (Nätschen-Gütsch)"
+   ],
+   "Schneehüenerstock-Express 1. Sektion": "Schneehüenerstock-Express",
+   "Schneehüenerstock-Express 2. Sektion": "Schneehüenerstock-Express"
+  }
  },
  "pisteur/flumserberg": {
   "reader": "infosnow",
@@ -594,7 +602,11 @@
    37
   ],
   "area": "flumserberg",
-  "zone": "Europe/Zurich"
+  "zone": "Europe/Zurich",
+  "aliases": {
+   "Arve": "Arve - Maschgenkamm",
+   "Chrüz": "Tannenboden - Chrüz"
+  }
  },
  "pisteur/villars-diablerets": {
   "reader": "infosnow",
@@ -661,7 +673,11 @@
  "pisteur/nassfeld": {
   "reader": "nassfeld",
   "page": "https://www.nassfeld.at/de/Winter-World/Sun-Ski-World/Skigebiet-Nassfeld/Anlagen",
-  "area": "nassfeld"
+  "area": "nassfeld",
+  "aliases": {
+   "4er-SB Sonnleitnbahn": "Sonnleitn-4er-Sesselbahn",
+   "Skischullift Tressdorfer Alm (nur für Skischulbetrieb)": "Skischullift Tressdorfer Alm"
+  }
  },
  "pisteur/bad-kleinkirchheim": {
   "reader": "webx-feratel-table",
