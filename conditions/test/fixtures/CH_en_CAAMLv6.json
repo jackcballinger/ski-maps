@@ -1,0 +1,130 @@
+{
+ "bulletins": [
+  {
+   "bulletinID": "3e4dc7de-a204-45ff-a192-3ecdf9d856c1",
+   "publicationTime": "2026-12-20T16:00:00Z",
+   "validTime": {
+    "startTime": "2026-12-20T16:00:00Z",
+    "endTime": "2026-12-21T16:00:00Z"
+   },
+   "unscheduled": false,
+   "dangerRatings": [
+    {
+     "mainValue": "considerable",
+     "validTimePeriod": "all_day"
+    }
+   ],
+   "regions": [
+    {
+     "regionID": "CH-4224",
+     "name": "Monte Rosa"
+    }
+   ]
+  },
+  {
+   "bulletinID": "81373de7-2b5d-41df-9346-282cb9e10996",
+   "publicationTime": "2026-12-20T16:00:00Z",
+   "validTime": {
+    "startTime": "2026-12-20T16:00:00Z",
+    "endTime": "2026-12-21T16:00:00Z"
+   },
+   "unscheduled": false,
+   "dangerRatings": [
+    {
+     "mainValue": "considerable",
+     "validTimePeriod": "all_day"
+    }
+   ],
+   "regions": [
+    {
+     "regionID": "CH-5122",
+     "name": "Schanfigg"
+    }
+   ]
+  },
+  {
+   "bulletinID": "a854baa3-ad6b-4b48-8d3a-3768ef8c4db5",
+   "publicationTime": "2026-12-20T16:00:00Z",
+   "validTime": {
+    "startTime": "2026-12-20T16:00:00Z",
+    "endTime": "2026-12-21T16:00:00Z"
+   },
+   "unscheduled": false,
+   "dangerRatings": [
+    {
+     "mainValue": "considerable",
+     "validTimePeriod": "all_day"
+    }
+   ],
+   "regions": [
+    {
+     "regionID": "CH-5221",
+     "name": "Domleschg - Lenzerheide"
+    }
+   ]
+  },
+  {
+   "bulletinID": "8a82cf26-dc73-48de-95c2-03e3ef13aade",
+   "publicationTime": "2026-12-20T16:00:00Z",
+   "validTime": {
+    "startTime": "2026-12-20T16:00:00Z",
+    "endTime": "2026-12-21T16:00:00Z"
+   },
+   "unscheduled": false,
+   "dangerRatings": [
+    {
+     "mainValue": "considerable",
+     "validTimePeriod": "all_day"
+    }
+   ],
+   "regions": [
+    {
+     "regionID": "CH-1312",
+     "name": "Monthey - Val d'Illiez"
+    }
+   ]
+  },
+  {
+   "bulletinID": "bf56a49a-3c30-49fd-8914-834ca6b8814c",
+   "publicationTime": "2026-12-20T16:00:00Z",
+   "validTime": {
+    "startTime": "2026-12-20T16:00:00Z",
+    "endTime": "2026-12-21T16:00:00Z"
+   },
+   "unscheduled": false,
+   "dangerRatings": [
+    {
+     "mainValue": "considerable",
+     "validTimePeriod": "all_day"
+    }
+   ],
+   "regions": [
+    {
+     "regionID": "CH-4222",
+     "name": "Zermatt"
+    }
+   ]
+  },
+  {
+   "bulletinID": "15ead5e7-1ecb-4b26-8e38-01eb7b35d088",
+   "publicationTime": "2026-12-20T16:00:00Z",
+   "validTime": {
+    "startTime": "2026-12-20T16:00:00Z",
+    "endTime": "2026-12-21T16:00:00Z"
+   },
+   "unscheduled": false,
+   "dangerRatings": [
+    {
+     "mainValue": "moderate",
+     "validTimePeriod": "all_day"
+    }
+   ],
+   "regions": [
+    {
+     "regionID": "CH-1311",
+     "name": "Vouvry"
+    }
+   ]
+  }
+ ]
+}

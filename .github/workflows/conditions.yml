@@ -1,0 +1,48 @@
+name: Mountain conditions
+
+# The avalanche danger level from the official warning services and the snow and weather forecast from
+# Open-Meteo, one file per area, published on the "conditions" release where the Pisteur app fetches it.
+# Five times a day (UTC): after the morning and evening bulletins (about 08:00 and 17:00 Central European time)
+# and around midday and late evening for updates. Few, small requests: see conditions/README.md.
+on:
+  schedule:
+    - cron: "10 5,7,11,16,20 * * *"
+  workflow_dispatch:
+  pull_request:
+    paths: ["conditions/**", ".github/workflows/conditions.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: conditions
+  cancel-in-progress: false
+
+jobs:
+  conditions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Test
+        run: node --test conditions/test/*.test.mjs
+
+      # A pull request only tests; the schedule and a run by hand fetch and publish.
+      - name: Fetch
+        if: github.event_name != 'pull_request'
+        run: node conditions/run.mjs /tmp/conditions
+
+      - name: Publish
+        if: github.event_name != 'pull_request'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view conditions >/dev/null 2>&1 || gh release create conditions --title "Mountain conditions" --latest=false \
+            --notes "Avalanche danger and snow forecast for each Pisteur area, made a few times a day by the Mountain conditions workflow. Avalanche levels: from the official warning services' open bulletins (CC BY 4.0; see conditions/README.md). Weather data by Open-Meteo.com (CC BY 4.0)."
+          gh release upload conditions /tmp/conditions/*.json --clobber
