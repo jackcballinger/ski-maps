@@ -27,6 +27,23 @@ Run the **Build maps** workflow (Actions tab), or push a change to `areas/` or `
 area, add its file to `areas/` (copied from the app's `meta.json`) and run the workflow: it
 fetches the inputs for an area that has none. Tick "refresh" to fetch them all again.
 
+## Areas and lift status
+
+Two more releases serve the app:
+
+- `areas`: ski areas beyond the ones built into the app, fetched when first opened. Published from
+  the app's repository by its `tools/publish_areas.py` (`index.json` and `<area id>.zip`).
+- `status`: today's lift status for areas open-piste doesn't cover, one file per resort
+  (`liftie-<id>.json`, `pisteur-<id>.json`) in open-piste's shape, plus `status.json` saying how each
+  went. Written every quarter of an hour by the **Lift status** workflow running `status/run.mjs`:
+  - Liftie's readers (github.com/pirxpilot/liftie, BSD-3-Clause, pinned in the workflow) for the
+    resorts in `status/sources.json` named `liftie/…`;
+  - our own readers in `status/readers/`, for those named `pisteur/…`. The first, `live-info-table`,
+    reads Ski Arlberg's lift table.
+
+  To add a resort, add it to `sources.json` (and its feed to the app's `tools/areas.json`). A reader
+  that stops finding lifts gets an empty bulletin, so the app never shows an old day as today.
+
 ## Where the data comes from
 
 - Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, under the

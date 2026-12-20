@@ -1,0 +1,65 @@
+{
+ "_about": "The resorts whose lift status the runner fetches, by the slug the app knows them by (an area's feeds in tools/areas.json of the app). liftie: the Liftie reader to use; reader: one of ours in status/readers.",
+ "pisteur/ski-arlberg": {
+  "reader": "live-info-table",
+  "site": "https://www.skiarlberg.at",
+  "region": 3,
+  "area": "ski-arlberg"
+ },
+ "liftie/skiwelt": {
+  "liftie": "skiwelt",
+  "area": "kitzski-skiwelt"
+ },
+ "liftie/val-gardena": {
+  "liftie": "val-gardena",
+  "area": "sella-ronda"
+ },
+ "liftie/whistler-blackcomb": {
+  "liftie": "whistler-blackcomb",
+  "area": "whistler-blackcomb"
+ },
+ "liftie/deer-valley": {
+  "liftie": "deer-valley",
+  "area": "park-city-deer-valley"
+ },
+ "liftie/parkcity": {
+  "liftie": "parkcity",
+  "area": "park-city-deer-valley"
+ },
+ "liftie/verbier": {
+  "liftie": "verbier",
+  "area": "4-vallees"
+ },
+ "liftie/aspen-highlands": {
+  "liftie": "aspen-highlands",
+  "area": "aspen-snowmass"
+ },
+ "liftie/aspen-mountain": {
+  "liftie": "aspen-mountain",
+  "area": "aspen-snowmass"
+ },
+ "liftie/buttermilk": {
+  "liftie": "buttermilk",
+  "area": "aspen-snowmass"
+ },
+ "liftie/snowmass": {
+  "liftie": "snowmass",
+  "area": "aspen-snowmass"
+ },
+ "liftie/cervino": {
+  "liftie": "cervino",
+  "area": "zermatt-cervinia"
+ },
+ "liftie/big-sky": {
+  "liftie": "big-sky",
+  "area": "big-sky"
+ },
+ "liftie/alta": {
+  "liftie": "alta",
+  "area": "alta-snowbird"
+ },
+ "liftie/snowbird": {
+  "liftie": "snowbird",
+  "area": "alta-snowbird"
+ }
+}

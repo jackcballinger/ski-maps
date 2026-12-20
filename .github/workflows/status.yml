@@ -1,0 +1,50 @@
+name: Lift status
+
+# Reads today's lift status for the resorts in status/sources.json and publishes one file per resort
+# on the "status" release, where the Pisteur app fetches it (for areas open-piste doesn't cover).
+# Every quarter of an hour: the Alps' skiing day and North America's between them cover most of it.
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: status
+  cancel-in-progress: false
+
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      # Liftie (github.com/pirxpilot/liftie, BSD-3-Clause): its readers of each resort's own lift page.
+      # Pinned, so a change upstream is taken on purpose; its install scripts aren't run.
+      - name: Liftie
+        shell: bash
+        run: |
+          git init -q /tmp/liftie
+          git -C /tmp/liftie fetch -q --depth 1 https://github.com/pirxpilot/liftie 49319d984464ba14ec93f79b74ad9085215771c9
+          git -C /tmp/liftie checkout -q FETCH_HEAD
+          (cd /tmp/liftie && npm install --ignore-scripts --omit=dev --no-audit --no-fund)
+
+      - name: Read
+        run: node status/run.mjs /tmp/liftie /tmp/status
+
+      # status.json says how each resort went; a resort whose reader failed gets an empty bulletin.
+      - name: Publish
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view status >/dev/null 2>&1 || gh release create status --title "Lift status" --latest=false \
+            --notes "Today's lift status for the Pisteur app, read every quarter of an hour from the resorts' own pages (by Liftie's readers, BSD-3-Clause, and our own in status/readers)."
+          gh release upload status /tmp/status/*.json --clobber
