@@ -94,7 +94,9 @@
    "Double-decker aerial tramway": "Twinliner",
    "Luftseilbahn": "Luftseilbahn Samnaun",
    "Milolift (Übungslift)": "Milolift",
-   "Alp Trider Sattelbahn": "Alp Trida Sattelbahn"
+   "Alp Trider Sattelbahn": "Alp Trida Sattelbahn",
+   "Förderband Musella 1": "Förderband Musella",
+   "Förderband Musella 2": "Förderband Musella"
   }
  },
  "pisteur/soelden": {
@@ -364,7 +366,35 @@
  },
  "liftie/vail": {
   "liftie": "vail",
-  "area": "vail"
+  "area": "vail",
+  "aliases": {
+   "Earl's Express #38": "Earl's Express Lift",
+   "Pete's Express #39": "Pete's Express Lift",
+   "Skyline Express #37": "Skyline Express Lift",
+   "Orient Express #21": "Orient Express Lift",
+   "Tea Cup Express #36": "Tea Cup Express Lift",
+   "Wapiti Platter #24": "Wapiti",
+   "Game Creek Express #7": "Game Creek Express Lift",
+   "Highline Express #10": "Highline Express Lift",
+   "Riva Bahn Express #6": "Riva Bahn Express Lift",
+   "Elvis Bahn #25": "Elvis Bahn",
+   "Rip's Ride Carpet #29": "Rip's Ride Carpet",
+   "Eagle Bahn Gondola #19": "Eagle Bahn Gondola",
+   "Avanti Express #2": "Avanti Express Lift",
+   "Born Free Express #8": "Born Free Express Lift",
+   "Pride Express #26": "Pride Express Lift",
+   "Cascade Village #20": "Cascade Village Lift",
+   "Little Eagle #15": "Little Eagle",
+   "Black Forest #27": "Black Forest",
+   "Wildwood Express #3": "Wildwood Express Lift",
+   "Mongolia Platter #22": "Mongolia",
+   "Northwoods Express #11": "Northwoods Express Lift",
+   "Sourdough Express #14": "Sourdough Express Lift",
+   "Sun Down Express #17": "Sun Down Express",
+   "High Noon Express #5": "High Noon Express Lift",
+   "Sun Up Express #9": "Sun Up Express Lift",
+   "Mountaintop Express #4": "Mountain Top Express Lift"
+  }
  },
  "liftie/breck": {
   "liftie": "breck",
@@ -372,11 +402,39 @@
  },
  "liftie/jackson-hole": {
   "liftie": "jackson-hole",
-  "area": "jackson-hole"
+  "area": "jackson-hole",
+  "aliases": {
+   "Sweetwater Gondola": [
+    "Sweetwater Gondola Lower",
+    "Sweetwater Gondola Upper"
+   ],
+   "Sublette Quad": "Sublette Quad Chair",
+   "Thunder Quad": "Thunder Quad Chair",
+   "Apres Vous Quad": "Apres Vous High Speed Quad",
+   "Casper Quad": "Casper Bowl High Speed Quad",
+   "Teewinot Quad": "Teewinot High Speed Quad",
+   "Teton Quad": "Teton Lift"
+  }
  },
  "liftie/mammoth-lakes": {
   "liftie": "mammoth-lakes",
-  "area": "mammoth"
+  "area": "mammoth",
+  "aliases": {
+   "Broadway Express 1": "Broadway Express",
+   "Stump Alley Express 2": "Stump Alley Express",
+   "Face Lift Express 3": "Face Lift Express",
+   "Roller Coaster Express 4": "Roller Coaster Express",
+   "Unbound Express 6": "Unbound Express",
+   "Cloud Nine Express 9": "Cloud Nine Express",
+   "Gold Rush Express 10": "Gold Rush Express",
+   "Discovery Express 11": "Discovery Express",
+   "Eagle Express 15": "Eagle Express",
+   "Canyon Express 16": "Canyon Express",
+   "Schoolyard Express 17": "Schoolyard Express",
+   "High 5 Express": "High Five Express",
+   "Panorama Lower": "Panorama Gondola Lower",
+   "Panorama Upper": "Panorama Gondola Upper"
+  }
  },
  "liftie/palisades": {
   "liftie": "palisades",
