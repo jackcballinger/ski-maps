@@ -1,0 +1,653 @@
+{
+ "_about": "Made by conditions/map-areas.mjs from the app's areas: each area's highest and lowest lift station, and the EAWS micro-regions (CC0) its lift stations are in. outside: lift stations in no EAWS region.",
+ "chamonix": {
+  "name": "Chamonix-Mont-Blanc",
+  "top": {
+   "lat": 45.94805,
+   "lon": 6.94505,
+   "ele": 2772
+  },
+  "bottom": {
+   "lat": 46.0446,
+   "lon": 6.76511,
+   "ele": 778
+  },
+  "regions": [
+   "FR-01",
+   "FR-03"
+  ],
+  "outside": 0
+ },
+ "tignes-val-disere": {
+  "name": "Tignes-Val d'Isère",
+  "top": {
+   "lat": 45.41358,
+   "lon": 6.87456,
+   "ele": 3450
+  },
+  "bottom": {
+   "lat": 45.50624,
+   "lon": 6.92114,
+   "ele": 1561
+  },
+  "regions": [
+   "FR-06",
+   "FR-10",
+   "FR-11"
+  ],
+  "outside": 0
+ },
+ "les-2-alpes": {
+  "name": "Les 2 Alpes",
+  "top": {
+   "lat": 44.99874,
+   "lon": 6.23708,
+   "ele": 3503
+  },
+  "bottom": {
+   "lat": 45.03307,
+   "lon": 6.12704,
+   "ele": 1288
+  },
+  "regions": [
+   "FR-15"
+  ],
+  "outside": 0
+ },
+ "serre-chevalier": {
+  "name": "Serre Chevalier",
+  "top": {
+   "lat": 44.93487,
+   "lon": 6.49148,
+   "ele": 2763
+  },
+  "bottom": {
+   "lat": 44.89677,
+   "lon": 6.63001,
+   "ele": 1208
+  },
+  "regions": [
+   "FR-13",
+   "FR-16"
+  ],
+  "outside": 0
+ },
+ "grandvalira": {
+  "name": "Grandvalira",
+  "top": {
+   "lat": 42.52549,
+   "lon": 1.7238,
+   "ele": 2627
+  },
+  "bottom": {
+   "lat": 42.53545,
+   "lon": 1.58759,
+   "ele": 1326
+  },
+  "regions": [
+   "AD-01",
+   "AD-02"
+  ],
+  "outside": 14
+ },
+ "paradiski": {
+  "name": "Paradiski",
+  "top": {
+   "lat": 45.55166,
+   "lon": 6.84748,
+   "ele": 3192
+  },
+  "bottom": {
+   "lat": 45.61395,
+   "lon": 6.7743,
+   "ele": 809
+  },
+  "regions": [
+   "FR-06",
+   "FR-10"
+  ],
+  "outside": 0
+ },
+ "grand-massif": {
+  "name": "Grand Massif",
+  "top": {
+   "lat": 45.97666,
+   "lon": 6.70244,
+   "ele": 2486
+  },
+  "bottom": {
+   "lat": 46.08139,
+   "lon": 6.68058,
+   "ele": 690
+  },
+  "regions": [
+   "FR-01"
+  ],
+  "outside": 0
+ },
+ "portes-du-soleil": {
+  "name": "Portes du Soleil",
+  "top": {
+   "lat": 46.1916,
+   "lon": 6.81516,
+   "ele": 2252
+  },
+  "bottom": {
+   "lat": 46.27911,
+   "lon": 6.71784,
+   "ele": 924
+  },
+  "regions": [
+   "CH-1311",
+   "CH-1312",
+   "FR-01"
+  ],
+  "outside": 7
+ },
+ "kitzski-skiwelt": {
+  "name": "KitzSki & SkiWelt",
+  "top": {
+   "lat": 47.29507,
+   "lon": 12.26747,
+   "ele": 2124
+  },
+  "bottom": {
+   "lat": 47.44558,
+   "lon": 12.16091,
+   "ele": 611
+  },
+  "regions": [
+   "AT-05-15",
+   "AT-07-17-02",
+   "AT-07-18"
+  ],
+  "outside": 0
+ },
+ "ski-arlberg": {
+  "name": "Ski Arlberg",
+  "top": {
+   "lat": 47.15757,
+   "lon": 10.21301,
+   "ele": 2772
+  },
+  "bottom": {
+   "lat": 47.13474,
+   "lon": 10.273,
+   "ele": 1286
+  },
+  "regions": [
+   "AT-07-07",
+   "AT-07-10",
+   "AT-08-03-01",
+   "AT-08-03-02",
+   "AT-08-04"
+  ],
+  "outside": 0
+ },
+ "evasion-mont-blanc": {
+  "name": "Evasion Mont-Blanc",
+  "top": {
+   "lat": 45.81047,
+   "lon": 6.67422,
+   "ele": 2440
+  },
+  "bottom": {
+   "lat": 45.90598,
+   "lon": 6.69983,
+   "ele": 581
+  },
+  "regions": [
+   "FR-02",
+   "FR-03",
+   "FR-05"
+  ],
+  "outside": 0
+ },
+ "sella-ronda": {
+  "name": "Sella Ronda",
+  "top": {
+   "lat": 46.43365,
+   "lon": 11.86238,
+   "ele": 3182
+  },
+  "bottom": {
+   "lat": 46.57109,
+   "lon": 11.67662,
+   "ele": 1222
+  },
+  "regions": [
+   "IT-32-BZ-18-02",
+   "IT-32-BZ-19",
+   "IT-32-TN-16",
+   "IT-34-BL-01"
+  ],
+  "outside": 0
+ },
+ "whistler-blackcomb": {
+  "name": "Whistler Blackcomb",
+  "top": {
+   "lat": 50.09084,
+   "lon": -122.87723,
+   "ele": 2255
+  },
+  "bottom": {
+   "lat": 50.09367,
+   "lon": -122.98877,
+   "ele": 656
+  },
+  "regions": [],
+  "outside": 69
+ },
+ "park-city-deer-valley": {
+  "name": "Park City & Deer Valley",
+  "top": {
+   "lat": 40.59261,
+   "lon": -111.56162,
+   "ele": 3191
+  },
+  "bottom": {
+   "lat": 40.62893,
+   "lon": -111.44683,
+   "ele": 1971
+  },
+  "regions": [],
+  "outside": 191
+ },
+ "via-lattea": {
+  "name": "Via Lattea",
+  "top": {
+   "lat": 44.9541,
+   "lon": 6.92163,
+   "ele": 2794
+  },
+  "bottom": {
+   "lat": 44.94569,
+   "lon": 6.79729,
+   "ele": 1362
+  },
+  "regions": [
+   "FR-13",
+   "IT-21-TO-02",
+   "IT-21-TO-03"
+  ],
+  "outside": 2
+ },
+ "skicircus": {
+  "name": "Skicircus Saalbach Hinterglemm Leogang Fieberbrunn",
+  "top": {
+   "lat": 47.36481,
+   "lon": 12.62246,
+   "ele": 2082
+  },
+  "bottom": {
+   "lat": 47.43955,
+   "lon": 12.7331,
+   "ele": 812
+  },
+  "regions": [
+   "AT-05-14",
+   "AT-05-18",
+   "AT-07-06",
+   "AT-07-18"
+  ],
+  "outside": 0
+ },
+ "espace-lumiere": {
+  "name": "Espace Lumière",
+  "top": {
+   "lat": 44.28505,
+   "lon": 6.53538,
+   "ele": 2587
+  },
+  "bottom": {
+   "lat": 44.3597,
+   "lon": 6.61369,
+   "ele": 1497
+  },
+  "regions": [
+   "FR-21",
+   "FR-22"
+  ],
+  "outside": 0
+ },
+ "4-vallees": {
+  "name": "4 Vallées",
+  "top": {
+   "lat": 46.08008,
+   "lon": 7.31826,
+   "ele": 3296
+  },
+  "bottom": {
+   "lat": 46.07852,
+   "lon": 7.21454,
+   "ele": 823
+  },
+  "regions": [
+   "CH-4113",
+   "CH-4115",
+   "CH-4122"
+  ],
+  "outside": 0
+ },
+ "oberstdorf-kleinwalsertal": {
+  "name": "Oberstdorf & Kleinwalsertal",
+  "top": {
+   "lat": 47.42179,
+   "lon": 10.3426,
+   "ele": 2185
+  },
+  "bottom": {
+   "lat": 47.40479,
+   "lon": 10.28576,
+   "ele": 825
+  },
+  "regions": [
+   "AT-08-02",
+   "DE-BY-12"
+  ],
+  "outside": 0
+ },
+ "les-sybelles": {
+  "name": "Les Sybelles",
+  "top": {
+   "lat": 45.209,
+   "lon": 6.18246,
+   "ele": 2580
+  },
+  "bottom": {
+   "lat": 45.29351,
+   "lon": 6.23134,
+   "ele": 1081
+  },
+  "regions": [
+   "FR-09",
+   "FR-12"
+  ],
+  "outside": 0
+ },
+ "galibier-thabor": {
+  "name": "Valloire & Valmeinier (Galibier-Thabor)",
+  "top": {
+   "lat": 45.17004,
+   "lon": 6.53305,
+   "ele": 2732
+  },
+  "bottom": {
+   "lat": 45.16482,
+   "lon": 6.43091,
+   "ele": 1408
+  },
+  "regions": [
+   "FR-09"
+  ],
+  "outside": 0
+ },
+ "aspen-snowmass": {
+  "name": "Aspen Snowmass",
+  "top": {
+   "lat": 39.16003,
+   "lon": -106.96467,
+   "ele": 3819
+  },
+  "bottom": {
+   "lat": 39.20597,
+   "lon": -106.86041,
+   "ele": 2399
+  },
+  "regions": [],
+  "outside": 72
+ },
+ "snow-space-salzburg": {
+  "name": "Snow Space Salzburg",
+  "top": {
+   "lat": 47.31557,
+   "lon": 13.34756,
+   "ele": 1967
+  },
+  "bottom": {
+   "lat": 47.34905,
+   "lon": 13.20983,
+   "ele": 668
+  },
+  "regions": [
+   "AT-05-08",
+   "AT-05-12"
+  ],
+  "outside": 0
+ },
+ "zermatt-cervinia": {
+  "name": "Zermatt & Cervinia",
+  "top": {
+   "lat": 45.924,
+   "lon": 7.735,
+   "ele": 3872
+  },
+  "bottom": {
+   "lat": 45.88823,
+   "lon": 7.624,
+   "ele": 1559
+  },
+  "regions": [
+   "CH-4222",
+   "CH-4224",
+   "IT-23-AO-20",
+   "IT-23-AO-24"
+  ],
+  "outside": 0
+ },
+ "espace-diamant": {
+  "name": "Espace Diamant",
+  "top": {
+   "lat": 45.78119,
+   "lon": 6.58934,
+   "ele": 2041
+  },
+  "bottom": {
+   "lat": 45.8333,
+   "lon": 6.57086,
+   "ele": 1008
+  },
+  "regions": [
+   "FR-03",
+   "FR-05"
+  ],
+  "outside": 0
+ },
+ "arosa-lenzerheide": {
+  "name": "Arosa Lenzerheide",
+  "top": {
+   "lat": 46.74263,
+   "lon": 9.59733,
+   "ele": 2837
+  },
+  "bottom": {
+   "lat": 46.7773,
+   "lon": 9.54167,
+   "ele": 1243
+  },
+  "regions": [
+   "CH-5122",
+   "CH-5221"
+  ],
+  "outside": 0
+ },
+ "davos-klosters": {
+  "name": "Davos Klosters",
+  "top": {
+   "lat": 46.8343,
+   "lon": 9.79623,
+   "ele": 2805
+  },
+  "bottom": {
+   "lat": 46.88445,
+   "lon": 9.8756,
+   "ele": 1136
+  },
+  "regions": [
+   "CH-5111",
+   "CH-5112",
+   "CH-5122",
+   "CH-5123",
+   "CH-5231"
+  ],
+  "outside": 0
+ },
+ "schladming-dachstein": {
+  "name": "Schladming-Dachstein",
+  "top": {
+   "lat": 47.37382,
+   "lon": 13.77838,
+   "ele": 1992
+  },
+  "bottom": {
+   "lat": 47.41152,
+   "lon": 13.77956,
+   "ele": 723
+  },
+  "regions": [
+   "AT-05-08",
+   "AT-05-12",
+   "AT-05-16",
+   "AT-06-01",
+   "AT-06-04-01"
+  ],
+  "outside": 0
+ },
+ "silvretta-montafon": {
+  "name": "Silvretta Montafon",
+  "top": {
+   "lat": 47.06007,
+   "lon": 9.98269,
+   "ele": 2404
+  },
+  "bottom": {
+   "lat": 47.08947,
+   "lon": 9.86879,
+   "ele": 650
+  },
+  "regions": [
+   "AT-08-04",
+   "AT-08-05-01",
+   "AT-08-06"
+  ],
+  "outside": 0
+ },
+ "alpe-dhuez": {
+  "name": "Alpe d'Huez Grand Domaine",
+  "top": {
+   "lat": 45.12505,
+   "lon": 6.12728,
+   "ele": 3299
+  },
+  "bottom": {
+   "lat": 45.12602,
+   "lon": 6.03813,
+   "ele": 725
+  },
+  "regions": [
+   "FR-12"
+  ],
+  "outside": 0
+ },
+ "serfaus-fiss-ladis": {
+  "name": "Serfaus-Fiss-Ladis",
+  "top": {
+   "lat": 47.01272,
+   "lon": 10.47316,
+   "ele": 2797
+  },
+  "bottom": {
+   "lat": 47.0824,
+   "lon": 10.46383,
+   "ele": 1035
+  },
+  "regions": [
+   "AT-07-13"
+  ],
+  "outside": 0
+ },
+ "zillertal-arena": {
+  "name": "Zillertal Arena",
+  "top": {
+   "lat": 47.25349,
+   "lon": 11.97812,
+   "ele": 2497
+  },
+  "bottom": {
+   "lat": 47.24048,
+   "lon": 11.90031,
+   "ele": 568
+  },
+  "regions": [
+   "AT-05-11",
+   "AT-05-15",
+   "AT-07-17-01"
+  ],
+  "outside": 0
+ },
+ "damuls-mellau": {
+  "name": "Damüls-Mellau-Faschina",
+  "top": {
+   "lat": 47.30508,
+   "lon": 9.85543,
+   "ele": 2014
+  },
+  "bottom": {
+   "lat": 47.34741,
+   "lon": 9.88914,
+   "ele": 690
+  },
+  "regions": [
+   "AT-08-01",
+   "AT-08-03-02"
+  ],
+  "outside": 0
+ },
+ "la-clusaz": {
+  "name": "La Clusaz",
+  "top": {
+   "lat": 45.89664,
+   "lon": 6.50152,
+   "ele": 2473
+  },
+  "bottom": {
+   "lat": 45.90377,
+   "lon": 6.42293,
+   "ele": 1032
+  },
+  "regions": [
+   "FR-02"
+  ],
+  "outside": 0
+ },
+ "big-sky": {
+  "name": "Big Sky",
+  "top": {
+   "lat": 45.27828,
+   "lon": -111.45056,
+   "ele": 3400
+  },
+  "bottom": {
+   "lat": 45.2798,
+   "lon": -111.36752,
+   "ele": 2080
+  },
+  "regions": [],
+  "outside": 111
+ },
+ "alta-snowbird": {
+  "name": "Alta & Snowbird",
+  "top": {
+   "lat": 40.56105,
+   "lon": -111.64522,
+   "ele": 3344
+  },
+  "bottom": {
+   "lat": 40.57708,
+   "lon": -111.67394,
+   "ele": 2362
+  },
+  "regions": [],
+  "outside": 58
+ }
+}

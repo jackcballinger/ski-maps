@@ -25,6 +25,7 @@ Pisteur asks for your location to find which resort you're in, to start a route 
 
 - Lift and piste status comes from open-piste (open-piste.raed.dev); the request names the resort, not you.
 - Detailed maps are downloaded from GitHub; the request names the ski area.
+- Mountain conditions (the avalanche danger level and the snow forecast) are downloaded from GitHub; the request names the ski area. They are made on GitHub from the avalanche warning services' bulletins and Open-Meteo, not from the phone.
 - "Look around" opens Google Street View in your browser at a point on the map.
 - Signing in with Google is handled by Google.
 

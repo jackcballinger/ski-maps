@@ -1,0 +1,162 @@
+{
+ "bulletins": [
+  {
+   "bulletinID": "56fde5ec-0387-4188-8932-1b68e79bb882",
+   "publicationTime": "2026-12-20T16:00:00Z",
+   "validTime": {
+    "startTime": "2026-12-20T23:00:00Z",
+    "endTime": "2026-12-21T23:00:00Z"
+   },
+   "unscheduled": false,
+   "dangerRatings": [
+    {
+     "mainValue": "moderate",
+     "elevation": {
+      "upperBound": "2300"
+     },
+     "validTimePeriod": "all_day"
+    },
+    {
+     "mainValue": "considerable",
+     "elevation": {
+      "lowerBound": "2300"
+     },
+     "validTimePeriod": "all_day"
+    }
+   ],
+   "regions": [
+    {
+     "name": "A - SAINT-PIERRE SAINT-NICHOLAS",
+     "regionID": "IT-23-AO-01"
+    },
+    {
+     "name": "A - INTROD ARVIER",
+     "regionID": "IT-23-AO-02"
+    },
+    {
+     "name": "C - VAL DI RHEMES",
+     "regionID": "IT-23-AO-21"
+    },
+    {
+     "name": "D - VAL VENY",
+     "regionID": "IT-23-AO-22"
+    },
+    {
+     "name": "D - VALGRISENCHE",
+     "regionID": "IT-23-AO-16"
+    },
+    {
+     "name": "D - LA SALLE MORGEX",
+     "regionID": "IT-23-AO-17"
+    },
+    {
+     "name": "D - VAL FERRET",
+     "regionID": "IT-23-AO-14"
+    },
+    {
+     "name": "D - VALLE DI LA THUILE",
+     "regionID": "IT-23-AO-15"
+    },
+    {
+     "name": "D - GRAN SAN BERNARDO OLLOMONT",
+     "regionID": "IT-23-AO-18"
+    }
+   ]
+  },
+  {
+   "bulletinID": "d49987a6-5f1e-473d-8ea5-136f1b3bb468",
+   "publicationTime": "2026-12-20T16:00:00Z",
+   "validTime": {
+    "startTime": "2026-12-20T23:00:00Z",
+    "endTime": "2026-12-21T23:00:00Z"
+   },
+   "unscheduled": false,
+   "dangerRatings": [
+    {
+     "mainValue": "low",
+     "elevation": {
+      "upperBound": "2200"
+     },
+     "validTimePeriod": "all_day"
+    },
+    {
+     "mainValue": "moderate",
+     "elevation": {
+      "lowerBound": "2200"
+     },
+     "validTimePeriod": "all_day"
+    }
+   ],
+   "regions": [
+    {
+     "name": "D - CERVINIA E ALTA VALPELLINE",
+     "regionID": "IT-23-AO-20"
+    },
+    {
+     "name": "A - TESTATA SAINT-BARTHELEMY",
+     "regionID": "IT-23-AO-23"
+    },
+    {
+     "name": "C - VAL DI COGNE AYMAVILLES",
+     "regionID": "IT-23-AO-12"
+    },
+    {
+     "name": "A - VALTOURNENCHE",
+     "regionID": "IT-23-AO-24"
+    },
+    {
+     "name": "C - VALSAVARENCHE",
+     "regionID": "IT-23-AO-13"
+    },
+    {
+     "name": "B - CHAMPDEPRAZ MONTE AVIC",
+     "regionID": "IT-23-AO-10"
+    },
+    {
+     "name": "B - VALLE DI CHAMPORCHER",
+     "regionID": "IT-23-AO-11"
+    },
+    {
+     "name": "A - BASSA VALTOURNENCHE CHATILLON",
+     "regionID": "IT-23-AO-05"
+    },
+    {
+     "name": "B - ALTA VALLE DI GRESSONEY",
+     "regionID": "IT-23-AO-06"
+    },
+    {
+     "name": "B - TESTATA VAL D'AYAS SAINT-JACQUES",
+     "regionID": "IT-23-AO-25"
+    },
+    {
+     "name": "A - QUART NUS",
+     "regionID": "IT-23-AO-03"
+    },
+    {
+     "name": "A - PONTEY",
+     "regionID": "IT-23-AO-26"
+    },
+    {
+     "name": "A - POLLEIN SAINT MARCEL",
+     "regionID": "IT-23-AO-04"
+    },
+    {
+     "name": "B - VALLI DI GRESSONEY, AYAS, CHAMPORCHER",
+     "regionID": "IT-23-AO-09"
+    },
+    {
+     "name": "B - MEDIA VAL D'AYAS BRUSSON",
+     "regionID": "IT-23-AO-07"
+    },
+    {
+     "name": "D - BASSA E MEDIA VALPELLINE",
+     "regionID": "IT-23-AO-19"
+    },
+    {
+     "name": "B - MEDIA VALLE DEL LYS",
+     "regionID": "IT-23-AO-08"
+    }
+   ]
+  }
+ ]
+}
