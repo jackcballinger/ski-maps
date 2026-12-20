@@ -5,8 +5,8 @@
 //     node status/run.mjs <liftie checkout> <out dir>
 //
 // Readers: Liftie's (github.com/pirxpilot/liftie, BSD-3-Clause), one per resort, which read each
-// resort's own lift status page. Readers of our own go in status/readers/<name>.mjs and are named
-// in sources.json the same way.
+// resort's own lift status page. Readers of our own go in status/readers/<name>.mjs (what they share
+// in status/lib) and are named in sources.json the same way.
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';

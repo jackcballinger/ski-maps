@@ -6,6 +6,78 @@
   "region": 3,
   "area": "ski-arlberg"
  },
+ "pisteur/kitzski": {
+  "reader": "micado",
+  "api": "https://www.kitzski.at/webapi/micadoweb?api=SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api",
+  "client": "https://sgm.kitzski.at",
+  "region": "kitzski",
+  "area": "kitzski-skiwelt"
+ },
+ "pisteur/damuels-mellau": {
+  "reader": "micado",
+  "api": "https://www.damuels-mellau.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api",
+  "client": "http://ski.damuels-mellau.at/",
+  "region": "damuels-mellau",
+  "season": "winter",
+  "area": "damuls-mellau"
+ },
+ "pisteur/skicircus": {
+  "reader": "saalbach",
+  "page": "https://www.saalbach.com/en/live-info/lifts-and-pistes",
+  "area": "skicircus"
+ },
+ "pisteur/snow-space-salzburg": {
+  "reader": "snow-space",
+  "page": "https://www.snow-space.com/openlifts",
+  "area": "snow-space-salzburg"
+ },
+ "pisteur/serfaus-fiss-ladis": {
+  "reader": "serfaus-fiss-ladis",
+  "page": "https://www.serfaus-fiss-ladis.at/en/live-info/skigebietsstatus",
+  "area": "serfaus-fiss-ladis"
+ },
+ "pisteur/schladming-dachstein": {
+  "reader": "planai",
+  "pages": [
+   "https://www.planai.at/en/info-service/mountain-report/planai_resort_6324",
+   "https://www.planai.at/en/info-service/mountain-report/hochwurzen_resort_6325",
+   "https://www.planai.at/en/info-service/mountain-report/hauser-kaibling_resort_6323",
+   "https://www.planai.at/en/info-service/mountain-report/reiteralm_resort_6326"
+  ],
+  "area": "schladming-dachstein"
+ },
+ "pisteur/silvretta-montafon": {
+  "reader": "silvretta-montafon",
+  "page": "https://www.silvretta-montafon.at/en/info-service/lift-info",
+  "area": "silvretta-montafon"
+ },
+ "pisteur/ok-bergbahnen": {
+  "reader": "ok-bergbahnen",
+  "page": "https://www.ok-bergbahnen.com/en/info-service/anlagen-pistenstatus/",
+  "area": "oberstdorf-kleinwalsertal"
+ },
+ "pisteur/arosa-lenzerheide": {
+  "reader": "arosa-lenzerheide",
+  "page": "https://arosalenzerheide.swiss/en/Lenzerheide/Up-to-date/Winter-sports-report",
+  "area": "arosa-lenzerheide"
+ },
+ "pisteur/davos-klosters": {
+  "reader": "davos",
+  "page": "https://api.davos.ch/en/discover/mountains-in-davos-klosters/winter-sports-report/lifts-and-piste-report",
+  "area": "davos-klosters"
+ },
+ "pisteur/zermatt": {
+  "reader": "zermatt",
+  "site": "https://www.matterhornparadise.ch",
+  "tabs": [
+   3000412,
+   3000413,
+   3000414,
+   3000415,
+   3000416
+  ],
+  "area": "zermatt-cervinia"
+ },
  "liftie/skiwelt": {
   "liftie": "skiwelt",
   "area": "kitzski-skiwelt"

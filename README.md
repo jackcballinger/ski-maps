@@ -38,8 +38,15 @@ Two more releases serve the app:
   went. Written every quarter of an hour by the **Lift status** workflow running `status/run.mjs`:
   - Liftie's readers (github.com/pirxpilot/liftie, BSD-3-Clause, pinned in the workflow) for the
     resorts in `status/sources.json` named `liftie/…`;
-  - our own readers in `status/readers/`, for those named `pisteur/…`. The first, `live-info-table`,
-    reads Ski Arlberg's lift table.
+  - our own readers in `status/readers/`, for those named `pisteur/…`, each reading the lift list a
+    resort shows on its own site: `live-info-table` (Ski Arlberg), `micado` (Micado's
+    SkigebieteManager, behind KitzSki's and Damüls-Mellau's sites, and others in Austria), `davos`
+    (Davos Klosters), and one per site for the Skicircus (`saalbach`), Snow Space Salzburg,
+    Serfaus-Fiss-Ladis, Schladming-Dachstein (`planai`), Silvretta Montafon, Oberstdorf and the
+    Kleinwalsertal (`ok-bergbahnen`), Arosa Lenzerheide and Zermatt. What they share is in
+    `status/lib/page.mjs`: a page's "open" (running today) becomes open, not yet open or closed by
+    the lift's hours, 08:30–16:30 where none are given. Tests against saved pages:
+    `node --test status/test/*.test.mjs`.
 
   To add a resort, add it to `sources.json` (and its feed to the app's `tools/areas.json`). A reader
   that stops finding lifts gets an empty bulletin, so the app never shows an old day as today.
