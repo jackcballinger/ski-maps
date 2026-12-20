@@ -1049,5 +1049,459 @@
   },
   "regions": [],
   "outside": 87
+ },
+ "beaver-creek": {
+  "name": "Beaver Creek",
+  "top": {
+   "lat": 39.56627,
+   "lon": -106.50847,
+   "ele": 3483
+  },
+  "bottom": {
+   "lat": 39.63308,
+   "lon": -106.525,
+   "ele": 2263
+  },
+  "regions": [],
+  "outside": 48
+ },
+ "keystone": {
+  "name": "Keystone",
+  "top": {
+   "lat": 39.56337,
+   "lon": -105.91466,
+   "ele": 3741
+  },
+  "bottom": {
+   "lat": 39.60454,
+   "lon": -105.95761,
+   "ele": 2831
+  },
+  "regions": [],
+  "outside": 40
+ },
+ "steamboat": {
+  "name": "Steamboat",
+  "top": {
+   "lat": 40.45511,
+   "lon": -106.74414,
+   "ele": 3206
+  },
+  "bottom": {
+   "lat": 40.45736,
+   "lon": -106.81247,
+   "ele": 2076
+  },
+  "regions": [],
+  "outside": 39
+ },
+ "telluride": {
+  "name": "Telluride",
+  "top": {
+   "lat": 37.89914,
+   "lon": -107.82259,
+   "ele": 3807
+  },
+  "bottom": {
+   "lat": 37.93716,
+   "lon": -107.82076,
+   "ele": 2666
+  },
+  "regions": [],
+  "outside": 39
+ },
+ "heavenly": {
+  "name": "Heavenly",
+  "top": {
+   "lat": 38.91738,
+   "lon": -119.90242,
+   "ele": 3032
+  },
+  "bottom": {
+   "lat": 38.95681,
+   "lon": -119.94268,
+   "ele": 1916
+  },
+  "regions": [],
+  "outside": 50
+ },
+ "killington": {
+  "name": "Killington",
+  "top": {
+   "lat": 43.60474,
+   "lon": -72.81869,
+   "ele": 1275
+  },
+  "bottom": {
+   "lat": 43.61456,
+   "lon": -72.7568,
+   "ele": 354
+  },
+  "regions": [],
+  "outside": 42
+ },
+ "stowe": {
+  "name": "Stowe",
+  "top": {
+   "lat": 44.52395,
+   "lon": -72.80794,
+   "ele": 1111
+  },
+  "bottom": {
+   "lat": 44.51074,
+   "lon": -72.76738,
+   "ele": 395
+  },
+  "regions": [],
+  "outside": 24
+ },
+ "mont-tremblant": {
+  "name": "Mont Tremblant",
+  "top": {
+   "lat": 46.22036,
+   "lon": -74.55337,
+   "ele": 873
+  },
+  "bottom": {
+   "lat": 46.20625,
+   "lon": -74.58382,
+   "ele": 231
+  },
+  "regions": [],
+  "outside": 32
+ },
+ "baqueira-beret": {
+  "name": "Baqueira Beret",
+  "top": {
+   "lat": 42.70939,
+   "lon": 0.99597,
+   "ele": 2582
+  },
+  "bottom": {
+   "lat": 42.69685,
+   "lon": 0.9341,
+   "ele": 1474
+  },
+  "regions": [
+   "ES-CT-L-01",
+   "ES-CT-L-04"
+  ],
+  "outside": 0
+ },
+ "formigal-panticosa": {
+  "name": "Formigal-Panticosa",
+  "top": {
+   "lat": 42.76084,
+   "lon": -0.41509,
+   "ele": 2265
+  },
+  "bottom": {
+   "lat": 42.72174,
+   "lon": -0.2804,
+   "ele": 1148
+  },
+  "regions": [],
+  "outside": 78
+ },
+ "grand-tourmalet": {
+  "name": "Grand Tourmalet",
+  "top": {
+   "lat": 42.93652,
+   "lon": 0.14143,
+   "ele": 2842
+  },
+  "bottom": {
+   "lat": 42.90322,
+   "lon": 0.10297,
+   "ele": 1462
+  },
+  "regions": [
+   "FR-66"
+  ],
+  "outside": 0
+ },
+ "saint-lary": {
+  "name": "Saint-Lary",
+  "top": {
+   "lat": 42.85059,
+   "lon": 0.22035,
+   "ele": 2479
+  },
+  "bottom": {
+   "lat": 42.81982,
+   "lon": 0.31913,
+   "ele": 813
+  },
+  "regions": [
+   "FR-67"
+  ],
+  "outside": 0
+ },
+ "peyragudes": {
+  "name": "Peyragudes",
+  "top": {
+   "lat": 42.76287,
+   "lon": 0.46147,
+   "ele": 2351
+  },
+  "bottom": {
+   "lat": 42.79934,
+   "lon": 0.41119,
+   "ele": 963
+  },
+  "regions": [
+   "FR-67",
+   "FR-68"
+  ],
+  "outside": 0
+ },
+ "pal-arinsal": {
+  "name": "Pal Arinsal",
+  "top": {
+   "lat": 42.56345,
+   "lon": 1.45336,
+   "ele": 2535
+  },
+  "bottom": {
+   "lat": 42.5473,
+   "lon": 1.51386,
+   "ele": 1238
+  },
+  "regions": [
+   "AD-01",
+   "AD-02",
+   "ES-CT-PA"
+  ],
+  "outside": 0
+ },
+ "ordino-arcalis": {
+  "name": "Ordino Arcalís",
+  "top": {
+   "lat": 42.63798,
+   "lon": 1.47441,
+   "ele": 2626
+  },
+  "bottom": {
+   "lat": 42.63154,
+   "lon": 1.50071,
+   "ele": 1948
+  },
+  "regions": [
+   "AD-01"
+  ],
+  "outside": 1
+ },
+ "madonna-di-campiglio": {
+  "name": "Madonna di Campiglio, Pinzolo & Folgarida-Marilleva",
+  "top": {
+   "lat": 46.21113,
+   "lon": 10.90211,
+   "ele": 2504
+  },
+  "bottom": {
+   "lat": 46.16352,
+   "lon": 10.76571,
+   "ele": 786
+  },
+  "regions": [
+   "IT-32-TN-04",
+   "IT-32-TN-05",
+   "IT-32-TN-19"
+  ],
+  "outside": 0
+ },
+ "monterosa-ski": {
+  "name": "Monterosa Ski",
+  "top": {
+   "lat": 45.89051,
+   "lon": 7.85717,
+   "ele": 3254
+  },
+  "bottom": {
+   "lat": 45.85329,
+   "lon": 7.93513,
+   "ele": 1214
+  },
+  "regions": [
+   "IT-21-VB-01",
+   "IT-23-AO-06",
+   "IT-23-AO-07",
+   "IT-23-AO-08",
+   "IT-23-AO-25"
+  ],
+  "outside": 0
+ },
+ "bormio": {
+  "name": "Bormio",
+  "top": {
+   "lat": 46.4205,
+   "lon": 10.41102,
+   "ele": 3001
+  },
+  "bottom": {
+   "lat": 46.46214,
+   "lon": 10.37244,
+   "ele": 1197
+  },
+  "regions": [
+   "IT-25-SO-03"
+  ],
+  "outside": 0
+ },
+ "civetta": {
+  "name": "Civetta",
+  "top": {
+   "lat": 46.42327,
+   "lon": 12.05022,
+   "ele": 2072
+  },
+  "bottom": {
+   "lat": 46.40524,
+   "lon": 12.02323,
+   "ele": 986
+  },
+  "regions": [
+   "IT-34-BL-01"
+  ],
+  "outside": 0
+ },
+ "tre-cime": {
+  "name": "3 Zinnen Dolomites",
+  "top": {
+   "lat": 46.71658,
+   "lon": 12.37445,
+   "ele": 2215
+  },
+  "bottom": {
+   "lat": 46.73164,
+   "lon": 12.32978,
+   "ele": 1134
+  },
+  "regions": [
+   "IT-32-BZ-19",
+   "IT-32-BZ-20",
+   "IT-34-BL-03"
+  ],
+  "outside": 0
+ },
+ "are": {
+  "name": "Åre",
+  "top": {
+   "lat": 63.42781,
+   "lon": 13.07818,
+   "ele": 1242
+  },
+  "bottom": {
+   "lat": 63.40337,
+   "lon": 13.05902,
+   "ele": 377
+  },
+  "regions": [],
+  "outside": 94
+ },
+ "trysil": {
+  "name": "Trysil",
+  "top": {
+   "lat": 61.30852,
+   "lon": 12.16949,
+   "ele": 1103
+  },
+  "bottom": {
+   "lat": 61.32871,
+   "lon": 12.22176,
+   "ele": 412
+  },
+  "regions": [],
+  "outside": 80
+ },
+ "levi": {
+  "name": "Levi",
+  "top": {
+   "lat": 67.78567,
+   "lon": 24.85581,
+   "ele": 499
+  },
+  "bottom": {
+   "lat": 67.76662,
+   "lon": 24.85951,
+   "ele": 203
+  },
+  "regions": [],
+  "outside": 54
+ },
+ "ruka": {
+  "name": "Ruka",
+  "top": {
+   "lat": 66.16513,
+   "lon": 29.15185,
+   "ele": 470
+  },
+  "bottom": {
+   "lat": 66.17155,
+   "lon": 29.13656,
+   "ele": 318
+  },
+  "regions": [],
+  "outside": 48
+ },
+ "niseko-united": {
+  "name": "Niseko United",
+  "top": {
+   "lat": 42.87082,
+   "lon": 140.6624,
+   "ele": 1179
+  },
+  "bottom": {
+   "lat": 42.85835,
+   "lon": 140.70201,
+   "ele": 260
+  },
+  "regions": [],
+  "outside": 64
+ },
+ "hakuba-valley": {
+  "name": "Hakuba Valley",
+  "top": {
+   "lat": 36.69697,
+   "lon": 137.79927,
+   "ele": 1831
+  },
+  "bottom": {
+   "lat": 36.71705,
+   "lon": 137.85862,
+   "ele": 747
+  },
+  "regions": [],
+  "outside": 152
+ },
+ "furano": {
+  "name": "Furano",
+  "top": {
+   "lat": 43.32432,
+   "lon": 142.31925,
+   "ele": 1061
+  },
+  "bottom": {
+   "lat": 43.3439,
+   "lon": 142.36011,
+   "ele": 234
+  },
+  "regions": [],
+  "outside": 20
+ },
+ "rusutsu": {
+  "name": "Rusutsu",
+  "top": {
+   "lat": 42.71068,
+   "lon": 140.92339,
+   "ele": 986
+  },
+  "bottom": {
+   "lat": 42.74653,
+   "lon": 140.90308,
+   "ele": 418
+  },
+  "regions": [],
+  "outside": 36
  }
 }
