@@ -1,0 +1,118 @@
+{
+ "bulletins": [
+  {
+   "bulletinID": "b9b6a24d-b45e-453a-b818-a2608366cf9f",
+   "publicationTime": "2026-12-20T16:00:00Z",
+   "validTime": {
+    "startTime": "2026-12-20T16:00:00Z",
+    "endTime": "2026-12-21T16:00:00Z"
+   },
+   "unscheduled": false,
+   "dangerRatings": [
+    {
+     "mainValue": "moderate",
+     "elevation": {
+      "upperBound": "2200"
+     },
+     "validTimePeriod": "all_day"
+    },
+    {
+     "mainValue": "considerable",
+     "elevation": {
+      "lowerBound": "2200"
+     },
+     "validTimePeriod": "all_day"
+    }
+   ],
+   "regions": [
+    {
+     "name": "Silvretta West",
+     "regionID": "AT-08-06"
+    }
+   ]
+  },
+  {
+   "bulletinID": "0f4d0669-07e7-4388-bd68-44f68d6cd377",
+   "publicationTime": "2026-12-20T16:00:00Z",
+   "validTime": {
+    "startTime": "2026-12-20T16:00:00Z",
+    "endTime": "2026-12-21T16:00:00Z"
+   },
+   "unscheduled": false,
+   "dangerRatings": [
+    {
+     "mainValue": "moderate",
+     "validTimePeriod": "all_day"
+    }
+   ],
+   "regions": [
+    {
+     "name": "Bregenzerwald Mountains",
+     "regionID": "AT-08-01"
+    }
+   ]
+  },
+  {
+   "bulletinID": "3537f46f-2da9-4206-9fdd-26fe9ef9dc9b",
+   "publicationTime": "2026-12-20T16:00:00Z",
+   "validTime": {
+    "startTime": "2026-12-20T16:00:00Z",
+    "endTime": "2026-12-21T16:00:00Z"
+   },
+   "unscheduled": false,
+   "dangerRatings": [
+    {
+     "mainValue": "moderate",
+     "validTimePeriod": "all_day"
+    }
+   ],
+   "regions": [
+    {
+     "name": "Rätikon East",
+     "regionID": "AT-08-05-01"
+    },
+    {
+     "name": "Rätikon West",
+     "regionID": "AT-08-05-02"
+    },
+    {
+     "name": "Lechquellen Mountains",
+     "regionID": "AT-08-03-02"
+    },
+    {
+     "name": "Allgäu Alps West",
+     "regionID": "AT-08-02"
+    },
+    {
+     "name": "Lechtal Alps Vorarlberg",
+     "regionID": "AT-08-03-01"
+    },
+    {
+     "name": "Verwall Mountains West",
+     "regionID": "AT-08-04"
+    }
+   ]
+  },
+  {
+   "bulletinID": "04ff8c07-9903-44e7-9064-fd0df6a7a6d8",
+   "publicationTime": "2026-12-20T16:00:00Z",
+   "validTime": {
+    "startTime": "2026-12-20T16:00:00Z",
+    "endTime": "2026-12-21T16:00:00Z"
+   },
+   "unscheduled": false,
+   "dangerRatings": [
+    {
+     "mainValue": "low",
+     "validTimePeriod": "all_day"
+    }
+   ],
+   "regions": [
+    {
+     "name": "Pre Alps",
+     "regionID": "AT-08-07"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "_about": "The avalanche warning services whose bulletins conditions/run.mjs reads: openly published CAAMLv6 JSON under CC BY 4.0 (see conditions/README.md for each one's terms). Keys are EAWS provider ids (gitlab.com/eaws/eaws-regions). Services not listed (Météo-France, Andorra, North America) aren't read, and areas there get no avalanche level.",
+ "AT-02": {
+  "name": "Avalanche Warning Service Carinthia",
+  "credit": "Avalanche Warning Service Carinthia, Office of the Carinthian Provincial Government (avalanche.report), CC BY 4.0",
+  "api": "https://avalanche.report/bulletins/latest/AT-02_en_CAAMLv6.json",
+  "link": "https://avalanche.report/bulletin/{date}"
+ },
+ "AT-05": {
+  "name": "Avalanche Warning Service Salzburg",
+  "credit": "Lawinenwarndienst Salzburg (lawinen-warnung.eu), CC BY 4.0",
+  "api": "https://static.at-05.lawinen-warnung.eu/bulletins/latest/AT-05_en_CAAMLv6.json",
+  "link": "https://lawinen-warnung.eu/bulletin/{date}"
+ },
+ "AT-06": {
+  "name": "Avalanche Warning Service Styria",
+  "credit": "Lawinenwarndienst Steiermark (lawinen-warnung.eu), CC BY 4.0",
+  "api": "https://static.at-06.lawinen-warnung.eu/bulletins/latest/AT-06_en_CAAMLv6.json",
+  "link": "https://lawinen-warnung.eu/bulletin/{date}"
+ },
+ "AT-07": {
+  "name": "Avalanche Warning Service Tyrol",
+  "credit": "Avalanche Warning Service of the Province of Tyrol (avalanche.report), CC BY 4.0",
+  "api": "https://avalanche.report/bulletins/latest/AT-07_en_CAAMLv6.json",
+  "link": "https://avalanche.report/bulletin/{date}"
+ },
+ "AT-08": {
+  "name": "Avalanche Warning Service Vorarlberg",
+  "credit": "Lawinenwarndienst Vorarlberg (lawinen-warnung.eu), CC BY 4.0",
+  "api": "https://static.at-08.lawinen-warnung.eu/bulletins/latest/AT-08_en_CAAMLv6.json",
+  "link": "https://lawinen-warnung.eu/bulletin/{date}"
+ },
+ "DE-BY": {
+  "name": "Bavarian Avalanche Warning Service",
+  "credit": "Lawinenwarndienst Bayern (lawinen-warnung.eu), CC BY 4.0",
+  "api": "https://static.de-by.lawinen-warnung.eu/bulletins/latest/DE-BY_en_CAAMLv6.json",
+  "link": "https://lawinen-warnung.eu/bulletin/{date}"
+ },
+ "IT-32-BZ": {
+  "name": "Avalanche Warning Service South Tyrol",
+  "credit": "Avalanche Warning Service of the Autonomous Province of Bolzano (avalanche.report), CC BY 4.0",
+  "api": "https://avalanche.report/bulletins/latest/IT-32-BZ_en_CAAMLv6.json",
+  "link": "https://avalanche.report/bulletin/{date}"
+ },
+ "IT-32-TN": {
+  "name": "Avalanche Warning Service Trentino",
+  "credit": "Avalanche Warning Service of the Autonomous Province of Trento (avalanche.report), CC BY 4.0",
+  "api": "https://avalanche.report/bulletins/latest/IT-32-TN_en_CAAMLv6.json",
+  "link": "https://avalanche.report/bulletin/{date}"
+ },
+ "CH": {
+  "name": "WSL Institute for Snow and Avalanche Research SLF",
+  "credit": "WSL Institute for Snow and Avalanche Research SLF (www.slf.ch), CC BY 4.0",
+  "api": "https://aws.slf.ch/api/bulletin/caaml/en/json",
+  "link": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/"
+ },
+ "IT-21": {
+  "name": "AINEVA Piemonte (Arpa Piemonte)",
+  "credit": "Agenzia Regionale per la Protezione Ambientale del Piemonte, via AINEVA (bollettini.aineva.it), CC BY 4.0",
+  "api": "https://bollettini.aineva.it/albina_files/latest/IT-21_en_CAAMLv6.json",
+  "link": "https://bollettini-en.aineva.it/bulletin/{date}"
+ },
+ "IT-23": {
+  "name": "AINEVA Valle d'Aosta",
+  "credit": "Regione Autonoma Valle d'Aosta, via AINEVA (bollettini.aineva.it), CC BY 4.0",
+  "api": "https://bollettini.aineva.it/albina_files/latest/IT-23_en_CAAMLv6.json",
+  "link": "https://bollettini-en.aineva.it/bulletin/{date}"
+ },
+ "IT-25": {
+  "name": "AINEVA Lombardia (ARPA Lombardia)",
+  "credit": "Centro Nivometeorologico di ARPA Lombardia, via AINEVA (bollettini.aineva.it), CC BY 4.0",
+  "api": "https://bollettini.aineva.it/albina_files/latest/IT-25_en_CAAMLv6.json",
+  "link": "https://bollettini-en.aineva.it/bulletin/{date}"
+ },
+ "IT-34": {
+  "name": "AINEVA Veneto (ARPAV)",
+  "credit": "Agenzia Regionale per la Prevenzione e Protezione Ambientale del Veneto, via AINEVA (bollettini.aineva.it), CC BY 4.0",
+  "api": "https://bollettini.aineva.it/albina_files/latest/IT-34_en_CAAMLv6.json",
+  "link": "https://bollettini-en.aineva.it/bulletin/{date}"
+ }
+}
