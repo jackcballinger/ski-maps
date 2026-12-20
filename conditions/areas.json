@@ -649,5 +649,405 @@
   },
   "regions": [],
   "outside": 58
+ },
+ "ischgl-samnaun": {
+  "name": "Silvretta Arena Ischgl-Samnaun",
+  "top": {
+   "lat": 46.97014,
+   "lon": 10.33422,
+   "ele": 2857
+  },
+  "bottom": {
+   "lat": 47.01014,
+   "lon": 10.28801,
+   "ele": 1354
+  },
+  "regions": [
+   "AT-07-12",
+   "AT-07-13",
+   "CH-7121"
+  ],
+  "outside": 2
+ },
+ "soelden": {
+  "name": "Sölden",
+  "top": {
+   "lat": 46.92586,
+   "lon": 10.92951,
+   "ele": 3236
+  },
+  "bottom": {
+   "lat": 46.9725,
+   "lon": 11.00868,
+   "ele": 1347
+  },
+  "regions": [
+   "AT-07-20"
+  ],
+  "outside": 0
+ },
+ "obergurgl-hochgurgl": {
+  "name": "Obergurgl-Hochgurgl",
+  "top": {
+   "lat": 46.88028,
+   "lon": 11.08382,
+   "ele": 2993
+  },
+  "bottom": {
+   "lat": 46.8978,
+   "lon": 11.04074,
+   "ele": 1785
+  },
+  "regions": [
+   "AT-07-21"
+  ],
+  "outside": 0
+ },
+ "stubai-glacier": {
+  "name": "Stubai Glacier",
+  "top": {
+   "lat": 46.98059,
+   "lon": 11.10435,
+   "ele": 3199
+  },
+  "bottom": {
+   "lat": 47.01327,
+   "lon": 11.16218,
+   "ele": 1687
+  },
+  "regions": [
+   "AT-07-22"
+  ],
+  "outside": 0
+ },
+ "mayrhofen-hintertux": {
+  "name": "Mayrhofen, Tux-Finkenberg & Hintertux Glacier",
+  "top": {
+   "lat": 47.06364,
+   "lon": 11.67953,
+   "ele": 3232
+  },
+  "bottom": {
+   "lat": 47.18846,
+   "lon": 11.85889,
+   "ele": 615
+  },
+  "regions": [
+   "AT-07-15",
+   "AT-07-16",
+   "AT-07-23-01",
+   "AT-07-23-02"
+  ],
+  "outside": 0
+ },
+ "zell-am-see-kaprun": {
+  "name": "Zell am See-Kaprun",
+  "top": {
+   "lat": 47.18924,
+   "lon": 12.68517,
+   "ele": 3028
+  },
+  "bottom": {
+   "lat": 47.30094,
+   "lon": 12.78989,
+   "ele": 755
+  },
+  "regions": [
+   "AT-05-10",
+   "AT-05-14"
+  ],
+  "outside": 0
+ },
+ "ski-gastein": {
+  "name": "Ski amadé Gastein",
+  "top": {
+   "lat": 47.05502,
+   "lon": 13.09812,
+   "ele": 2638
+  },
+  "bottom": {
+   "lat": 47.16777,
+   "lon": 13.09823,
+   "ele": 840
+  },
+  "regions": [
+   "AT-05-05",
+   "AT-05-09"
+  ],
+  "outside": 0
+ },
+ "saas-fee": {
+  "name": "Saas-Fee & Saastal",
+  "top": {
+   "lat": 46.05139,
+   "lon": 7.89805,
+   "ele": 3568
+  },
+  "bottom": {
+   "lat": 46.15683,
+   "lon": 7.92569,
+   "ele": 1474
+  },
+  "regions": [
+   "CH-4223",
+   "CH-4225"
+  ],
+  "outside": 0
+ },
+ "st-moritz": {
+  "name": "St. Moritz (Corviglia, Corvatsch, Diavolezza)",
+  "top": {
+   "lat": 46.41803,
+   "lon": 9.82139,
+   "ele": 3294
+  },
+  "bottom": {
+   "lat": 46.51316,
+   "lon": 9.85429,
+   "ele": 1735
+  },
+  "regions": [
+   "CH-7111",
+   "CH-7112",
+   "CH-7114"
+  ],
+  "outside": 0
+ },
+ "laax": {
+  "name": "Laax Flims Falera",
+  "top": {
+   "lat": 46.87784,
+   "lon": 9.15411,
+   "ele": 2972
+  },
+  "bottom": {
+   "lat": 46.81989,
+   "lon": 9.26276,
+   "ele": 1085
+  },
+  "regions": [
+   "CH-3113",
+   "CH-5124"
+  ],
+  "outside": 0
+ },
+ "jungfrau": {
+  "name": "Jungfrau Region (Grindelwald, Wengen, Mürren)",
+  "top": {
+   "lat": 46.55736,
+   "lon": 7.83538,
+   "ele": 2945
+  },
+  "bottom": {
+   "lat": 46.59461,
+   "lon": 7.90929,
+   "ele": 786
+  },
+  "regions": [
+   "CH-1233",
+   "CH-1234",
+   "CH-1242",
+   "CH-1243"
+  ],
+  "outside": 0
+ },
+ "engelberg-titlis": {
+  "name": "Engelberg-Titlis",
+  "top": {
+   "lat": 46.77085,
+   "lon": 8.42639,
+   "ele": 3024
+  },
+  "bottom": {
+   "lat": 46.81622,
+   "lon": 8.39665,
+   "ele": 998
+  },
+  "regions": [
+   "CH-1246",
+   "CH-2122"
+  ],
+  "outside": 0
+ },
+ "val-cenis": {
+  "name": "Val Cenis",
+  "top": {
+   "lat": 45.26122,
+   "lon": 6.93306,
+   "ele": 2736
+  },
+  "bottom": {
+   "lat": 45.27364,
+   "lon": 6.81676,
+   "ele": 1304
+  },
+  "regions": [
+   "FR-11"
+  ],
+  "outside": 0
+ },
+ "espace-san-bernardo": {
+  "name": "La Rosière & La Thuile (Espace San Bernardo)",
+  "top": {
+   "lat": 45.66373,
+   "lon": 6.89702,
+   "ele": 2789
+  },
+  "bottom": {
+   "lat": 45.6334,
+   "lon": 6.82324,
+   "ele": 1193
+  },
+  "regions": [
+   "FR-06",
+   "IT-23-AO-15"
+  ],
+  "outside": 0
+ },
+ "cortina": {
+  "name": "Cortina d'Ampezzo",
+  "top": {
+   "lat": 46.55175,
+   "lon": 12.06764,
+   "ele": 3098
+  },
+  "bottom": {
+   "lat": 46.54576,
+   "lon": 12.13142,
+   "ele": 1212
+  },
+  "regions": [
+   "IT-34-BL-01",
+   "IT-34-BL-02"
+  ],
+  "outside": 0
+ },
+ "kronplatz": {
+  "name": "Kronplatz / Plan de Corones",
+  "top": {
+   "lat": 46.7379,
+   "lon": 11.95853,
+   "ele": 2272
+  },
+  "bottom": {
+   "lat": 46.79024,
+   "lon": 11.97811,
+   "ele": 923
+  },
+  "regions": [
+   "IT-32-BZ-12",
+   "IT-32-BZ-19"
+  ],
+  "outside": 0
+ },
+ "livigno": {
+  "name": "Livigno",
+  "top": {
+   "lat": 46.52644,
+   "lon": 10.09067,
+   "ele": 2785
+  },
+  "bottom": {
+   "lat": 46.54814,
+   "lon": 10.13773,
+   "ele": 1812
+  },
+  "regions": [
+   "IT-25-SO-03"
+  ],
+  "outside": 0
+ },
+ "courmayeur": {
+  "name": "Courmayeur",
+  "top": {
+   "lat": 45.84579,
+   "lon": 6.93191,
+   "ele": 3429
+  },
+  "bottom": {
+   "lat": 45.79259,
+   "lon": 6.96383,
+   "ele": 1203
+  },
+  "regions": [
+   "IT-23-AO-14",
+   "IT-23-AO-22"
+  ],
+  "outside": 0
+ },
+ "vail": {
+  "name": "Vail",
+  "top": {
+   "lat": 39.57305,
+   "lon": -106.30792,
+   "ele": 3521
+  },
+  "bottom": {
+   "lat": 39.63812,
+   "lon": -106.40166,
+   "ele": 2453
+  },
+  "regions": [],
+  "outside": 64
+ },
+ "breckenridge": {
+  "name": "Breckenridge",
+  "top": {
+   "lat": 39.47273,
+   "lon": -106.10129,
+   "ele": 3911
+  },
+  "bottom": {
+   "lat": 39.48541,
+   "lon": -106.04764,
+   "ele": 2911
+  },
+  "regions": [],
+  "outside": 69
+ },
+ "jackson-hole": {
+  "name": "Jackson Hole",
+  "top": {
+   "lat": 43.59718,
+   "lon": -110.87037,
+   "ele": 3166
+  },
+  "bottom": {
+   "lat": 43.58754,
+   "lon": -110.82789,
+   "ele": 1927
+  },
+  "regions": [],
+  "outside": 33
+ },
+ "mammoth": {
+  "name": "Mammoth Mountain",
+  "top": {
+   "lat": 37.63065,
+   "lon": -119.03323,
+   "ele": 3348
+  },
+  "bottom": {
+   "lat": 37.65003,
+   "lon": -118.98528,
+   "ele": 2460
+  },
+  "regions": [],
+  "outside": 55
+ },
+ "palisades-tahoe": {
+  "name": "Palisades Tahoe",
+  "top": {
+   "lat": 39.19242,
+   "lon": -120.2761,
+   "ele": 2660
+  },
+  "bottom": {
+   "lat": 39.19637,
+   "lon": -120.22914,
+   "ele": 1889
+  },
+  "regions": [],
+  "outside": 87
  }
 }
