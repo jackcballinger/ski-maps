@@ -1,0 +1,947 @@
+{
+ "lifts": [
+  {
+   "name": "Village Express (A)",
+   "info": null,
+   "type": "6person chair",
+   "class": "6h",
+   "open_today": "9:30-19:00",
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "9:30-19:00"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "9:30-19:00"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "9:30-19:00"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "9:30-19:00"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "9:30-14:00"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "11:30-23:00"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "9:30-19:00"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "9:30-19:00"
+    }
+   ]
+  },
+  {
+   "name": "Village-2-Valley Gondola (B)",
+   "info": null,
+   "type": "Scenic gondola",
+   "class": "GO",
+   "open_today": "9:30-23:00",
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "9:30-23:00"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "9:30-23:00"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "9:30-23:00"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "9:30-23:00"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "9:30-22:00"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "11:30-23:00"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "9:30-23:00"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "9:30-23:00"
+    }
+   ]
+  },
+  {
+   "name": "Talvijärvi (C)",
+   "info": null,
+   "type": "T-bar",
+   "class": "ankkuri",
+   "open_today": "10:00-19:00",
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "10:00-19:00"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "10:00-19:00"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "10:00-19:00"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "10:00-19:00"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "10:00-14:00"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "12:00-19:00"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "10:00-19:00"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "10:00-19:00"
+    }
+   ]
+  },
+  {
+   "name": "Kelo (E)",
+   "info": null,
+   "type": "T-bar",
+   "class": "ankkuri",
+   "open_today": "09:30-19:00",
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "09:30-19:00"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "09:30-19:00"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "09:30-19:00"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "09:30-19:00"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "09:30-14:00"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "12:00-21:00"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "09:30-19:00"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "09:30-19:00"
+    }
+   ]
+  },
+  {
+   "name": "Pessari (F)",
+   "info": null,
+   "type": "T-bar",
+   "class": "ankkuri",
+   "open_today": "10:00-18:00",
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "10:00-14:00"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "12:00-18:00"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "10:00-18:00"
+    }
+   ]
+  },
+  {
+   "name": "Saarua III (G)",
+   "info": null,
+   "type": "3person chair",
+   "class": "3h",
+   "open_today": "10:00-17:45",
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "10:00-17:45"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "10:00-17:45"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "10:00-17:45"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "10:00-17:45"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "10:00-14:00"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "12:00-17:45"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "10:00-17:45"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "10:00-17:45"
+    }
+   ]
+  },
+  {
+   "name": "Saarua Express (H)",
+   "info": null,
+   "type": "4person chair",
+   "class": "4h",
+   "open_today": "9:30-19:00",
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "9:30-19:00"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "9:30-19:00"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "9:30-19:00"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "9:30-19:00"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "9:30-14:00"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "11:30-23:00"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "9:30-19:00"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "9:30-19:00"
+    }
+   ]
+  },
+  {
+   "name": "Saarua T-bar (I)",
+   "info": null,
+   "type": "T-bar",
+   "class": "ankkuri",
+   "open_today": null,
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "12:00-x"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "Closed"
+    }
+   ]
+  },
+  {
+   "name": "Magic carpet 20m (D)",
+   "info": null,
+   "type": "Magic carpet",
+   "class": "taikamatto",
+   "open_today": null,
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "12:00-x"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "Closed"
+    }
+   ]
+  },
+  {
+   "name": "Magic carpet 30m (K)",
+   "info": null,
+   "type": "Magic carpet",
+   "class": "taikamatto",
+   "open_today": "10:00-18:00",
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "10:00-14:00"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "12:00-18:00"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "10:00-18:00"
+    }
+   ]
+  },
+  {
+   "name": "Magic carpet 80m (L)",
+   "info": null,
+   "type": "Magic carpet",
+   "class": "taikamatto",
+   "open_today": "10:00-18:00",
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "10:00-14:00"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "12:00-18:00"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "10:00-18:00"
+    }
+   ]
+  },
+  {
+   "name": "Magic carpet 50m (T)",
+   "info": null,
+   "type": "Magic carpet",
+   "class": "taikamatto",
+   "open_today": "10:00-18:00",
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "10:00-14:00"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "12:00-18:00"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "10:00-18:00"
+    }
+   ]
+  },
+  {
+   "name": "Magic carpet 50m (U)",
+   "info": null,
+   "type": "Magic carpet",
+   "class": "taikamatto",
+   "open_today": "10:00-18:00",
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "10:00-14:00"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "12:00-18:00"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "10:00-18:00"
+    }
+   ]
+  },
+  {
+   "name": "Magic carpet 115m (V)",
+   "info": "Only tubing users. Not for skiers.",
+   "type": "Magic carpet",
+   "class": "taikamatto",
+   "open_today": "10:00-18:00",
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "10:00-14:00"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "12:00-18:00"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "10:00-18:00"
+    }
+   ]
+  },
+  {
+   "name": "Bistro Lift (J)",
+   "info": null,
+   "type": "Platter",
+   "class": "lautanen",
+   "open_today": "10:00-18:00",
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "10:00-14:00"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "12:00-18:00"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "10:00-18:00"
+    }
+   ]
+  },
+  {
+   "name": "Vuosseli T-bar (M)",
+   "info": null,
+   "type": "T-bar",
+   "class": "ankkuri",
+   "open_today": "10:00-18:00",
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "10:00-14:00"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "12:00-18:00"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "10:00-18:00"
+    }
+   ]
+  },
+  {
+   "name": "Vuosseli Express (N)",
+   "info": null,
+   "type": "6person chair",
+   "class": "6h",
+   "open_today": "9:30-19:00",
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "9:30-19:00"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "9:30-19:00"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "9:30-19:00"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "9:30-19:00"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "9:30-14:00"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "11:30-23:00"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "9:30-19:00"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "9:30-19:00"
+    }
+   ]
+  },
+  {
+   "name": "Corner Lift (O)",
+   "info": null,
+   "type": "T-bar",
+   "class": "ankkuri",
+   "open_today": "10:00-18:00",
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "10:00-14:00"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "12:00-18:00"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "10:00-18:00"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "10:00-18:00"
+    }
+   ]
+  },
+  {
+   "name": "Middle Lift (P)",
+   "info": null,
+   "type": "Platter",
+   "class": "lautanen",
+   "open_today": null,
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "12:00-x"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "Closed"
+    }
+   ]
+  },
+  {
+   "name": "Masto Express (Q)",
+   "info": null,
+   "type": "8person chair",
+   "class": "8h",
+   "open_today": null,
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "11:30-x"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "Closed"
+    }
+   ]
+  },
+  {
+   "name": "Masto T-bar (R)",
+   "info": null,
+   "type": "T-bar",
+   "class": "ankkuri",
+   "open_today": null,
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "12:00-x"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "Closed"
+    }
+   ]
+  },
+  {
+   "name": "MastonAitio (S)",
+   "info": null,
+   "type": "Rope lift",
+   "class": "naruhissi",
+   "open_today": null,
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "12:00-x"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "Closed"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "Closed"
+    }
+   ]
+  },
+  {
+   "name": "Ruka Coaster",
+   "info": null,
+   "type": "",
+   "class": "ruka_coaster",
+   "open_today": "13:30-21:30",
+   "opening_hours": [
+    {
+     "weekday": "Sun",
+     "opens": "13:30-21:30"
+    },
+    {
+     "weekday": "Mon",
+     "opens": "13:30-21:30"
+    },
+    {
+     "weekday": "Tue",
+     "opens": "13:30-21:30"
+    },
+    {
+     "weekday": "Wed",
+     "opens": "13:30-21:30"
+    },
+    {
+     "weekday": "Thu",
+     "opens": "13:30-21:30"
+    },
+    {
+     "weekday": "Fri",
+     "opens": "13:30-21:30"
+    },
+    {
+     "weekday": "Sat",
+     "opens": "13:30-21:30"
+    },
+    {
+     "weekday": "Sun",
+     "opens": "13:30-21:30"
+    }
+   ]
+  }
+ ]
+}

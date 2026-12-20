@@ -10,6 +10,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { aliased } from './lib/page.mjs';
 
 const [liftieDir, outDir] = process.argv.slice(2).map(p => resolve(p));
 if (!liftieDir || !outDir) { console.error('usage: run.mjs <liftie checkout> <out dir>'); process.exit(2); }
@@ -39,8 +40,8 @@ let failed = 0;
 for (const [slug, src] of Object.entries(sources)) {
   if (slug.startsWith('_')) continue;
   try {
-    const lifts = src.liftie ? await viaLiftie(src.liftie)
-      : await (await import(pathToFileURL(join(here, 'readers', `${src.reader}.mjs`)).href)).default(src);
+    const lifts = aliased(src.liftie ? await viaLiftie(src.liftie)
+      : await (await import(pathToFileURL(join(here, 'readers', `${src.reader}.mjs`)).href)).default(src), src.aliases);
     // A reader that finds nothing has most likely met a changed page.
     if (!lifts.length) throw new Error('no lifts found on the page');
     const now = new Date().toISOString();
