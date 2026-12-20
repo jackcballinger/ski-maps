@@ -550,5 +550,285 @@
  "liftie/niseko": {
   "liftie": "niseko",
   "area": "niseko-united"
+ },
+ "pisteur/crans-montana": {
+  "reader": "infosnow",
+  "resorts": [
+   141
+  ],
+  "area": "crans-montana",
+  "zone": "Europe/Zurich"
+ },
+ "pisteur/adelboden-lenk": {
+  "reader": "infosnow",
+  "resorts": [
+   62,
+   59
+  ],
+  "area": "adelboden-lenk",
+  "zone": "Europe/Zurich"
+ },
+ "pisteur/gstaad": {
+  "reader": "infosnow",
+  "resorts": [
+   39
+  ],
+  "area": "gstaad",
+  "zone": "Europe/Zurich",
+  "aliases": {
+   "Chalberhöni - Vorderes Eggli": "Chalberhöni - Vorders Eggli"
+  }
+ },
+ "pisteur/andermatt-sedrun": {
+  "reader": "infosnow",
+  "resorts": [
+   185,
+   55
+  ],
+  "area": "andermatt-sedrun",
+  "zone": "Europe/Zurich"
+ },
+ "pisteur/flumserberg": {
+  "reader": "infosnow",
+  "resorts": [
+   37
+  ],
+  "area": "flumserberg",
+  "zone": "Europe/Zurich"
+ },
+ "pisteur/villars-diablerets": {
+  "reader": "infosnow",
+  "resorts": [
+   60,
+   105,
+   50
+  ],
+  "area": "villars-diablerets",
+  "zone": "Europe/Zurich",
+  "aliases": {
+   "Chaux Ronde I & II": [
+    "Chaux Ronde 1",
+    "Chaux Ronde 2"
+   ],
+   "Conche - Mi Louissalet": "Conche - Mi Laouissalet"
+  }
+ },
+ "pisteur/obertauern": {
+  "reader": "obertauern",
+  "page": "https://www.obertauern.com/liftanlagen.html",
+  "area": "obertauern"
+ },
+ "pisteur/hochkoenig": {
+  "reader": "micado-liftstate",
+  "page": "https://www.hochkoenig.at/en/winter/ski-area/cable-cars-live.html",
+  "area": "hochkoenig"
+ },
+ "pisteur/ski-juwel": {
+  "reader": "skijuwel",
+  "page": "https://www.skijuwel.com/en/winter/lifts-and-pistes",
+  "area": "ski-juwel",
+  "aliases": {
+   "Verbindungsbahn Sektion I": "Verbindungsbahn Alpbach-Wildschönau Sektion 1",
+   "Verbindungsbahn Sektion II": "Verbindungsbahn Alpbach-Wildschönau Sektion 2",
+   "Wiedersbergerhornbahn I": "Wiedersbergerhornbahn (Sektion I)",
+   "Wiedersbergerhornbahn II": "Wiedersbergerhornbahn (Sektion II)"
+  }
+ },
+ "pisteur/st-johann-tirol": {
+  "reader": "micado",
+  "api": "https://www.bergbahnen-stjohann.at/SkigebieteManager/Micado.SkigebieteManager.Plugin.FacilityApi/ListFacilities.api",
+  "client": "http://sgm.bergbahnen-stjohann.at/",
+  "region": "stjohann",
+  "area": "st-johann-tirol"
+ },
+ "pisteur/wildkogel": {
+  "reader": "micado-facilities",
+  "page": "https://www.wildkogel-arena.at/en/mountain-lifts-wildkogel/facilities-slopes.html",
+  "area": "wildkogel",
+  "aliases": {
+   "XX Dürnbach": "Dürrnbach",
+   "XIII Eggerfeld Anfängerlift": "Eggerfeld"
+  }
+ },
+ "pisteur/kaunertal": {
+  "reader": "kaunertal",
+  "page": "https://www.kaunertaler-gletscher.at/en/kaunertal-glacier/service-und-informations/opening-hours.html",
+  "area": "kaunertal",
+  "aliases": {
+   "Nörderjoch": "Nörderjoch I"
+  }
+ },
+ "pisteur/nassfeld": {
+  "reader": "nassfeld",
+  "page": "https://www.nassfeld.at/de/Winter-World/Sun-Ski-World/Skigebiet-Nassfeld/Anlagen",
+  "area": "nassfeld"
+ },
+ "pisteur/bad-kleinkirchheim": {
+  "reader": "webx-feratel-table",
+  "page": "https://www.badkleinkirchheim.com/en/skiing-area/slopes-lifts/",
+  "area": "bad-kleinkirchheim",
+  "aliases": {
+   "BPB Brunnach": "Biosphärenparkbahn Brunnach"
+  }
+ },
+ "pisteur/hochoetz-kuehtai": {
+  "reader": "oetztal",
+  "page": "https://www.oetztal.com/en/live-information/status?region=130507&card=lifts",
+  "area": "hochoetz-kuehtai",
+  "aliases": {
+   "8 EUB Acherkogel": "Acherkogelbahn",
+   "8 EUB Ochsengarten": "Ochsengartenbahn",
+   "6 KSB Wetterkreuz mit Haube": "Wetterkreuzbahn",
+   "6-CLD-B Kuehtaile": "Kühtaile",
+   "4 KSB Brunnenkopf": "Brunnenkopf",
+   "Wiesenlift": "Balbach Wiesenlift"
+  }
+ },
+ "pisteur/axamer-lizum": {
+  "reader": "axamer-lizum",
+  "page": "https://www.axamer-lizum.at/winter/skigebiet",
+  "area": "axamer-lizum",
+  "aliases": {
+   "Hoadlbahn I": "Hoadlbahn",
+   "Hoadlbahn II": "Hoadlbahn"
+  }
+ },
+ "pisteur/planneralm": {
+  "reader": "planneralm",
+  "page": "https://www.planneralm.at/de/page/31/betriebszeiten",
+  "area": "planneralm",
+  "aliases": {
+   "Plannerjet": "Rotbühelbahn (Planner-Jet)"
+  }
+ },
+ "pisteur/garmisch-zugspitze": {
+  "reader": "zugspitze",
+  "page": "https://zugspitze.de/anlagen",
+  "areas": [
+   "zugspitze",
+   "garmisch-classic"
+  ],
+  "zone": "Europe/Berlin",
+  "area": "garmisch-zugspitze",
+  "aliases": {
+   "Zahnradbahn": "Bayerische Zugspitzbahn"
+  }
+ },
+ "pisteur/pontedilegno-tonale": {
+  "reader": "pontedilegno-tonale",
+  "page": "https://www.pontedilegnotonale.com/it/ponte-di-legno-tonale-sci/impianti/",
+  "area": "tonale-ponte-di-legno",
+  "zone": "Europe/Rome",
+  "aliases": {
+   "Ponte di Legno - Stazione intermedia (Colonia Vigili)": "Ponte di Legno - Colonia Vigili",
+   "Stazione intermedia (Colonia Vigili) - Tonale": "Colonia Vigili - Tonale",
+   "Corno d'Aola-Angelo": "Valbione-Corno d'Aola-Angelo",
+   "Presena": "Ghiacciaio Presena",
+   "Contrabbandieri": "Seggiovia Passo Contrabbandieri"
+  }
+ },
+ "pisteur/pila": {
+  "reader": "cdh-viewer",
+  "page": "https://pila.it/tempo-reale/apertura-piste-impianti/",
+  "area": "pila",
+  "zone": "Europe/Rome",
+  "aliases": {
+   "Aosta - Pila": [
+    "Aosta / Aoste - Les Fleurs",
+    "Les Fleurs - Plan Praz",
+    "Plan Praz - Pila"
+   ],
+   "Gorraz Gran Grimod": "Gorraz - Grand Grimod"
+  }
+ },
+ "pisteur/madesimo": {
+  "reader": "skiarea-valchiavenna",
+  "page": "https://www.skiareavalchiavenna.it/impianti-ski/",
+  "area": "madesimo",
+  "zone": "Europe/Rome"
+ },
+ "pisteur/carezza": {
+  "reader": "carezza",
+  "page": "https://carezza.it/en/lift-systems/ski-area/lifts-slopes",
+  "area": "carezza",
+  "zone": "Europe/Rome",
+  "aliases": {
+   "Koenig Laurin 1": "König Laurin I - Re Laurino I, König Laurin I, Re Laurino I",
+   "Koenig Laurin 2": "König Laurin II - Re Laurino II, König Laurin II, Re Laurino II",
+   "Nova Levante – Malga Frommer": "Welschnofen Laurin 1 - Nova Levante Laurino 1, Welschnofen Laurin 1, Nova Levante Laurino 1",
+   "Tires": "Tiers am Rosengarten - Frommeralm",
+   "Nani": "Nani Lift"
+  }
+ },
+ "pisteur/mondole": {
+  "reader": "prato-nevoso",
+  "page": "https://pratonevoso.com/inverno/live/aperture/",
+  "area": "mondole",
+  "zone": "Europe/Rome",
+  "aliases": {
+   "Blu 8": "Blu",
+   "La Rossa Panoramica": "Telecabina “La Rossa”",
+   "Moro": "F5 Monte Moro",
+   "Paskireaux Doppia": "F6 Paskireaux Doppia"
+  }
+ },
+ "pisteur/jasna": {
+  "reader": "tmr-data-cube",
+  "api": "https://laravel.jasna.sk/api/jasna/lanovky?lang=en",
+  "area": "jasna",
+  "zone": "Europe/Bratislava",
+  "aliases": {
+   "Koliesko - Priehyba": "Twinliner Koliesko - Priehyba"
+  }
+ },
+ "pisteur/bansko": {
+  "reader": "banskoski",
+  "page": "https://www.banskoski.com/en/page/lifts-and-ski-slopes",
+  "area": "bansko",
+  "zone": "Europe/Sofia",
+  "aliases": {
+   "Cabin": [
+    "Банско - Бъндеришка поляна, Bansko-Chalin Valog",
+    "Банско - Бъндеришка поляна, Chalin Valog-Bunderishka Polyana"
+   ],
+   "Mosta": "Железен мост - Плато, Моста, Mosta",
+   "Kolarski": "Бъндеришка поляна - Коларски път, Kolarski",
+   "Banderitsa 1": "Бъндерица 1, Banderitza 1",
+   "Banderitsa 2": "Междинна – Тодорка, Banderitza 2",
+   "Shiligarnik": "Шилигарник - Плато, Shiligarnik",
+   "Todorka": "Шилигарник - Тодорка, Todorka",
+   "Chalin Valog": "Chalin Valog, Chalin valog",
+   "Stara kotva": "Stara kotva, Stare kotva",
+   "Panitsa B": "Panica B",
+   "Vlek Chalin": "Vlek Chalin, Lift Chalin"
+  }
+ },
+ "pisteur/kopaonik": {
+  "reader": "skijalista-srbije",
+  "page": "https://www.skijalistasrbije.rs/sr/prohodnost-staza-i-rad-zicara-kopaonik",
+  "area": "kopaonik",
+  "zone": "Europe/Belgrade",
+  "aliases": {
+   "Sunčana dolina": "Сунчана долина, Sunčana dolina",
+   "Malo jezero": "Мало језеро, Malo jezero",
+   "Krst": "Крст, Krst",
+   "Pančićev vrh": "Панчићев врх, Pančićev vrh",
+   "Treska": "Треска, Treska",
+   "Duboka 1": "Дубока 1, Duboka 1",
+   "Duboka 2": "Дубока 2, Duboka 2",
+   "Karaman greben": "Караман гребен, Karaman greben",
+   "Karaman": "Караман, Karaman",
+   "Mali karaman": "Мали караман, Mali karaman",
+   "Mali karaman A": "Мали караман А, Mali karaman A",
+   "Jaram": "Јарам, Jaram",
+   "Gobelja relej": "Гобеља релеј, Gobelja relej",
+   "Kneževske bare": "Кнежевске баре, Kneževske bare",
+   "Gvozdac": "Гвоздац, Gvozdac",
+   "Mašinac": "Машинац, Mašinac",
+   "Vučak 2": "Вучак 2, Vučak 2",
+   "Krčmar BMW": "Крчмар, Krčmar",
+   "Marine vode": "Марине воде, Marine vode",
+   "Pokretna traka Jaram": "Покретна трака Јарам"
+  }
  }
 }
