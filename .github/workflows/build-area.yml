@@ -1,0 +1,114 @@
+name: Build area
+
+# Builds the map files for one Pisteur ski area and saves them as a run artifact (area-<id>).
+# Started by the app repository's tools/build_area_remote.py, which downloads the artifact and commits the files there.
+# This runs in the public repository, so it uses no Actions minutes from the private app repository.
+on:
+  workflow_dispatch:
+    inputs:
+      area:
+        description: Area id
+        required: true
+      entry:
+        description: The area's entry from the app's tools/areas.json, as JSON
+        required: true
+
+permissions:
+  contents: read
+
+# One area at a time: several at once hit the Overpass mirrors together, and they turn some away.
+concurrency:
+  group: build-area
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: area-builder
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Which area
+        id: area
+        shell: bash
+        env:
+          AREA: ${{ inputs.area }}
+          ENTRY: ${{ inputs.entry }}
+        run: |
+          [[ "$AREA" =~ ^[a-z0-9-]+$ ]] || { echo "::error::Bad area id"; exit 1; }
+          echo "id=$AREA" >> "$GITHUB_OUTPUT"
+          python3 - "$AREA" <<'PY' >> "$GITHUB_OUTPUT"
+          import json, math, os, sys
+          entry = json.loads(os.environ["ENTRY"])
+          json.dump({sys.argv[1]: entry}, open("area-builder/areas.json", "w"), ensure_ascii=False)
+          s, w, n, e = (float(v) for v in entry["bbox"])
+          def tx(lon): return int((lon + 180) / 360 * 4096)
+          print("columns=" + " ".join(f"frontend/public/skimap/12/{x}" for x in range(tx(w), tx(e) + 1)))
+          tiles = [f"{'N' if la >= 0 else 'S'}{abs(la):02d}/{'N' if la >= 0 else 'S'}{abs(la):02d}{'E' if lo >= 0 else 'W'}{abs(lo):03d}"
+                   for la in range(math.floor(s), math.floor(n) + 1) for lo in range(math.floor(w), math.floor(e) + 1)]
+          print("dem=" + " ".join(tiles))
+          print(f"bbox={s},{w},{n},{e}")
+          PY
+
+      # Pistes and lifts: OpenSkiData cut into squares, as published in the monkeysnow repository.
+      - name: Pistes and lifts
+        shell: bash
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/kcluit/monkeysnow /tmp/monkeysnow
+          git -C /tmp/monkeysnow sparse-checkout set ${{ steps.area.outputs.columns }}
+          ls /tmp/monkeysnow/frontend/public/skimap/12 | head
+
+      # Elevation: SRTM tiles from the Terrain Tiles open data set on AWS.
+      - name: Elevation
+        shell: bash
+        run: |
+          mkdir -p /tmp/dem
+          for t in ${{ steps.area.outputs.dem }}; do
+            curl -fsSL --retry 3 "https://s3.amazonaws.com/elevation-tiles-prod/skadi/$t.hgt.gz" | gunzip > "/tmp/dem/$(basename "$t").hgt"
+          done
+          ls -la /tmp/dem
+
+      # Villages, places to eat and lifts' seats, capacity and ride time: OpenStreetMap, through Overpass.
+      # The public servers are often busy (overpass-api.de sometimes refuses GitHub's runners for a while), so this waits
+      # them out for up to about 40 minutes rather than failing: runs here cost the app repository nothing.
+      # A reply only counts if it has elements and fresh data (one mirror has answered with empty, months-old data).
+      - name: Places
+        shell: bash
+        run: |
+          B="${{ steps.area.outputs.bbox }}"
+          Q="[out:json][timeout:180];(node[\"place\"~\"^(town|village|hamlet|suburb)$\"]($B);nwr[\"amenity\"~\"^(restaurant|cafe|bar|pub|fast_food)$\"]($B);nwr[\"tourism\"=\"alpine_hut\"]($B);way[\"aerialway\"]($B););out center tags;"
+          ok=""
+          for round in 1 2 3 4 5 6 7 8; do for host in https://overpass-api.de/api/interpreter https://overpass.private.coffee/api/interpreter https://overpass.kumi.systems/api/interpreter; do
+            code=$(curl -sS --retry 2 --retry-delay 15 -m 240 -A "ski area builder (github.com/${{ github.repository }})" --data-urlencode "data=$Q" "$host" -o /tmp/osm.json -w '%{http_code}' || echo "no connection")
+            if python3 - <<'PY2'
+          import datetime, json, sys
+          try: d = json.load(open('/tmp/osm.json'))
+          except Exception: sys.exit(1)
+          base = d.get('osm3s', {}).get('timestamp_osm_base', '')
+          if not d.get('elements'): print('no elements', d.get('remark', '')); sys.exit(1)
+          if base and (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(base.replace('Z', '+00:00'))).days > 30:
+              print('stale data from', base); sys.exit(1)
+          print(len(d['elements']), 'elements, data from', base)
+          PY2
+            then ok=1; break 2; fi
+            echo "::warning::$host did not answer with data (round $round, HTTP $code)"
+          done; sleep $((round * 60)); done
+          [ -n "$ok" ] || { echo "::error::No Overpass server answered with places for this area in about 40 minutes. Run the workflow again later."; exit 1; }
+
+      - name: Build
+        shell: bash
+        run: |
+          pip install -q numpy pillow
+          python3 area-builder/build_area.py "${{ steps.area.outputs.id }}" --tiles /tmp/monkeysnow/frontend/public/skimap --dem /tmp/dem --osm /tmp/osm.json --out "/tmp/out/${{ steps.area.outputs.id }}"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: area-${{ steps.area.outputs.id }}
+          path: /tmp/out/${{ steps.area.outputs.id }}
+          retention-days: 7
+          if-no-files-found: error
