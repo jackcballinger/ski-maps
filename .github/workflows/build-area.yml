@@ -73,7 +73,7 @@ jobs:
           done
           ls -la /tmp/dem
 
-      # Villages, places to eat and lifts' seats, capacity and ride time: OpenStreetMap, through Overpass.
+      # Villages, places to eat, hotels and lifts' seats, capacity and ride time: OpenStreetMap, through Overpass.
       # The public servers are often busy (overpass-api.de sometimes refuses GitHub's runners for a while), so this waits
       # them out for up to about 40 minutes rather than failing: runs here cost the app repository nothing.
       # A reply only counts if it has elements and fresh data (one mirror has answered with empty, months-old data).
@@ -81,7 +81,7 @@ jobs:
         shell: bash
         run: |
           B="${{ steps.area.outputs.bbox }}"
-          Q="[out:json][timeout:180];(node[\"place\"~\"^(town|village|hamlet|suburb)$\"]($B);nwr[\"amenity\"~\"^(restaurant|cafe|bar|pub|fast_food)$\"]($B);nwr[\"tourism\"=\"alpine_hut\"]($B);way[\"aerialway\"]($B););out center tags;"
+          Q="[out:json][timeout:180];(node[\"place\"~\"^(town|village|hamlet|suburb)$\"]($B);nwr[\"amenity\"~\"^(restaurant|cafe|bar|pub|fast_food)$\"]($B);nwr[\"tourism\"=\"alpine_hut\"]($B);nwr[\"tourism\"~\"^(hotel|hostel|guest_house|apartment|motel)$\"][\"name\"]($B);way[\"aerialway\"]($B););out center tags;"
           ok=""
           for round in 1 2 3 4 5 6 7 8; do for host in https://overpass-api.de/api/interpreter https://overpass.private.coffee/api/interpreter https://overpass.kumi.systems/api/interpreter; do
             code=$(curl -sS --retry 2 --retry-delay 15 -m 240 -A "ski area builder (github.com/${{ github.repository }})" --data-urlencode "data=$Q" "$host" -o /tmp/osm.json -w '%{http_code}' || echo "no connection")
