@@ -67,6 +67,8 @@ DIFF = {'novice': 0, 'easy': 1, 'intermediate': 2, 'advanced': 3, 'expert': 4, '
 # A lift that only exists on paper, but is mapped as if it ran (Bormio's "(progetto) Ciuk-La Rocca"):
 # routes must never use it.
 NOT_BUILT = re.compile(r'\b(progetto|in progetto|project|projet|projekt|proposed|planned|geplant|in costruzione|under construction|en construction|im bau)\b', re.I)
+# Names that belong to ski-touring routes, in the languages of the areas Pisteur covers.
+SKI_TOUR = re.compile(r'(ski ?tour|skitour|randonn[ée]e (à|a) ski|ski de randonn[ée]e|scialpinism|sci alpinismo|skitur|haute route)', re.I)
 ways = []
 for f in feats:
     if f.get('area') or f['kind'] not in ('downhill', 'lift'): continue
@@ -77,7 +79,15 @@ for f in feats:
         p = xy(la, lo)
         if not pts or key(p) != key(pts[-1]): pts.append(p)
     if len(pts) < 2: continue
-    nm = f.get('name'); nm = nm.split(',')[-1].strip() if nm and f['kind'] == 'downhill' else nm
+    nm = f.get('name')
+    if nm and f['kind'] == 'downhill':
+        # OpenSkiData joins the way's own name with the names of the routes it is part of ("skitour: Arolla - Verbier,
+        # randonnée à ski: Arolla - Verbier"). A ski-touring route's name must never label a piste, and a way named only
+        # for a ski tour, with no grade of its own, is the tour itself: routes must never send anyone up or down it.
+        parts = [q.strip() for q in nm.split(',') if q.strip()]
+        own = [q for q in parts if not SKI_TOUR.search(q)]
+        if not own and not f.get('difficulty'): continue
+        nm = own[-1] if own else None
     w = dict(id=f['id'], lift=f['kind'] == 'lift', name=nm, pts=pts)
     e0, e1 = ele(pts[0]), ele(pts[-1])
     if w['lift']:
