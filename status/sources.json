@@ -845,5 +845,72 @@
    "Marine vode": "Марине воде, Marine vode",
    "Pokretna traka Jaram": "Покретна трака Јарам"
   }
+ },
+ "liftie/copper": {
+  "liftie": "copper",
+  "area": "copper-mountain"
+ },
+ "liftie/winter-park": {
+  "liftie": "winter-park",
+  "area": "winter-park"
+ },
+ "liftie/sunvalley": {
+  "liftie": "sunvalley",
+  "area": "sun-valley"
+ },
+ "liftie/crested-butte": {
+  "liftie": "crested-butte",
+  "area": "crested-butte"
+ },
+ "liftie/big-white": {
+  "liftie": "big-white",
+  "area": "big-white"
+ },
+ "liftie/sun-peaks": {
+  "liftie": "sun-peaks",
+  "area": "sun-peaks"
+ },
+ "liftie/thredbo": {
+  "liftie": "thredbo",
+  "area": "thredbo"
+ },
+ "liftie/perisher": {
+  "liftie": "perisher",
+  "area": "perisher"
+ },
+ "liftie/falls-creek": {
+  "liftie": "falls-creek",
+  "area": "falls-creek"
+ },
+ "liftie/mt-hotham": {
+  "liftie": "mt-hotham",
+  "area": "mt-hotham"
+ },
+ "liftie/mt-buller": {
+  "liftie": "mt-buller",
+  "area": "mt-buller"
+ },
+ "liftie/catedral": {
+  "liftie": "catedral",
+  "area": "cerro-catedral"
+ },
+ "pisteur/salen": {
+  "reader": "skistar",
+  "pages": [
+   "https://www.skistar.com/en/ski-destinations/salen/winter-in-salen/weather-slopes/lindvallen/SimpleView/",
+   "https://www.skistar.com/en/ski-destinations/salen/winter-in-salen/weather-slopes/hogfjallet/SimpleView/",
+   "https://www.skistar.com/en/ski-destinations/salen/winter-in-salen/weather-slopes/tandadalen/SimpleView/",
+   "https://www.skistar.com/en/ski-destinations/salen/winter-in-salen/weather-slopes/hundfjallet/SimpleView/"
+  ],
+  "zone": "Europe/Stockholm",
+  "area": "salen"
+ },
+ "pisteur/hemsedal": {
+  "reader": "skistar",
+  "pages": [
+   "https://www.skistar.com/en/ski-destinations/hemsedal/winter-in-hemsedal/weather-and-slopes/"
+  ],
+  "zone": "Europe/Oslo",
+  "area": "hemsedal"
  }
 }
