@@ -56,7 +56,16 @@ PY
   Q="[out:json][timeout:300][maxsize:536870912];(way[\"natural\"~\"^(wood|glacier|water|scree|bare_rock)$\"]($BBOX);relation[\"natural\"~\"^(wood|glacier|water)$\"]($BBOX);way[\"landuse\"=\"forest\"]($BBOX);relation[\"landuse\"=\"forest\"]($BBOX);way[\"waterway\"~\"^(river|stream)$\"]($BBOX);way[\"building\"]($BBOX);way[\"highway\"~\"^(motorway|trunk|primary|secondary|tertiary|unclassified|residential)$\"]($BBOX);way[\"railway\"~\"^(rail|narrow_gauge|funicular)$\"]($BBOX);node[\"natural\"~\"^(peak|saddle)$\"][\"name\"]($BBOX););out geom;"
   OSM=/tmp/work/osm.json
   ok=""
+  # overpass-api.de sometimes refuses GitHub's runners outright while answering elsewhere, and the mirrors have
+  # been down. Then the same query's reply, fetched from another machine (tools/fetch_osm.sh), may wait on the
+  # map-inputs release as <id>-overpass.json.gz; it is used once and then the cut-down inputs replace it.
+  if gh release download map-inputs -p "$AREA-overpass.json.gz" -O /tmp/work/osm.json.gz --clobber 2>/dev/null && gunzip -f /tmp/work/osm.json.gz; then
+    if python3 -c "import json,sys; d=json.load(open(sys.argv[1])); assert d.get('elements') and not d.get('remark')" "$OSM"; then
+      ok=1; echo "OpenStreetMap data from the map-inputs release"
+    fi
+  fi
   for round in 1 2 3 4 5 6 7 8; do
+    [ -n "$ok" ] && break
     for host in https://overpass-api.de/api/interpreter https://overpass.private.coffee/api/interpreter https://overpass.kumi.systems/api/interpreter; do
       rm -f /tmp/work/osm.json
       code=$(curl -sS --retry 2 --retry-delay 15 -m 420 -A "$AGENT" --data-urlencode "data=$Q" "$host" -o "$OSM" -w '%{http_code}' || echo "no connection")
@@ -85,6 +94,7 @@ PY
     mkdir -p /tmp/work/up
     cp "$IN/dem.npz" "/tmp/work/up/$AREA-dem.npz"; cp "$IN/osm.json.gz" "/tmp/work/up/$AREA-osm.json.gz"
     gh release upload map-inputs "/tmp/work/up/$AREA-dem.npz" "/tmp/work/up/$AREA-osm.json.gz" --clobber
+    gh release delete-asset map-inputs "$AREA-overpass.json.gz" -y 2>/dev/null || true
   fi
   # A pause between areas' queries, to be gentle with the servers.
   sleep 30

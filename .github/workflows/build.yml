@@ -142,7 +142,7 @@ jobs:
       # "continue": the next 10 areas in areas/ that the release's index doesn't list yet, largest first. Areas this
       # run tried and failed are left for a later pass, so a broken area can't stall the chain; "links" bounds it.
       - name: Start the next run
-        if: always() && inputs.continue && inputs.links > 0
+        if: ${{ !cancelled() && inputs.continue && inputs.links > 0 }}
         env:
           GH_TOKEN: ${{ github.token }}
           TRIED: ${{ steps.which.outputs.areas }}
@@ -150,18 +150,32 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          gh release download maps -p index.json -O /tmp/index-now.json
-          NEXT="$(python3 - <<'PY'
-          import glob, json, os
+          # Areas whose OpenStreetMap data is already on the map-inputs release go first, as they don't need
+          # Overpass. When none are ready yet, wait for tools/fetch_osm.sh for up to half an hour, then take any.
+          for wait in 0 1 2 3; do
+            [ "$wait" = 0 ] || sleep 600
+            gh release download maps -p index.json -O /tmp/index-now.json --clobber
+            gh release view map-inputs --json assets -q '.assets[].name' > /tmp/inputs-now.txt
+            NEXT="$(python3 - "$wait" <<'PY'
+          import glob, json, os, sys
           have = set(json.load(open('/tmp/index-now.json')))
+          assets = set(open('/tmp/inputs-now.txt').read().split())
           tried = set(os.environ['TRIED'].split())
           todo = []
           for f in glob.glob('areas/*.json'):
-              a = json.load(open(f))
-              if a['id'] not in have and a['id'] not in tried: todo.append((-a['w'] * a['h'], a['id']))
-          print(' '.join(i for _, i in sorted(todo)[:10]))
+              a = json.load(open(f)); i = a['id']
+              if i in have or i in tried: continue
+              ready = f'{i}-overpass.json.gz' in assets or f'{i}-osm.json.gz' in assets
+              todo.append((not ready, -a['w'] * a['h'], i))
+          todo.sort()
+          ready = [t for t in todo if not t[0]]
+          pick = ready or (todo if sys.argv[1] == '3' else [])
+          print(' '.join(t[2] for t in pick[:10]) if pick else ('WAIT' if todo else ''))
           PY
-          )"
+            )"
+            [ "$NEXT" = WAIT ] || break
+          done
+          [ "$NEXT" != WAIT ] || NEXT=""
           if [ -z "$NEXT" ]; then echo "Every area has a map (or failed in this run)."; exit 0; fi
           echo "Next: $NEXT"
           gh workflow run build.yml --ref "${{ github.ref_name }}" -f areas="$NEXT" -f continue=true -f links=$((LINKS - 1))
