@@ -2188,5 +2188,335 @@
    "CH-1227"
   ],
   "outside": 0
+ },
+ "copper-mountain": {
+  "name": "Copper Mountain",
+  "top": {
+   "lat": 39.45626,
+   "lon": -106.17124,
+   "ele": 3757
+  },
+  "bottom": {
+   "lat": 39.49878,
+   "lon": -106.146,
+   "ele": 2962
+  },
+  "regions": [],
+  "outside": 46
+ },
+ "winter-park": {
+  "name": "Winter Park",
+  "top": {
+   "lat": 39.84429,
+   "lon": -105.78189,
+   "ele": 3652
+  },
+  "bottom": {
+   "lat": 39.88829,
+   "lon": -105.765,
+   "ele": 2767
+  },
+  "regions": [],
+  "outside": 50
+ },
+ "sun-valley": {
+  "name": "Sun Valley (Bald Mountain & Dollar)",
+  "top": {
+   "lat": 43.65486,
+   "lon": -114.40937,
+   "ele": 2780
+  },
+  "bottom": {
+   "lat": 43.67033,
+   "lon": -114.36795,
+   "ele": 1755
+  },
+  "regions": [],
+  "outside": 34
+ },
+ "crested-butte": {
+  "name": "Crested Butte",
+  "top": {
+   "lat": 38.88325,
+   "lon": -106.94004,
+   "ele": 3623
+  },
+  "bottom": {
+   "lat": 38.90593,
+   "lon": -106.92666,
+   "ele": 2782
+  },
+  "regions": [],
+  "outside": 30
+ },
+ "big-white": {
+  "name": "Big White",
+  "top": {
+   "lat": 49.74189,
+   "lon": -118.93531,
+   "ele": 2273
+  },
+  "bottom": {
+   "lat": 49.74517,
+   "lon": -118.97976,
+   "ele": 1515
+  },
+  "regions": [],
+  "outside": 32
+ },
+ "sun-peaks": {
+  "name": "Sun Peaks",
+  "top": {
+   "lat": 50.90508,
+   "lon": -119.92612,
+   "ele": 2084
+  },
+  "bottom": {
+   "lat": 50.87662,
+   "lon": -119.91267,
+   "ele": 1199
+  },
+  "regions": [],
+  "outside": 25
+ },
+ "thredbo": {
+  "name": "Thredbo",
+  "top": {
+   "lat": -36.49314,
+   "lon": 148.27929,
+   "ele": 2037
+  },
+  "bottom": {
+   "lat": -36.49969,
+   "lon": 148.31019,
+   "ele": 1367
+  },
+  "regions": [],
+  "outside": 30
+ },
+ "perisher": {
+  "name": "Perisher",
+  "top": {
+   "lat": -36.40917,
+   "lon": 148.38684,
+   "ele": 2040
+  },
+  "bottom": {
+   "lat": -36.37897,
+   "lon": 148.40735,
+   "ele": 1604
+  },
+  "regions": [],
+  "outside": 90
+ },
+ "falls-creek": {
+  "name": "Falls Creek",
+  "top": {
+   "lat": -36.86547,
+   "lon": 147.26524,
+   "ele": 1772
+  },
+  "bottom": {
+   "lat": -36.86186,
+   "lon": 147.27666,
+   "ele": 1512
+  },
+  "regions": [],
+  "outside": 28
+ },
+ "mt-hotham": {
+  "name": "Mt Hotham",
+  "top": {
+   "lat": -36.97684,
+   "lon": 147.13184,
+   "ele": 1856
+  },
+  "bottom": {
+   "lat": -36.98641,
+   "lon": 147.15621,
+   "ele": 1453
+  },
+  "regions": [],
+  "outside": 27
+ },
+ "mt-buller": {
+  "name": "Mt Buller",
+  "top": {
+   "lat": -37.14413,
+   "lon": 146.42823,
+   "ele": 1775
+  },
+  "bottom": {
+   "lat": -37.15436,
+   "lon": 146.43792,
+   "ele": 1405
+  },
+  "regions": [],
+  "outside": 42
+ },
+ "coronet-peak": {
+  "name": "Coronet Peak",
+  "top": {
+   "lat": -44.91656,
+   "lon": 168.7391,
+   "ele": 1617
+  },
+  "bottom": {
+   "lat": -44.92809,
+   "lon": 168.73135,
+   "ele": 1168
+  },
+  "regions": [],
+  "outside": 16
+ },
+ "the-remarkables": {
+  "name": "The Remarkables",
+  "top": {
+   "lat": -45.06004,
+   "lon": 168.80657,
+   "ele": 1984
+  },
+  "bottom": {
+   "lat": -45.05371,
+   "lon": 168.8149,
+   "ele": 1613
+  },
+  "regions": [],
+  "outside": 14
+ },
+ "cardrona": {
+  "name": "Cardrona",
+  "top": {
+   "lat": -44.85665,
+   "lon": 168.94479,
+   "ele": 1869
+  },
+  "bottom": {
+   "lat": -44.87529,
+   "lon": 168.96318,
+   "ele": 1269
+  },
+  "regions": [],
+  "outside": 20
+ },
+ "mt-hutt": {
+  "name": "Mt Hutt",
+  "top": {
+   "lat": -43.48456,
+   "lon": 171.53215,
+   "ele": 2064
+  },
+  "bottom": {
+   "lat": -43.49927,
+   "lon": 171.53699,
+   "ele": 1419
+  },
+  "regions": [],
+  "outside": 10
+ },
+ "tres-valles": {
+  "name": "Tres Valles (Valle Nevado, La Parva & El Colorado)",
+  "top": {
+   "lat": -33.32082,
+   "lon": -70.2318,
+   "ele": 3674
+  },
+  "bottom": {
+   "lat": -33.35901,
+   "lon": -70.30101,
+   "ele": 2347
+  },
+  "regions": [],
+  "outside": 102
+ },
+ "portillo": {
+  "name": "Portillo",
+  "top": {
+   "lat": -32.8275,
+   "lon": -70.11915,
+   "ele": 3350
+  },
+  "bottom": {
+   "lat": -32.84937,
+   "lon": -70.13646,
+   "ele": 2583
+  },
+  "regions": [],
+  "outside": 28
+ },
+ "cerro-catedral": {
+  "name": "Cerro Catedral",
+  "top": {
+   "lat": -41.16936,
+   "lon": -71.48643,
+   "ele": 2088
+  },
+  "bottom": {
+   "lat": -41.16445,
+   "lon": -71.44395,
+   "ele": 1036
+  },
+  "regions": [],
+  "outside": 66
+ },
+ "las-lenas": {
+  "name": "Las Leñas",
+  "top": {
+   "lat": -35.12843,
+   "lon": -70.11532,
+   "ele": 3425
+  },
+  "bottom": {
+   "lat": -35.13619,
+   "lon": -70.07975,
+   "ele": 2223
+  },
+  "regions": [],
+  "outside": 26
+ },
+ "sierra-nevada": {
+  "name": "Sierra Nevada",
+  "top": {
+   "lat": 37.05499,
+   "lon": -3.36856,
+   "ele": 3300
+  },
+  "bottom": {
+   "lat": 37.09193,
+   "lon": -3.39979,
+   "ele": 2138
+  },
+  "regions": [],
+  "outside": 44
+ },
+ "salen": {
+  "name": "Sälen (Lindvallen, Högfjället, Tandådalen & Hundfjället)",
+  "top": {
+   "lat": 61.14591,
+   "lon": 13.11126,
+   "ele": 876
+  },
+  "bottom": {
+   "lat": 61.15697,
+   "lon": 13.20237,
+   "ele": 576
+  },
+  "regions": [],
+  "outside": 194
+ },
+ "hemsedal": {
+  "name": "Hemsedal",
+  "top": {
+   "lat": 60.83823,
+   "lon": 8.53191,
+   "ele": 1429
+  },
+  "bottom": {
+   "lat": 60.86434,
+   "lon": 8.52587,
+   "ele": 649
+  },
+  "regions": [],
+  "outside": 44
  }
 }

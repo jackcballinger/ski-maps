@@ -845,5 +845,124 @@
    "Marine vode": "Марине воде, Marine vode",
    "Pokretna traka Jaram": "Покретна трака Јарам"
   }
+ },
+ "liftie/copper": {
+  "liftie": "copper",
+  "area": "copper-mountain"
+ },
+ "liftie/winter-park": {
+  "liftie": "winter-park",
+  "area": "winter-park",
+  "aliases": {
+   "Gondola": "The Gondola",
+   "Hi-Lonesome Express": "High Lonesome Express"
+  }
+ },
+ "liftie/sunvalley": {
+  "liftie": "sunvalley",
+  "area": "sun-valley"
+ },
+ "liftie/crested-butte": {
+  "liftie": "crested-butte",
+  "area": "crested-butte",
+  "aliases": {
+   "High Lift T-Bar": "The High Lift"
+  }
+ },
+ "liftie/big-white": {
+  "liftie": "big-white",
+  "area": "big-white",
+  "aliases": {
+   "Snow Ghost Express 6 Pack": "Snow Ghost Express",
+   "Tube Park Lift": "Mega Snow Coaster Tube Ride"
+  }
+ },
+ "liftie/sun-peaks": {
+  "liftie": "sun-peaks",
+  "area": "sun-peaks"
+ },
+ "liftie/thredbo": {
+  "liftie": "thredbo",
+  "area": "thredbo",
+  "aliases": {
+   "Kosciuszko Chairlift (Scenic)": "Kosciusko",
+   "Kosciuszko Chairlift (MTB)": "Kosciusko",
+   "Merritts Gondola (Scenic)": "Merritts",
+   "Merritts Gondola (MTB)": "Merritts"
+  }
+ },
+ "liftie/perisher": {
+  "liftie": "perisher",
+  "area": "perisher",
+  "aliases": {
+   "Quad Express": "Perisher Quad Express Chair",
+   "Blue Cow T-Bar, Access to Blue Cow only": "Blue Cow T-Bar"
+  }
+ },
+ "liftie/falls-creek": {
+  "liftie": "falls-creek",
+  "area": "falls-creek"
+ },
+ "liftie/mt-hotham": {
+  "liftie": "mt-hotham",
+  "area": "mt-hotham"
+ },
+ "liftie/mt-buller": {
+  "liftie": "mt-buller",
+  "area": "mt-buller"
+ },
+ "liftie/catedral": {
+  "liftie": "catedral",
+  "area": "cerro-catedral"
+ },
+ "pisteur/salen": {
+  "reader": "skistar",
+  "pages": [
+   "https://www.skistar.com/en/ski-destinations/salen/winter-in-salen/weather-slopes/lindvallen/SimpleView/",
+   "https://www.skistar.com/en/ski-destinations/salen/winter-in-salen/weather-slopes/hogfjallet/SimpleView/",
+   "https://www.skistar.com/en/ski-destinations/salen/winter-in-salen/weather-slopes/tandadalen/SimpleView/",
+   "https://www.skistar.com/en/ski-destinations/salen/winter-in-salen/weather-slopes/hundfjallet/SimpleView/"
+  ],
+  "zone": "Europe/Stockholm",
+  "area": "salen",
+  "aliases": {
+   "Duvan 1": "Duvan",
+   "Duvan 2": "Duvan",
+   "Fasanen 1": "Fasanen",
+   "Fasanen 2": "Fasanen",
+   "Längen 1": "Längliftarna",
+   "Längen 2": "Längliftarna",
+   "Norrliften 1": "Norrliftarna",
+   "Norrliften 2": "Norrliftarna",
+   "Örnen 1": "Örnen",
+   "Örnen 2": "Örnen",
+   "Östliften 1": "Östliftarna",
+   "Östliften 2": "Östliftarna",
+   "Parliften 1": "Parliftarna",
+   "Parliften 2": "Parliftarna",
+   "Ravinliften 1": "Ravinliften",
+   "Ravinliften 2": "Ravinliften",
+   "Ripan 1": "Ripan",
+   "Ripan 2": "Ripan",
+   "Skidskoleliften 1": "Skidskoleliften",
+   "Skidskoleliften 2": "Skidskoleliften",
+   "Teknikliften 1": "Teknikliftarna",
+   "Teknikliften 2": "Teknikliftarna",
+   "Tjädern 1": "Tjädern",
+   "Tjädern 2": "Tjädern",
+   "Ugglan 1": "Ugglan",
+   "Ugglan 2": "Ugglan",
+   "Vråken 1": "Vråken",
+   "Vråken 2": "Vråken",
+   "Grytanliften": "Grytan"
+  }
+ },
+ "pisteur/hemsedal": {
+  "reader": "skistar",
+  "pages": [
+   "https://www.skistar.com/en/ski-destinations/hemsedal/winter-in-hemsedal/weather-and-slopes/"
+  ],
+  "zone": "Europe/Oslo",
+  "area": "hemsedal"
  }
 }
