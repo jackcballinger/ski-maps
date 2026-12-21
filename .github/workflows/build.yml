@@ -1,10 +1,24 @@
 name: Build maps
 
-# Draws the detailed map for every area in areas/ and publishes them on the "maps" release,
-# where the Ski app downloads them from.
+# Draws the detailed map for areas in areas/ and publishes them on the "maps" release, where the Ski app
+# downloads them from. Each run builds only the areas it is asked for and merges them into the release's
+# index.json, so the other areas' maps stay listed.
+#
+#   By hand (Run workflow): "areas" lists the ids to build, separated by spaces. Empty builds the eight
+#   original areas, whose inputs are kept in inputs/. "all" builds every area in areas/ (slow).
+#   On a push to main: the areas whose areas/<id>.json changed; and when tools/ or this file changed,
+#   the eight original areas as well. Other areas are rebuilt only when asked for by hand.
+#
+# Inputs (elevation and OpenStreetMap, cut down by tools/basemap_inputs.py): the eight original areas keep
+# theirs in inputs/<id>/ in git. Every other area keeps them as assets on the "map-inputs" release
+# (<id>-dem.npz, <id>-osm.json.gz), so 150-odd areas of 4 MB each don't fill the repository.
 on:
   workflow_dispatch:
     inputs:
+      areas:
+        description: Area ids to build, separated by spaces. Empty = the eight original areas; "all" = every area.
+        type: string
+        default: ""
       refresh:
         description: Fetch elevation and OpenStreetMap data afresh
         type: boolean
@@ -16,83 +30,101 @@ on:
 permissions:
   contents: write
 
+# One run at a time, the next waiting rather than cancelling the one under way: runs share the Overpass
+# servers and the release's index.json. (GitHub keeps only one waiting run per group: a third run started
+# while one waits replaces the waiting one, so start big batches one after another.)
 concurrency:
   group: maps
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install -q numpy opencv-python-headless cairocffi contourpy
 
-      - name: Fetch, draw and pack each area
+      - name: Which areas
+        id: which
         shell: bash
+        env:
+          ASKED: ${{ inputs.areas }}
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
         run: |
           set -euo pipefail
-          VERSION="$(date -u +%Y%m%d%H)"
-          mkdir -p /tmp/packs
-          echo '{}' > /tmp/packs/index.json
-          for FILE in areas/*.json; do
-            AREA="$(basename "$FILE" .json)"
-            # The cut-down inputs are kept in inputs/, so a rebuild doesn't lean on other people's servers.
-            # They are fetched when an area has none, or when the workflow is run by hand with refresh ticked.
-            if [ ! -f "inputs/$AREA/dem.npz" ] || [ "${{ inputs.refresh }}" = "true" ]; then
-              eval "$(python3 - "$FILE" <<'PY'
-          import json, math, sys
-          a = json.load(open(sys.argv[1])); s, w, n, e = a["south"], a["west"], a["north"], a["east"]
-          m = 0.02
-          tiles = [f"{'N' if la >= 0 else 'S'}{abs(la):02d}/{'N' if la >= 0 else 'S'}{abs(la):02d}{'E' if lo >= 0 else 'W'}{abs(lo):03d}"
-                   for la in range(math.floor(s - m), math.floor(n + m) + 1) for lo in range(math.floor(w - m), math.floor(e + m) + 1)]
-          print(f'DEM="{" ".join(tiles)}"')
-          print(f'BBOX="{s},{w},{n},{e}"')
-          PY
-              )"
-              mkdir -p "/tmp/dem-$AREA"
-              # Elevation: SRTM tiles from the Terrain Tiles open data set on AWS.
-              for t in $DEM; do
-                curl -fsSL --retry 3 "https://s3.amazonaws.com/elevation-tiles-prod/skadi/$t.hgt.gz" | gunzip > "/tmp/dem-$AREA/$(basename "$t").hgt"
-              done
-              # The ground: OpenStreetMap, through Overpass. One mirror often says no; try the next.
-              Q="[out:json][timeout:240][maxsize:536870912];(way[\"natural\"~\"^(wood|glacier|water|scree|bare_rock)$\"]($BBOX);relation[\"natural\"~\"^(wood|glacier|water)$\"]($BBOX);way[\"landuse\"=\"forest\"]($BBOX);relation[\"landuse\"=\"forest\"]($BBOX);way[\"waterway\"~\"^(river|stream)$\"]($BBOX);way[\"building\"]($BBOX);way[\"highway\"~\"^(motorway|trunk|primary|secondary|tertiary|unclassified|residential)$\"]($BBOX);way[\"railway\"~\"^(rail|narrow_gauge|funicular)$\"]($BBOX);node[\"natural\"~\"^(peak|saddle)$\"][\"name\"]($BBOX););out geom;"
-              ok=""
-              for round in 1 2 3 4; do for host in https://overpass-api.de/api/interpreter https://overpass.kumi.systems/api/interpreter https://overpass.private.coffee/api/interpreter; do
-                if curl -fsS --retry 2 --max-time 400 -A "ski-maps builder (github.com/${{ github.repository }})" --data-urlencode "data=$Q" "$host" -o "/tmp/osm-$AREA.json" && python3 -c "import json,sys; d=json.load(open(sys.argv[1])); assert d.get('elements'), 'empty'" "/tmp/osm-$AREA.json"; then ok=1; break 2; fi
-                echo "::warning::$host did not answer for $AREA"
-                head -c 300 "/tmp/osm-$AREA.json" 2>/dev/null || true
-                sleep 30
-              done; done
-              [ -n "$ok" ] || { echo "::error::No Overpass mirror answered for $AREA"; exit 1; }
-              python3 tools/basemap_inputs.py "$AREA" --dem "/tmp/dem-$AREA" --osm "/tmp/osm-$AREA.json" --out "inputs/$AREA"
+          # The eight original areas: those whose inputs are in git.
+          ORIGINAL="$(for d in inputs/*/; do basename "$d"; done | tr '\n' ' ')"
+          if [ "$EVENT" = "push" ]; then
+            if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+              LIST="$ORIGINAL"
+            else
+              CHANGED="$(git diff --name-only "$BEFORE" "$AFTER")"
+              LIST="$(echo "$CHANGED" | sed -n 's#^areas/\([a-z0-9-]*\)\.json$#\1#p' | tr '\n' ' ')"
+              if echo "$CHANGED" | grep -qE '^(tools/|\.github/workflows/build\.yml$)'; then LIST="$ORIGINAL $LIST"; fi
             fi
-            python3 tools/build_basemap.py "$AREA" --inputs "inputs/$AREA" --out "/tmp/map-$AREA" --version "$VERSION"
-            # Stored, not squeezed: the tiles are JPEGs already. The shapes are the exception, and squeeze well.
-            (cd "/tmp/map-$AREA" && zip -q -r -0 "/tmp/packs/$AREA.zip" . -x shapes.bin && zip -q -9 "/tmp/packs/$AREA.zip" shapes.bin)
-            python3 - "$AREA" "$FILE" "$VERSION" <<'PY'
-          import json, os, sys
-          area, file, version = sys.argv[1:4]
-          idx = json.load(open("/tmp/packs/index.json"))
-          idx[area] = dict(name=json.load(open(file))["name"], version=int(version), bytes=os.path.getsize(f"/tmp/packs/{area}.zip"))
-          json.dump(idx, open("/tmp/packs/index.json", "w"), ensure_ascii=False, indent=1)
-          PY
+          elif [ "$ASKED" = "all" ]; then
+            LIST="$(for f in areas/*.json; do basename "$f" .json; done | tr '\n' ' ')"
+          elif [ -z "${ASKED// /}" ]; then
+            LIST="$ORIGINAL"
+          else
+            LIST="$ASKED"
+          fi
+          # Each id once, in the order given; only ids that are areas here.
+          OUT=""
+          for a in $LIST; do
+            [[ "$a" =~ ^[a-z0-9-]+$ ]] || { echo "::error::Bad area id: $a"; exit 1; }
+            [ -f "areas/$a.json" ] || { echo "::warning::No areas/$a.json (deleted?), skipping $a"; continue; }
+            case " $OUT " in *" $a "*) ;; *) OUT="$OUT $a" ;; esac
           done
-          cat /tmp/packs/index.json
-          ls -la /tmp/packs
+          echo "Building:$OUT"
+          echo "areas=$OUT" >> "$GITHUB_OUTPUT"
 
-      - name: Publish
+      - name: Releases
+        if: steps.which.outputs.areas != ''
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
-          set -euo pipefail
           gh release view maps >/dev/null 2>&1 || gh release create maps --title "Maps" --notes "The detailed maps the Ski app downloads. Rebuilt by the Build maps workflow. Map data © OpenStreetMap contributors (ODbL); elevation SRTM, NASA."
-          gh release upload maps /tmp/packs/*.zip /tmp/packs/index.json --clobber
-          # Keep any inputs that were fetched this time.
+          gh release view map-inputs >/dev/null 2>&1 || gh release create map-inputs --title "Map inputs" --notes "Elevation and OpenStreetMap data cut down to each area, for the Build maps workflow, so rebuilding a map doesn't lean on other people's servers. Not for the app. Map data © OpenStreetMap contributors (ODbL); elevation SRTM, NASA."
+
+      - name: Fetch, draw and publish each area
+        if: steps.which.outputs.areas != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AREAS: ${{ steps.which.outputs.areas }}
+          REFRESH: ${{ inputs.refresh }}
+          AGENT: ski-maps builder (github.com/${{ github.repository }})
+        shell: bash
+        run: |
+          set -uo pipefail
+          VERSION="$(date -u +%Y%m%d%H)"
+          mkdir -p /tmp/packs
+          failed=""
+          for AREA in $AREAS; do
+            echo "::group::$AREA"
+            if ! bash tools/build_one_map.sh "$AREA" "$VERSION"; then
+              echo "::error::$AREA did not build"
+              failed="$failed $AREA"
+            fi
+            echo "::endgroup::"
+          done
+          ls -la /tmp/packs
+          [ -z "$failed" ] || { echo "::error::Not built:$failed. Run the workflow again for these later."; exit 1; }
+
+      - name: Keep refreshed inputs of the original areas
+        if: always() && steps.which.outputs.areas != ''
+        shell: bash
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add inputs
-          git diff --cached --quiet || { git commit -q -m "Inputs fetched by the build" && git push; }
+          git diff --cached --quiet || { git commit -q -m "Inputs fetched by the build" && git pull -q --rebase && git push; }
