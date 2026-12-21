@@ -40,13 +40,16 @@ let failed = 0;
 for (const [slug, src] of Object.entries(sources)) {
   if (slug.startsWith('_')) continue;
   try {
-    const lifts = aliased(src.liftie ? await viaLiftie(src.liftie)
-      : await (await import(pathToFileURL(join(here, 'readers', `${src.reader}.mjs`)).href)).default(src), src.aliases);
+    // A reader gives its lifts, or (for a whole bulletin) { lifts, pistes, updated }.
+    const read = src.liftie ? await viaLiftie(src.liftie)
+      : await (await import(pathToFileURL(join(here, 'readers', `${src.reader}.mjs`)).href)).default(src);
+    const lifts = aliased(Array.isArray(read) ? read : read.lifts, src.aliases);
+    const pistes = Array.isArray(read) ? [] : read.pistes ?? [];
     // A reader that finds nothing has most likely met a changed page.
     if (!lifts.length) throw new Error('no lifts found on the page');
-    const now = new Date().toISOString();
+    const now = (!Array.isArray(read) && read.updated) || new Date().toISOString();
     const file = `${slug.replace('/', '-')}.json`;
-    await writeFile(join(outDir, file), JSON.stringify({ slug, source: src.liftie ? 'liftie' : src.reader, lifts_updated_at: now, lifts, pistes: [] }));
+    await writeFile(join(outDir, file), JSON.stringify({ slug, source: src.liftie ? 'liftie' : src.reader, lifts_updated_at: now, lifts, pistes }));
     summary[slug] = { lifts: lifts.length, open: lifts.filter(l => l.status === 'open').length, at: now };
     console.log(`${slug}: ${lifts.length} lifts, ${summary[slug].open} open`);
   } catch (e) {

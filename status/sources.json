@@ -1,5 +1,5 @@
 {
- "_about": "The resorts whose lift status the runner fetches, by the slug the app knows them by (an area's feeds in tools/areas.json of the app). liftie: the Liftie reader to use; reader: one of ours in status/readers. aliases: lifts the page names differently from the map, { \"page name\": \"map name\" or [section names] }.",
+ "_about": "The resorts whose lift status the runner fetches, by the slug the app knows them by (an area's feeds in tools/areas.json of the app). liftie: the Liftie reader to use; reader: one of ours in status/readers. aliases: lifts the page names differently from the map, { \"page name\": \"map name\" or [section names] }. fr/<slug>: a French resort's Lumiplan bulletin, by open-piste's slug for it, read here because open-piste's copy can be hours old.",
  "pisteur/ski-arlberg": {
   "reader": "live-info-table",
   "site": "https://www.skiarlberg.at",
@@ -964,5 +964,177 @@
   ],
   "zone": "Europe/Oslo",
   "area": "hemsedal"
+ },
+ "fr/abondance": {
+  "reader": "lumiplan",
+  "station": "abondance"
+ },
+ "fr/chamonix": {
+  "reader": "lumiplan",
+  "station": "chamonix"
+ },
+ "fr/chapelle-abondance": {
+  "reader": "lumiplan",
+  "station": "chapelle-abondance"
+ },
+ "fr/chatel": {
+  "reader": "lumiplan",
+  "station": "chatel"
+ },
+ "fr/courchevel": {
+  "reader": "lumiplan",
+  "station": "courchevel"
+ },
+ "fr/crest-voland": {
+  "reader": "lumiplan",
+  "station": "crest-voland"
+ },
+ "fr/deux-alpes": {
+  "reader": "lumiplan",
+  "station": "deux-alpes"
+ },
+ "fr/espace-diamant": {
+  "reader": "lumiplan",
+  "station": "espace-diamant"
+ },
+ "fr/evasion-montblanc": {
+  "reader": "lumiplan",
+  "station": "evasion-montblanc"
+ },
+ "fr/grand-massif": {
+  "reader": "lumiplan",
+  "station": "grand-massif"
+ },
+ "fr/grand-tourmalet": {
+  "reader": "lumiplan",
+  "station": "grand-tourmalet"
+ },
+ "fr/grandbornand": {
+  "reader": "lumiplan",
+  "station": "grandbornand"
+ },
+ "fr/grandvalira": {
+  "reader": "lumiplan",
+  "station": "grandvalira"
+ },
+ "fr/la-clusaz": {
+  "reader": "lumiplan",
+  "station": "la-clusaz"
+ },
+ "fr/la-plagne": {
+  "reader": "lumiplan",
+  "station": "la-plagne"
+ },
+ "fr/la-thuile": {
+  "reader": "lumiplan",
+  "station": "la-thuile"
+ },
+ "fr/la-toussuire": {
+  "reader": "lumiplan",
+  "station": "la-toussuire"
+ },
+ "fr/le-corbier": {
+  "reader": "lumiplan",
+  "station": "le-corbier"
+ },
+ "fr/les-arcs": {
+  "reader": "lumiplan",
+  "station": "les-arcs"
+ },
+ "fr/les-gets": {
+  "reader": "lumiplan",
+  "station": "les-gets"
+ },
+ "fr/les-menuires": {
+  "reader": "lumiplan",
+  "station": "les-menuires"
+ },
+ "fr/manigod": {
+  "reader": "lumiplan",
+  "station": "manigod"
+ },
+ "fr/megeve": {
+  "reader": "lumiplan",
+  "station": "megeve"
+ },
+ "fr/meribel-alpina": {
+  "reader": "lumiplan",
+  "station": "meribel-alpina"
+ },
+ "fr/meribel-mottaret": {
+  "reader": "lumiplan",
+  "station": "meribel-mottaret"
+ },
+ "fr/morzine": {
+  "reader": "lumiplan",
+  "station": "morzine"
+ },
+ "fr/orelle": {
+  "reader": "lumiplan",
+  "station": "orelle"
+ },
+ "fr/pds": {
+  "reader": "lumiplan",
+  "station": "pds"
+ },
+ "fr/peyragudes": {
+  "reader": "lumiplan",
+  "station": "peyragudes"
+ },
+ "fr/risoul": {
+  "reader": "lumiplan",
+  "station": "risoul"
+ },
+ "fr/saint-sorlin": {
+  "reader": "lumiplan",
+  "station": "saint-sorlin"
+ },
+ "fr/serre-chevalier": {
+  "reader": "lumiplan",
+  "station": "serre-chevalier"
+ },
+ "fr/super-devoluy": {
+  "reader": "lumiplan",
+  "station": "super-devoluy"
+ },
+ "fr/tignes": {
+  "reader": "lumiplan",
+  "station": "tignes"
+ },
+ "fr/torgon": {
+  "reader": "lumiplan",
+  "station": "torgon"
+ },
+ "fr/val-d-allos": {
+  "reader": "lumiplan",
+  "station": "val-d-allos"
+ },
+ "fr/val-d-isere": {
+  "reader": "lumiplan",
+  "station": "val-d-isere"
+ },
+ "fr/val-thorens": {
+  "reader": "lumiplan",
+  "station": "val-thorens"
+ },
+ "fr/valfrejus": {
+  "reader": "lumiplan",
+  "station": "valfrejus"
+ },
+ "fr/valloire": {
+  "reader": "lumiplan",
+  "station": "valloire"
+ },
+ "fr/valmeinier": {
+  "reader": "lumiplan",
+  "station": "valmeinier"
+ },
+ "fr/vars": {
+  "reader": "lumiplan",
+  "station": "vars"
+ },
+ "fr/vaujany": {
+  "reader": "lumiplan",
+  "station": "vaujany"
  }
 }
