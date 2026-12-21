@@ -997,7 +997,10 @@
  },
  "liftie/sugarloaf": {
   "liftie": "sugarloaf",
-  "area": "sugarloaf"
+  "area": "sugarloaf",
+  "aliases": {
+   "#3 T-Bar/Bateau": "Bateau T-Bar"
+  }
  },
  "liftie/mtbachelor": {
   "liftie": "mtbachelor",
@@ -1065,7 +1068,12 @@
  },
  "liftie/red-mountain": {
   "liftie": "red-mountain",
-  "area": "red-mountain"
+  "area": "red-mountain",
+  "aliases": {
+   "Grey Quad": "Grey Mountain Chair",
+   "Red Double": "Red Chair",
+   "Topping Triple": "Topping Creek"
+  }
  },
  "pisteur/taos": {
   "reader": "taos",
@@ -1077,6 +1085,9 @@
   "reader": "rcr",
   "api": "https://skifernie.com/wp-json/rcr/v1/lift-status",
   "zone": "America/Edmonton",
-  "area": "fernie"
+  "area": "fernie",
+  "aliases": {
+   "Deer Triple Chair": "Deer Chair"
+  }
  }
 }
