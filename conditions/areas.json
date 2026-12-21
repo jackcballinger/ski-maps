@@ -2564,6 +2564,111 @@
   "regions": [],
   "outside": 40
  },
+ "sugarloaf": {
+  "name": "Sugarloaf",
+  "top": {
+   "lat": 45.03179,
+   "lon": -70.31485,
+   "ele": 1272
+  },
+  "bottom": {
+   "lat": 45.06685,
+   "lon": -70.31252,
+   "ele": 425
+  },
+  "regions": [],
+  "outside": 29
+ },
+ "mt-bachelor": {
+  "name": "Mt. Bachelor",
+  "top": {
+   "lat": 43.97757,
+   "lon": -121.68587,
+   "ele": 2727
+  },
+  "bottom": {
+   "lat": 43.99963,
+   "lon": -121.71718,
+   "ele": 1738
+  },
+  "regions": [],
+  "outside": 30
+ },
+ "mt-hood-meadows": {
+  "name": "Mt. Hood Meadows",
+  "top": {
+   "lat": 45.34936,
+   "lon": -121.68184,
+   "ele": 2230
+  },
+  "bottom": {
+   "lat": 45.32555,
+   "lon": -121.64286,
+   "ele": 1382
+  },
+  "regions": [],
+  "outside": 22
+ },
+ "crystal-mountain": {
+  "name": "Crystal Mountain",
+  "top": {
+   "lat": 46.92828,
+   "lon": -121.50472,
+   "ele": 2124
+  },
+  "bottom": {
+   "lat": 46.93567,
+   "lon": -121.4749,
+   "ele": 1336
+  },
+  "regions": [],
+  "outside": 22
+ },
+ "snowbasin": {
+  "name": "Snowbasin",
+  "top": {
+   "lat": 41.20477,
+   "lon": -111.88429,
+   "ele": 2845
+  },
+  "bottom": {
+   "lat": 41.2167,
+   "lon": -111.85998,
+   "ele": 1938
+  },
+  "regions": [],
+  "outside": 26
+ },
+ "taos": {
+  "name": "Taos Ski Valley",
+  "top": {
+   "lat": 36.56187,
+   "lon": -105.44657,
+   "ele": 3800
+  },
+  "bottom": {
+   "lat": 36.59594,
+   "lon": -105.45337,
+   "ele": 2845
+  },
+  "regions": [],
+  "outside": 28
+ },
+ "arapahoe-basin": {
+  "name": "Arapahoe Basin",
+  "top": {
+   "lat": 39.62303,
+   "lon": -105.87336,
+   "ele": 3794
+  },
+  "bottom": {
+   "lat": 39.64117,
+   "lon": -105.87486,
+   "ele": 3283
+  },
+  "regions": [],
+  "outside": 18
+ },
  "northstar": {
   "name": "Northstar",
   "top": {
@@ -2608,5 +2713,110 @@
   },
   "regions": [],
   "outside": 40
+ },
+ "loon": {
+  "name": "Loon Mountain",
+  "top": {
+   "lat": 44.03505,
+   "lon": -71.61992,
+   "ele": 924
+  },
+  "bottom": {
+   "lat": 44.0429,
+   "lon": -71.66145,
+   "ele": 265
+  },
+  "regions": [],
+  "outside": 24
+ },
+ "jay-peak": {
+  "name": "Jay Peak",
+  "top": {
+   "lat": 44.92438,
+   "lon": -72.52592,
+   "ele": 1161
+  },
+  "bottom": {
+   "lat": 44.93595,
+   "lon": -72.50082,
+   "ele": 561
+  },
+  "regions": [],
+  "outside": 18
+ },
+ "whiteface": {
+  "name": "Whiteface",
+  "top": {
+   "lat": 44.36445,
+   "lon": -73.89945,
+   "ele": 1330
+  },
+  "bottom": {
+   "lat": 44.35322,
+   "lon": -73.86125,
+   "ele": 367
+  },
+  "regions": [],
+  "outside": 22
+ },
+ "red-mountain": {
+  "name": "RED Mountain",
+  "top": {
+   "lat": 49.11759,
+   "lon": -117.86357,
+   "ele": 2037
+  },
+  "bottom": {
+   "lat": 49.1018,
+   "lon": -117.8189,
+   "ele": 1155
+  },
+  "regions": [],
+  "outside": 16
+ },
+ "fernie": {
+  "name": "Fernie",
+  "top": {
+   "lat": 49.45118,
+   "lon": -115.11908,
+   "ele": 2076
+  },
+  "bottom": {
+   "lat": 49.46436,
+   "lon": -115.08687,
+   "ele": 1060
+  },
+  "regions": [],
+  "outside": 20
+ },
+ "kicking-horse": {
+  "name": "Kicking Horse",
+  "top": {
+   "lat": 51.27696,
+   "lon": -117.09121,
+   "ele": 2415
+  },
+  "bottom": {
+   "lat": 51.29742,
+   "lon": -117.0473,
+   "ele": 1266
+  },
+  "regions": [],
+  "outside": 10
+ },
+ "solitude-brighton": {
+  "name": "Solitude & Brighton",
+  "top": {
+   "lat": 40.56721,
+   "lon": -111.62837,
+   "ele": 3213
+  },
+  "bottom": {
+   "lat": 40.62652,
+   "lon": -111.60207,
+   "ele": 2443
+  },
+  "regions": [],
+  "outside": 52
  }
 }
