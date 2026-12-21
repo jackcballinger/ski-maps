@@ -1336,19 +1336,39 @@
   "reader": "intermaps",
   "map": "hochfuegen",
   "host": "zillertal",
-  "area": "hochzillertal"
+  "area": "hochzillertal",
+  "aliases": {
+   "8er Jet Hochfügen": "8er Jet",
+   "Hirschbichllift I + II": "Hirschbichllift",
+   "Zirbenlift I + II": "Zirbenlift I"
+  }
  },
  "pisteur/nozawa-onsen": {
   "reader": "nozawa",
   "page": "https://en.nozawaski.com/the-mountain/moutain-info/slopes-lifts/",
   "area": "nozawa-onsen",
-  "zone": "Asia/Tokyo"
+  "zone": "Asia/Tokyo",
+  "aliases": {
+   "Challenge Double": "チャレンジペア, Challenge Pair",
+   "Hikage Double": "日陰フォー, Hikage Four",
+   "Kandahar Double": "カンダハーペア, Kandahar Pair",
+   "Nagasaka Double": "長坂ゴンドラ連絡ペア, Nagasaka Gondola Link",
+   "Nagasaka Quad": "長坂フォー, Nagasaka Four",
+   "Paradise Quad": "パラダイスフォー, Paradise Four",
+   "Skyline Double": "スカイライン連絡ペア, Sky Line Link",
+   "Yamabiko No 2 Quad": "やまびこ第2フォー, Yamabiko Quad No.2"
+  }
  },
  "pisteur/geilo": {
   "reader": "fnugg",
   "resort": 4,
   "area": "geilo",
-  "zone": "Europe/Oslo"
+  "zone": "Europe/Oslo",
+  "aliases": {
+   "Arnetrekket": "Arnetrekkene",
+   "Slaattaheisen": "Slaattaheisene",
+   "Vestliaheisen ekspress": "Vestliheisen Express"
+  }
  },
  "pisteur/vemdalen": {
   "reader": "skistar",
@@ -1358,7 +1378,11 @@
    "https://www.skistar.com/en/ski-destinations/vemdalen/winter-in-vemdalen/weather-and-slopes/klovsjo/SimpleView/"
   ],
   "area": "vemdalen",
-  "zone": "Europe/Stockholm"
+  "zone": "Europe/Stockholm",
+  "aliases": {
+   "Katrina": "Katrinaliften",
+   "Rastdalen": "Rastdalsliften"
+  }
  },
  "fr/saint-francois-longchamp": {
   "reader": "lumiplan",
