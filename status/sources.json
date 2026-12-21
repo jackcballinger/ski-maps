@@ -964,5 +964,81 @@
   ],
   "zone": "Europe/Oslo",
   "area": "hemsedal"
+ },
+ "liftie/sugarbush": {
+  "liftie": "sugarbush",
+  "area": "sugarbush"
+ },
+ "liftie/okemo": {
+  "liftie": "okemo",
+  "area": "okemo"
+ },
+ "liftie/sunday-river": {
+  "liftie": "sunday-river",
+  "area": "sunday-river"
+ },
+ "liftie/sugarloaf": {
+  "liftie": "sugarloaf",
+  "area": "sugarloaf"
+ },
+ "liftie/mtbachelor": {
+  "liftie": "mtbachelor",
+  "area": "mt-bachelor"
+ },
+ "liftie/crystal-mountain": {
+  "liftie": "crystal-mountain",
+  "area": "crystal-mountain"
+ },
+ "liftie/solitude": {
+  "liftie": "solitude",
+  "area": "solitude-brighton"
+ },
+ "liftie/brighton": {
+  "liftie": "brighton",
+  "area": "solitude-brighton"
+ },
+ "liftie/abasin": {
+  "liftie": "abasin",
+  "area": "arapahoe-basin"
+ },
+ "liftie/northstar": {
+  "liftie": "northstar",
+  "area": "northstar"
+ },
+ "liftie/kirkwood": {
+  "liftie": "kirkwood",
+  "area": "kirkwood"
+ },
+ "liftie/stratton": {
+  "liftie": "stratton",
+  "area": "stratton"
+ },
+ "liftie/mountsnow": {
+  "liftie": "mountsnow",
+  "area": "mount-snow"
+ },
+ "liftie/loon": {
+  "liftie": "loon",
+  "area": "loon"
+ },
+ "liftie/jay-peak": {
+  "liftie": "jay-peak",
+  "area": "jay-peak"
+ },
+ "liftie/red-mountain": {
+  "liftie": "red-mountain",
+  "area": "red-mountain"
+ },
+ "pisteur/taos": {
+  "reader": "taos",
+  "page": "https://www.skitaos.com/lifts",
+  "zone": "America/Denver",
+  "area": "taos"
+ },
+ "pisteur/fernie": {
+  "reader": "rcr",
+  "api": "https://skifernie.com/wp-json/rcr/v1/lift-status",
+  "zone": "America/Edmonton",
+  "area": "fernie"
  }
 }
