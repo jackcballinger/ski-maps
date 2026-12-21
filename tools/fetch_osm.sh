@@ -4,7 +4,7 @@
 #
 #   tools/fetch_osm.sh <id> [<id> ...]      (needs gh, logged in, and curl, gzip, python3 or python)
 set -uo pipefail
-PY=$(command -v python3 || command -v python)
+PY=python3; "$PY" -c 1 2>/dev/null || PY=python
 cd "$(dirname "$0")/.."
 mkdir -p .osm-fetch
 for AREA in "$@"; do

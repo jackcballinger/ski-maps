@@ -16,4 +16,4 @@ for i in ids:
     with open(os.path.join(here, i + '.json'), 'w', encoding='utf-8', newline='\n') as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    print(i, out['name'], out['w'], 'x', out['h'])
+    sys.stdout.reconfigure(encoding="utf-8"); print(i, out['name'], out['w'], 'x', out['h'])
