@@ -1,0 +1,10 @@
+{
+ "id": "mount-snow",
+ "name": "Mount Snow",
+ "south": 42.9322,
+ "west": -72.9473,
+ "north": 42.9882,
+ "east": -72.8651,
+ "w": 300,
+ "h": 279
+}

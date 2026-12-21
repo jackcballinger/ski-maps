@@ -1,0 +1,10 @@
+{
+ "id": "mammoth",
+ "name": "Mammoth Mountain",
+ "south": 37.6099,
+ "west": -119.0784,
+ "north": 37.6695,
+ "east": -118.9626,
+ "w": 340,
+ "h": 221
+}

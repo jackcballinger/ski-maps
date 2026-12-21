@@ -1,0 +1,10 @@
+{
+ "id": "jackson-hole",
+ "name": "Jackson Hole",
+ "south": 43.5642,
+ "west": -110.8952,
+ "north": 43.6268,
+ "east": -110.8012,
+ "w": 300,
+ "h": 276
+}
