@@ -1325,5 +1325,47 @@
   "reader": "lumiplay",
   "map": "007b3623-778f-4bc0-8a3a-5f7dd582be32",
   "resort": "les-contamines-montjoie"
+ },
+ "pisteur/aletsch-arena": {
+  "reader": "report-connector",
+  "page": "https://www.aletscharena.ch/en/here-now/live/status-report/status-report-winter",
+  "area": "aletsch-arena",
+  "zone": "Europe/Zurich"
+ },
+ "pisteur/hochzillertal": {
+  "reader": "intermaps",
+  "map": "hochfuegen",
+  "host": "zillertal",
+  "area": "hochzillertal"
+ },
+ "pisteur/nozawa-onsen": {
+  "reader": "nozawa",
+  "page": "https://en.nozawaski.com/the-mountain/moutain-info/slopes-lifts/",
+  "area": "nozawa-onsen",
+  "zone": "Asia/Tokyo"
+ },
+ "pisteur/geilo": {
+  "reader": "fnugg",
+  "resort": 4,
+  "area": "geilo",
+  "zone": "Europe/Oslo"
+ },
+ "pisteur/vemdalen": {
+  "reader": "skistar",
+  "pages": [
+   "https://www.skistar.com/en/ski-destinations/vemdalen/winter-in-vemdalen/weather-and-slopes/bjornrike/SimpleView/",
+   "https://www.skistar.com/en/ski-destinations/vemdalen/winter-in-vemdalen/weather-and-slopes/vemdalsskalet/SimpleView/",
+   "https://www.skistar.com/en/ski-destinations/vemdalen/winter-in-vemdalen/weather-and-slopes/klovsjo/SimpleView/"
+  ],
+  "area": "vemdalen",
+  "zone": "Europe/Stockholm"
+ },
+ "fr/saint-francois-longchamp": {
+  "reader": "lumiplan",
+  "station": "saint-francois-longchamp"
+ },
+ "fr/isola-2000": {
+  "reader": "lumiplan",
+  "station": "isola-2000"
  }
 }
