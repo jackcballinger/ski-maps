@@ -73,22 +73,32 @@ jobs:
           done
           ls -la /tmp/dem
 
-      # Villages, places to eat and lifts' seats, capacity and ride time: OpenStreetMap, through Overpass. One mirror often says no; try the next.
+      # Villages, places to eat and lifts' seats, capacity and ride time: OpenStreetMap, through Overpass.
+      # The public servers are often busy (overpass-api.de sometimes refuses GitHub's runners for a while), so this waits
+      # them out for up to about 40 minutes rather than failing: runs here cost the app repository nothing.
+      # A reply only counts if it has elements and fresh data (one mirror has answered with empty, months-old data).
       - name: Places
         shell: bash
         run: |
           B="${{ steps.area.outputs.bbox }}"
-          Q="[out:json][timeout:90];(node[\"place\"~\"^(town|village|hamlet|suburb)$\"]($B);nwr[\"amenity\"~\"^(restaurant|cafe|bar|pub|fast_food)$\"]($B);nwr[\"tourism\"=\"alpine_hut\"]($B);way[\"aerialway\"]($B););out center tags;"
-          # A busy mirror answers 502 or 504, or with an error page instead of data: only a reply with elements counts.
+          Q="[out:json][timeout:180];(node[\"place\"~\"^(town|village|hamlet|suburb)$\"]($B);nwr[\"amenity\"~\"^(restaurant|cafe|bar|pub|fast_food)$\"]($B);nwr[\"tourism\"=\"alpine_hut\"]($B);way[\"aerialway\"]($B););out center tags;"
           ok=""
-          for round in 1 2 3 4; do for host in https://overpass-api.de/api/interpreter https://overpass.kumi.systems/api/interpreter https://overpass.private.coffee/api/interpreter; do
-            if curl -fsS --retry 2 -m 180 -A "ski area builder (github.com/${{ github.repository }})" --data-urlencode "data=$Q" "$host" -o /tmp/osm.json \
-              && python3 -c "import json,sys; d=json.load(open('/tmp/osm.json')); assert d.get('elements'), 'empty'; print(len(d['elements']), 'elements')"; then ok=1; break 2; fi
-            echo "::warning::$host did not answer (round $round)"
-            head -c 300 /tmp/osm.json 2>/dev/null || true
-            sleep $((round * 20))
-          done; done
-          [ -n "$ok" ] || { echo "::error::No Overpass mirror answered with places for this area. Run the workflow again later."; exit 1; }
+          for round in 1 2 3 4 5 6 7 8; do for host in https://overpass-api.de/api/interpreter https://overpass.private.coffee/api/interpreter https://overpass.kumi.systems/api/interpreter; do
+            code=$(curl -sS --retry 2 --retry-delay 15 -m 240 -A "ski area builder (github.com/${{ github.repository }})" --data-urlencode "data=$Q" "$host" -o /tmp/osm.json -w '%{http_code}' || echo "no connection")
+            if python3 - <<'PY2'
+          import datetime, json, sys
+          try: d = json.load(open('/tmp/osm.json'))
+          except Exception: sys.exit(1)
+          base = d.get('osm3s', {}).get('timestamp_osm_base', '')
+          if not d.get('elements'): print('no elements', d.get('remark', '')); sys.exit(1)
+          if base and (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(base.replace('Z', '+00:00'))).days > 30:
+              print('stale data from', base); sys.exit(1)
+          print(len(d['elements']), 'elements, data from', base)
+          PY2
+            then ok=1; break 2; fi
+            echo "::warning::$host did not answer with data (round $round, HTTP $code)"
+          done; sleep $((round * 60)); done
+          [ -n "$ok" ] || { echo "::error::No Overpass server answered with places for this area in about 40 minutes. Run the workflow again later."; exit 1; }
 
       - name: Build
         shell: bash
