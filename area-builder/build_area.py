@@ -340,9 +340,10 @@ for el in osm:
     if away <= 150 and k not in seen_stop:
         seen_stop.add(k); stops.append({'n': name, 'k': kind, 'lat': round(c[0], 5), 'lon': round(c[1], 5)})
 # Hotels and other places to stay, further out: people walk from their hotel to the first lift (see add_lodging.py).
+# They go in their own file, lodging.json, not stops.json: app versions before hotels read every entry of stops.json
+# as a place to eat, so a hotel there would be offered for lunch.
 hotels = lodging_stops(osm, nout, (SOUTH, WEST, NORTH, EAST))
-stops += hotels
-print('stops', len(stops), 'of which hotels', len(hotels))
+print('stops', len(stops), 'hotels', len(hotels))
 
 # ---- the relief picture, laid out in Web Mercator like the map itself -------------------------
 def merc(lat): return math.log(math.tan(math.pi / 4 + math.radians(lat) / 2))
@@ -365,6 +366,7 @@ os.makedirs(args.out, exist_ok=True)
 Image.fromarray(img).save(os.path.join(args.out, 'relief.jpg'), quality=72)
 json.dump(dict(nodes=nout, edges=eout, places=places), open(os.path.join(args.out, 'graph.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 json.dump(stops, open(os.path.join(args.out, 'stops.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+json.dump(hotels, open(os.path.join(args.out, 'lodging.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 # The route the area opens with: the two places named in areas.json, else up the biggest lift.
 big = sorted((e for e in eout if e['t'] == 'l'), key=lambda e: -e['rise'])[0]
 by_name = {p['n']: p['node'] for p in places}

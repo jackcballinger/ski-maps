@@ -1,10 +1,10 @@
-"""Hotels and other places to stay, as stops of kind "hotel", for an area that is already built.
+"""Hotels and other places to stay (entries of kind "hotel" in lodging.json), for an area that is already built.
 
     add_lodging.py <area dir> [--osm overpass.json] [--dry-run]
 
 <area dir> holds the area's meta.json, graph.json and stops.json (the app's areas/<id>). The lodging in the area's
-box comes from one small Overpass query (or --osm, a reply saved earlier); every old "hotel" entry in stops.json is
-dropped and the new ones are added, so running it again gives the same file. Graph and relief are left alone.
+box comes from one small Overpass query (or --osm, a reply saved earlier); the hotels are written to lodging.json, replacing
+what was there (and any "hotel" entry an earlier version put in stops.json is removed), so running it again gives the same files. Graph and relief are left alone.
 
 Kept: tourism=hotel, hostel, guest_house, apartment or motel with a name, within LODGING_M of a node of the graph.
 Never tourism=chalet: in OpenStreetMap that is mostly someone's holiday home. Each entry carries "d", its distance in
@@ -78,14 +78,20 @@ def main():
     nodes = json.load(open(os.path.join(a.dir, 'graph.json'), encoding='utf-8'))['nodes']
     osm = json.load(open(a.osm, encoding='utf-8')) if a.osm else fetch(box)
     hotels = lodging_stops(osm.get('elements', []), nodes, box)
-    path = os.path.join(a.dir, 'stops.json')
-    stops = [x for x in json.load(open(path, encoding='utf-8')) if x.get('k') != 'hotel']
-    print(f"{meta['id']}: {len(hotels)} hotels within {LODGING_M} m (of {len(osm.get('elements', []))} lodging elements), {len(stops)} other stops")
+    # Hotels live in lodging.json, never stops.json: app versions before hotels read every stop as a place to eat.
+    # Any hotel an earlier run put in stops.json is taken back out.
+    spath = os.path.join(a.dir, 'stops.json')
+    stops = json.load(open(spath, encoding='utf-8'))
+    food = [x for x in stops if x.get('k') != 'hotel']
+    print(f"{meta['id']}: {len(hotels)} hotels within {LODGING_M} m (of {len(osm.get('elements', []))} lodging elements)")
     if a.dry_run:
         for h in hotels: print(' ', h)
         return
-    with open(path, 'w', encoding='utf-8') as f:
-        json.dump(stops + hotels, f, ensure_ascii=False, separators=(',', ':'))
+    if len(food) != len(stops):
+        with open(spath, 'w', encoding='utf-8') as f:
+            json.dump(food, f, ensure_ascii=False, separators=(',', ':'))
+    with open(os.path.join(a.dir, 'lodging.json'), 'w', encoding='utf-8') as f:
+        json.dump(hotels, f, ensure_ascii=False, separators=(',', ':'))
 
 
 if __name__ == '__main__':
