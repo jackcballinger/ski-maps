@@ -1325,5 +1325,71 @@
   "reader": "lumiplay",
   "map": "007b3623-778f-4bc0-8a3a-5f7dd582be32",
   "resort": "les-contamines-montjoie"
+ },
+ "pisteur/aletsch-arena": {
+  "reader": "report-connector",
+  "page": "https://www.aletscharena.ch/en/here-now/live/status-report/status-report-winter",
+  "area": "aletsch-arena",
+  "zone": "Europe/Zurich"
+ },
+ "pisteur/hochzillertal": {
+  "reader": "intermaps",
+  "map": "hochfuegen",
+  "host": "zillertal",
+  "area": "hochzillertal",
+  "aliases": {
+   "8er Jet Hochfügen": "8er Jet",
+   "Hirschbichllift I + II": "Hirschbichllift",
+   "Zirbenlift I + II": "Zirbenlift I"
+  }
+ },
+ "pisteur/nozawa-onsen": {
+  "reader": "nozawa",
+  "page": "https://en.nozawaski.com/the-mountain/moutain-info/slopes-lifts/",
+  "area": "nozawa-onsen",
+  "zone": "Asia/Tokyo",
+  "aliases": {
+   "Challenge Double": "チャレンジペア, Challenge Pair",
+   "Hikage Double": "日陰フォー, Hikage Four",
+   "Kandahar Double": "カンダハーペア, Kandahar Pair",
+   "Nagasaka Double": "長坂ゴンドラ連絡ペア, Nagasaka Gondola Link",
+   "Nagasaka Quad": "長坂フォー, Nagasaka Four",
+   "Paradise Quad": "パラダイスフォー, Paradise Four",
+   "Skyline Double": "スカイライン連絡ペア, Sky Line Link",
+   "Yamabiko No 2 Quad": "やまびこ第2フォー, Yamabiko Quad No.2"
+  }
+ },
+ "pisteur/geilo": {
+  "reader": "fnugg",
+  "resort": 4,
+  "area": "geilo",
+  "zone": "Europe/Oslo",
+  "aliases": {
+   "Arnetrekket": "Arnetrekkene",
+   "Slaattaheisen": "Slaattaheisene",
+   "Vestliaheisen ekspress": "Vestliheisen Express"
+  }
+ },
+ "pisteur/vemdalen": {
+  "reader": "skistar",
+  "pages": [
+   "https://www.skistar.com/en/ski-destinations/vemdalen/winter-in-vemdalen/weather-and-slopes/bjornrike/SimpleView/",
+   "https://www.skistar.com/en/ski-destinations/vemdalen/winter-in-vemdalen/weather-and-slopes/vemdalsskalet/SimpleView/",
+   "https://www.skistar.com/en/ski-destinations/vemdalen/winter-in-vemdalen/weather-and-slopes/klovsjo/SimpleView/"
+  ],
+  "area": "vemdalen",
+  "zone": "Europe/Stockholm",
+  "aliases": {
+   "Katrina": "Katrinaliften",
+   "Rastdalen": "Rastdalsliften"
+  }
+ },
+ "fr/saint-francois-longchamp": {
+  "reader": "lumiplan",
+  "station": "saint-francois-longchamp"
+ },
+ "fr/isola-2000": {
+  "reader": "lumiplan",
+  "station": "isola-2000"
  }
 }

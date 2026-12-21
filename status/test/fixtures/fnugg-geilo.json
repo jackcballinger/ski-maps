@@ -1,0 +1,30 @@
+{
+ "_source": {
+  "id": 4,
+  "name": "SkiGeilo - Geilo",
+  "lifts": {
+   "list": [
+    {
+     "name": "A-Halstensgårdheisen",
+     "status": "0",
+     "slope_difficulty": "uknown"
+    },
+    {
+     "name": "B-Fugleleiken",
+     "status": "0",
+     "slope_difficulty": "uknown"
+    },
+    {
+     "name": "D-Geiloheisen ekspress",
+     "status": "1",
+     "slope_difficulty": "uknown"
+    },
+    {
+     "name": "G-Slaatta skibånd",
+     "status": "1",
+     "slope_difficulty": "uknown"
+    }
+   ]
+  }
+ }
+}
