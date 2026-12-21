@@ -2518,5 +2518,95 @@
   },
   "regions": [],
   "outside": 44
+ },
+ "sugarbush": {
+  "name": "Sugarbush",
+  "top": {
+   "lat": 44.16055,
+   "lon": -72.92913,
+   "ele": 1236
+  },
+  "bottom": {
+   "lat": 44.17704,
+   "lon": -72.89954,
+   "ele": 460
+  },
+  "regions": [],
+  "outside": 36
+ },
+ "okemo": {
+  "name": "Okemo",
+  "top": {
+   "lat": 43.4036,
+   "lon": -72.7513,
+   "ele": 1008
+  },
+  "bottom": {
+   "lat": 43.4223,
+   "lon": -72.71829,
+   "ele": 350
+  },
+  "regions": [],
+  "outside": 42
+ },
+ "sunday-river": {
+  "name": "Sunday River",
+  "top": {
+   "lat": 44.4604,
+   "lon": -70.9055,
+   "ele": 952
+  },
+  "bottom": {
+   "lat": 44.46919,
+   "lon": -70.84695,
+   "ele": 245
+  },
+  "regions": [],
+  "outside": 40
+ },
+ "northstar": {
+  "name": "Northstar",
+  "top": {
+   "lat": 39.24142,
+   "lon": -120.13957,
+   "ele": 2624
+  },
+  "bottom": {
+   "lat": 39.27712,
+   "lon": -120.14739,
+   "ele": 1928
+  },
+  "regions": [],
+  "outside": 40
+ },
+ "stratton": {
+  "name": "Stratton",
+  "top": {
+   "lat": 43.09575,
+   "lon": -72.92103,
+   "ele": 1183
+  },
+  "bottom": {
+   "lat": 43.09713,
+   "lon": -72.89119,
+   "ele": 607
+  },
+  "regions": [],
+  "outside": 34
+ },
+ "mount-snow": {
+  "name": "Mount Snow",
+  "top": {
+   "lat": 42.95925,
+   "lon": -72.92276,
+   "ele": 1093
+  },
+  "bottom": {
+   "lat": 42.96737,
+   "lon": -72.89247,
+   "ele": 586
+  },
+  "regions": [],
+  "outside": 40
  }
 }
