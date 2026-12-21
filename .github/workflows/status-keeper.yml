@@ -1,0 +1,38 @@
+name: Lift status keeper
+
+# GitHub runs scheduled workflows late or not at all when it is busy (Lift status's quarter-hourly
+# schedule ran 3 times in 11 hours on 20–21 Dec). This keeps it on time: one long job starts Lift status
+# every 15 minutes, then starts its own next run before the 6-hour job limit. A workflow may start
+# another with the built-in token (workflow_dispatch is the exception to the rule that it can't), so no
+# personal token is needed. Free here because the repository is public.
+#
+# Start it once by hand (Actions → Lift status keeper → Run workflow). The hourly schedule restarts it if
+# the chain ever breaks; the concurrency group keeps it to one keeper.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 * * * *"
+
+permissions:
+  actions: write
+
+concurrency:
+  group: status-keeper
+  cancel-in-progress: false
+
+jobs:
+  keep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Start Lift status every 15 minutes, then hand over
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          for i in $(seq 1 22); do
+            gh workflow run status.yml --ref main || echo "::warning::could not start Lift status (round $i)"
+            sleep 900
+          done
+          gh workflow run status-keeper.yml --ref main
