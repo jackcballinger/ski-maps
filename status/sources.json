@@ -852,7 +852,11 @@
  },
  "liftie/winter-park": {
   "liftie": "winter-park",
-  "area": "winter-park"
+  "area": "winter-park",
+  "aliases": {
+   "Gondola": "The Gondola",
+   "Hi-Lonesome Express": "High Lonesome Express"
+  }
  },
  "liftie/sunvalley": {
   "liftie": "sunvalley",
@@ -864,7 +868,11 @@
  },
  "liftie/big-white": {
   "liftie": "big-white",
-  "area": "big-white"
+  "area": "big-white",
+  "aliases": {
+   "Snow Ghost Express 6 Pack": "Snow Ghost Express",
+   "Tube Park Lift": "Mega Snow Coaster Tube Ride"
+  }
  },
  "liftie/sun-peaks": {
   "liftie": "sun-peaks",
@@ -903,7 +911,38 @@
    "https://www.skistar.com/en/ski-destinations/salen/winter-in-salen/weather-slopes/hundfjallet/SimpleView/"
   ],
   "zone": "Europe/Stockholm",
-  "area": "salen"
+  "area": "salen",
+  "aliases": {
+   "Duvan 1": "Duvan",
+   "Duvan 2": "Duvan",
+   "Fasanen 1": "Fasanen",
+   "Fasanen 2": "Fasanen",
+   "Längen 1": "Längliftarna",
+   "Längen 2": "Längliftarna",
+   "Norrliften 1": "Norrliftarna",
+   "Norrliften 2": "Norrliftarna",
+   "Örnen 1": "Örnen",
+   "Örnen 2": "Örnen",
+   "Östliften 1": "Östliftarna",
+   "Östliften 2": "Östliftarna",
+   "Parliften 1": "Parliftarna",
+   "Parliften 2": "Parliftarna",
+   "Ravinliften 1": "Ravinliften",
+   "Ravinliften 2": "Ravinliften",
+   "Ripan 1": "Ripan",
+   "Ripan 2": "Ripan",
+   "Skidskoleliften 1": "Skidskoleliften",
+   "Skidskoleliften 2": "Skidskoleliften",
+   "Teknikliften 1": "Teknikliftarna",
+   "Teknikliften 2": "Teknikliftarna",
+   "Tjädern 1": "Tjädern",
+   "Tjädern 2": "Tjädern",
+   "Ugglan 1": "Ugglan",
+   "Ugglan 2": "Ugglan",
+   "Vråken 1": "Vråken",
+   "Vråken 2": "Vråken",
+   "Grytanliften": "Grytan"
+  }
  },
  "pisteur/hemsedal": {
   "reader": "skistar",
