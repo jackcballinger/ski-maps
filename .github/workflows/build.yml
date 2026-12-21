@@ -6,6 +6,7 @@ name: Build maps
 #
 #   By hand (Run workflow): "areas" lists the ids to build, separated by spaces. Empty builds the eight
 #   original areas, whose inputs are kept in inputs/. "all" builds every area in areas/ (slow).
+#   "continue" then starts runs for the next areas without a map, 10 at a time, largest first.
 #   On a push to main: the areas whose areas/<id>.json changed; and when tools/ or this file changed,
 #   the eight original areas as well. Other areas are rebuilt only when asked for by hand.
 #
@@ -23,12 +24,21 @@ on:
         description: Fetch elevation and OpenStreetMap data afresh
         type: boolean
         default: false
+      continue:
+        description: Afterwards, start another run for the next 10 areas that have no map yet (largest first), and so on
+        type: boolean
+        default: false
+      links:
+        description: With continue, how many more runs may follow this one
+        type: number
+        default: 20
   push:
     branches: [main]
     paths: ["areas/**", "tools/**", ".github/workflows/build.yml"]
 
 permissions:
   contents: write
+  actions: write   # for "continue", which starts the next run
 
 # One run at a time, the next waiting rather than cancelling the one under way: runs share the Overpass
 # servers and the release's index.json. (GitHub keeps only one waiting run per group: a third run started
@@ -128,3 +138,30 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add inputs
           git diff --cached --quiet || { git commit -q -m "Inputs fetched by the build" && git pull -q --rebase && git push; }
+
+      # "continue": the next 10 areas in areas/ that the release's index doesn't list yet, largest first. Areas this
+      # run tried and failed are left for a later pass, so a broken area can't stall the chain; "links" bounds it.
+      - name: Start the next run
+        if: always() && inputs.continue && inputs.links > 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TRIED: ${{ steps.which.outputs.areas }}
+          LINKS: ${{ inputs.links }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release download maps -p index.json -O /tmp/index-now.json
+          NEXT="$(python3 - <<'PY'
+          import glob, json, os
+          have = set(json.load(open('/tmp/index-now.json')))
+          tried = set(os.environ['TRIED'].split())
+          todo = []
+          for f in glob.glob('areas/*.json'):
+              a = json.load(open(f))
+              if a['id'] not in have and a['id'] not in tried: todo.append((-a['w'] * a['h'], a['id']))
+          print(' '.join(i for _, i in sorted(todo)[:10]))
+          PY
+          )"
+          if [ -z "$NEXT" ]; then echo "Every area has a map (or failed in this run)."; exit 0; fi
+          echo "Next: $NEXT"
+          gh workflow run build.yml --ref "${{ github.ref_name }}" -f areas="$NEXT" -f continue=true -f links=$((LINKS - 1))
