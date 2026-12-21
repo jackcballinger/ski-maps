@@ -6,13 +6,15 @@ start from, the places to stop, the relief picture and a small description of th
 - <area id> is a key of areas.json, which gives the area's name, box, sectors and live feeds.
 - --tiles is OpenSkiData cut into zoom-12 squares (frontend/public/skimap in kcluit/monkeysnow).
 - --dem holds SRTM .hgt tiles covering the box (N45E006.hgt ...), 1 or 3 arc-second.
-- --osm is an Overpass reply with the area's villages, places to eat and lifts' details (see build-area.yml).
+- --osm is an Overpass reply with the area's villages, places to eat, hotels and lifts' details (see build-area.yml).
 
 Run by .github/workflows/build-area.yml, which fetches the inputs; nothing here uses the network.
 """
 import argparse, collections, json, math, os, re, sys
 import numpy as np
 from PIL import Image
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from add_lodging import lodging_stops
 
 ap = argparse.ArgumentParser()
 ap.add_argument('area'); ap.add_argument('--tiles', required=True); ap.add_argument('--dem', required=True)
@@ -337,7 +339,10 @@ for el in osm:
     k = (name, round(c[0], 3), round(c[1], 3))
     if away <= 150 and k not in seen_stop:
         seen_stop.add(k); stops.append({'n': name, 'k': kind, 'lat': round(c[0], 5), 'lon': round(c[1], 5)})
-print('stops', len(stops))
+# Hotels and other places to stay, further out: people walk from their hotel to the first lift (see add_lodging.py).
+hotels = lodging_stops(osm, nout, (SOUTH, WEST, NORTH, EAST))
+stops += hotels
+print('stops', len(stops), 'of which hotels', len(hotels))
 
 # ---- the relief picture, laid out in Web Mercator like the map itself -------------------------
 def merc(lat): return math.log(math.tan(math.pi / 4 + math.radians(lat) / 2))
