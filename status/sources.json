@@ -1261,5 +1261,69 @@
   "aliases": {
    "Deer Triple Chair": "Deer Chair"
   }
+ },
+ "pisteur/kronplatz": {
+  "reader": "intermaps",
+  "map": "kronplatz",
+  "area": "kronplatz",
+  "zone": "Europe/Rome"
+ },
+ "pisteur/tre-cime": {
+  "reader": "intermaps",
+  "map": "drei_zinnen",
+  "area": "tre-cime",
+  "zone": "Europe/Rome"
+ },
+ "pisteur/feldberg": {
+  "reader": "intermaps",
+  "map": "feldberg",
+  "area": "feldberg",
+  "zone": "Europe/Berlin"
+ },
+ "pisteur/zillertal-arena": {
+  "reader": "intermaps",
+  "map": "zillertalarena",
+  "host": "zillertal",
+  "area": "zillertal-arena"
+ },
+ "pisteur/mayrhofen": {
+  "reader": "intermaps",
+  "map": "mayrhofen",
+  "host": "zillertal",
+  "area": "mayrhofen-hintertux"
+ },
+ "pisteur/hintertux": {
+  "reader": "intermaps",
+  "map": "hintertuxer_gletscher",
+  "host": "zillertal",
+  "area": "mayrhofen-hintertux"
+ },
+ "pisteur/cortina": {
+  "reader": "opendatahub",
+  "bbox": [
+   11.9685,
+   46.4587,
+   12.4218,
+   46.5932
+  ],
+  "area": "cortina"
+ },
+ "pisteur/laax": {
+  "reader": "infosnow",
+  "resorts": [
+   200
+  ],
+  "area": "laax",
+  "zone": "Europe/Zurich"
+ },
+ "fr/sept-laux": {
+  "reader": "lumiplay",
+  "map": "957de085-2374-467f-9e43-e201be02fc12",
+  "resort": "sept-laux"
+ },
+ "fr/les-contamines-montjoie": {
+  "reader": "lumiplay",
+  "map": "007b3623-778f-4bc0-8a3a-5f7dd582be32",
+  "resort": "les-contamines-montjoie"
  }
 }
