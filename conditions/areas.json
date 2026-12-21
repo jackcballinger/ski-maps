@@ -1050,6 +1050,51 @@
   "regions": [],
   "outside": 87
  },
+ "banff-sunshine": {
+  "name": "Banff Sunshine",
+  "top": {
+   "lat": 51.07385,
+   "lon": -115.75446,
+   "ele": 2684
+  },
+  "bottom": {
+   "lat": 51.11496,
+   "lon": -115.76361,
+   "ele": 1665
+  },
+  "regions": [],
+  "outside": 26
+ },
+ "lake-louise": {
+  "name": "Lake Louise",
+  "top": {
+   "lat": 51.46682,
+   "lon": -116.14072,
+   "ele": 2640
+  },
+  "bottom": {
+   "lat": 51.44182,
+   "lon": -116.16093,
+   "ele": 1651
+  },
+  "regions": [],
+  "outside": 26
+ },
+ "revelstoke": {
+  "name": "Revelstoke",
+  "top": {
+   "lat": 50.96295,
+   "lon": -118.10227,
+   "ele": 2225
+  },
+  "bottom": {
+   "lat": 50.95832,
+   "lon": -118.16318,
+   "ele": 535
+  },
+  "regions": [],
+  "outside": 13
+ },
  "beaver-creek": {
   "name": "Beaver Creek",
   "top": {
@@ -1503,5 +1548,645 @@
   },
   "regions": [],
   "outside": 36
+ },
+ "valfrejus": {
+  "name": "Valfréjus",
+  "top": {
+   "lat": 45.14448,
+   "lon": 6.67084,
+   "ele": 2713
+  },
+  "bottom": {
+   "lat": 45.17553,
+   "lon": 6.65541,
+   "ele": 1556
+  },
+  "regions": [
+   "FR-09",
+   "FR-11"
+  ],
+  "outside": 0
+ },
+ "orcieres-merlette": {
+  "name": "Orcières Merlette 1850",
+  "top": {
+   "lat": 44.73438,
+   "lon": 6.35187,
+   "ele": 2723
+  },
+  "bottom": {
+   "lat": 44.69768,
+   "lon": 6.32259,
+   "ele": 1830
+  },
+  "regions": [
+   "FR-19"
+  ],
+  "outside": 0
+ },
+ "superdevoluy": {
+  "name": "Le Dévoluy (SuperDévoluy & La Joue du Loup)",
+  "top": {
+   "lat": 44.6341,
+   "lon": 5.90831,
+   "ele": 2559
+  },
+  "bottom": {
+   "lat": 44.68654,
+   "lon": 5.89182,
+   "ele": 1459
+  },
+  "regions": [
+   "FR-18"
+  ],
+  "outside": 0
+ },
+ "foret-blanche": {
+  "name": "Forêt Blanche (Vars & Risoul)",
+  "top": {
+   "lat": 44.56904,
+   "lon": 6.64465,
+   "ele": 2717
+  },
+  "bottom": {
+   "lat": 44.59702,
+   "lon": 6.68868,
+   "ele": 1633
+  },
+  "regions": [
+   "FR-20"
+  ],
+  "outside": 0
+ },
+ "font-romeu": {
+  "name": "Font-Romeu Pyrénées 2000",
+  "top": {
+   "lat": 42.53553,
+   "lon": 2.0155,
+   "ele": 2214
+  },
+  "bottom": {
+   "lat": 42.54394,
+   "lon": 2.03954,
+   "ele": 1722
+  },
+  "regions": [
+   "FR-73"
+  ],
+  "outside": 0
+ },
+ "grand-bornand": {
+  "name": "Le Grand-Bornand",
+  "top": {
+   "lat": 45.9597,
+   "lon": 6.47607,
+   "ele": 2023
+  },
+  "bottom": {
+   "lat": 45.94474,
+   "lon": 6.43541,
+   "ele": 937
+  },
+  "regions": [
+   "FR-02"
+  ],
+  "outside": 0
+ },
+ "villard-de-lans": {
+  "name": "Villard-de-Lans & Corrençon",
+  "top": {
+   "lat": 45.00135,
+   "lon": 5.55314,
+   "ele": 2056
+  },
+  "bottom": {
+   "lat": 45.06632,
+   "lon": 5.55041,
+   "ele": 1002
+  },
+  "regions": [
+   "FR-14"
+  ],
+  "outside": 0
+ },
+ "chamrousse": {
+  "name": "Chamrousse",
+  "top": {
+   "lat": 45.1257,
+   "lon": 5.90389,
+   "ele": 2247
+  },
+  "bottom": {
+   "lat": 45.13982,
+   "lon": 5.88825,
+   "ele": 1413
+  },
+  "regions": [
+   "FR-08"
+  ],
+  "outside": 0
+ },
+ "les-7-laux": {
+  "name": "Les 7 Laux",
+  "top": {
+   "lat": 45.24458,
+   "lon": 6.03246,
+   "ele": 2370
+  },
+  "bottom": {
+   "lat": 45.25622,
+   "lon": 5.9954,
+   "ele": 1334
+  },
+  "regions": [
+   "FR-08"
+  ],
+  "outside": 0
+ },
+ "crans-montana": {
+  "name": "Crans-Montana",
+  "top": {
+   "lat": 46.37004,
+   "lon": 7.48892,
+   "ele": 2877
+  },
+  "bottom": {
+   "lat": 46.30858,
+   "lon": 7.46731,
+   "ele": 1509
+  },
+  "regions": [
+   "CH-4121"
+  ],
+  "outside": 0
+ },
+ "gstaad": {
+  "name": "Gstaad (Saanenmöser, Wispile, Eggli & Rougemont)",
+  "top": {
+   "lat": 46.45986,
+   "lon": 7.20466,
+   "ele": 2148
+  },
+  "bottom": {
+   "lat": 46.55103,
+   "lon": 7.37443,
+   "ele": 945
+  },
+  "regions": [
+   "CH-1112",
+   "CH-1222",
+   "CH-1224"
+  ],
+  "outside": 0
+ },
+ "andermatt-sedrun": {
+  "name": "Andermatt-Sedrun (SkiArena & Gemsstock)",
+  "top": {
+   "lat": 46.60231,
+   "lon": 8.6116,
+   "ele": 2932
+  },
+  "bottom": {
+   "lat": 46.63243,
+   "lon": 8.59183,
+   "ele": 1436
+  },
+  "regions": [
+   "CH-2223",
+   "CH-2224",
+   "CH-5211"
+  ],
+  "outside": 0
+ },
+ "flumserberg": {
+  "name": "Flumserberg",
+  "top": {
+   "lat": 47.06507,
+   "lon": 9.23317,
+   "ele": 2209
+  },
+  "bottom": {
+   "lat": 47.11329,
+   "lon": 9.25505,
+   "ele": 433
+  },
+  "regions": [
+   "CH-3223"
+  ],
+  "outside": 0
+ },
+ "villars-diablerets": {
+  "name": "Villars-Gryon-Les Diablerets",
+  "top": {
+   "lat": 46.32658,
+   "lon": 7.06178,
+   "ele": 2098
+  },
+  "bottom": {
+   "lat": 46.35337,
+   "lon": 7.1338,
+   "ele": 1131
+  },
+  "regions": [
+   "CH-1113",
+   "CH-1114"
+  ],
+  "outside": 0
+ },
+ "st-johann-tirol": {
+  "name": "St. Johann in Tirol",
+  "top": {
+   "lat": 47.47537,
+   "lon": 12.43057,
+   "ele": 1954
+  },
+  "bottom": {
+   "lat": 47.51524,
+   "lon": 12.42026,
+   "ele": 671
+  },
+  "regions": [
+   "AT-07-18"
+  ],
+  "outside": 0
+ },
+ "ski-juwel": {
+  "name": "Ski Juwel Alpbachtal Wildschönau",
+  "top": {
+   "lat": 47.3581,
+   "lon": 11.92403,
+   "ele": 2012
+  },
+  "bottom": {
+   "lat": 47.41454,
+   "lon": 11.8801,
+   "ele": 652
+  },
+  "regions": [
+   "AT-07-17-01"
+  ],
+  "outside": 0
+ },
+ "wildkogel": {
+  "name": "Wildkogel-Arena Neukirchen & Bramberg",
+  "top": {
+   "lat": 47.29507,
+   "lon": 12.26747,
+   "ele": 2124
+  },
+  "bottom": {
+   "lat": 47.27255,
+   "lon": 12.34061,
+   "ele": 829
+  },
+  "regions": [
+   "AT-05-15"
+  ],
+  "outside": 0
+ },
+ "nassfeld": {
+  "name": "Nassfeld",
+  "top": {
+   "lat": 46.56435,
+   "lon": 13.22675,
+   "ele": 1998
+  },
+  "bottom": {
+   "lat": 46.61093,
+   "lon": 13.27849,
+   "ele": 613
+  },
+  "regions": [
+   "AT-02-15-02"
+  ],
+  "outside": 3
+ },
+ "bad-kleinkirchheim": {
+  "name": "Bad Kleinkirchheim",
+  "top": {
+   "lat": 46.87021,
+   "lon": 13.81923,
+   "ele": 2118
+  },
+  "bottom": {
+   "lat": 46.81161,
+   "lon": 13.77273,
+   "ele": 1014
+  },
+  "regions": [
+   "AT-02-04-01",
+   "AT-02-04-02"
+  ],
+  "outside": 0
+ },
+ "hochoetz-kuehtai": {
+  "name": "Hochoetz-Kühtai",
+  "top": {
+   "lat": 47.23019,
+   "lon": 11.02761,
+   "ele": 2504
+  },
+  "bottom": {
+   "lat": 47.19987,
+   "lon": 10.90307,
+   "ele": 806
+  },
+  "regions": [
+   "AT-07-09",
+   "AT-07-14-02"
+  ],
+  "outside": 0
+ },
+ "axamer-lizum": {
+  "name": "Axamer Lizum & Mutterer Alm",
+  "top": {
+   "lat": 47.18318,
+   "lon": 11.28223,
+   "ele": 2332
+  },
+  "bottom": {
+   "lat": 47.23187,
+   "lon": 11.3146,
+   "ele": 891
+  },
+  "regions": [
+   "AT-07-14-04"
+  ],
+  "outside": 0
+ },
+ "hochkoenig": {
+  "name": "Hochkönig",
+  "top": {
+   "lat": 47.35724,
+   "lon": 12.91987,
+   "ele": 1888
+  },
+  "bottom": {
+   "lat": 47.40821,
+   "lon": 12.88767,
+   "ele": 781
+  },
+  "regions": [
+   "AT-05-13",
+   "AT-05-17"
+  ],
+  "outside": 0
+ },
+ "obertauern": {
+  "name": "Obertauern",
+  "top": {
+   "lat": 47.23927,
+   "lon": 13.54806,
+   "ele": 2293
+  },
+  "bottom": {
+   "lat": 47.24096,
+   "lon": 13.57217,
+   "ele": 1628
+  },
+  "regions": [
+   "AT-05-02",
+   "AT-05-04"
+  ],
+  "outside": 0
+ },
+ "kaunertal": {
+  "name": "Kaunertal Glacier",
+  "top": {
+   "lat": 46.84876,
+   "lon": 10.7022,
+   "ele": 3106
+  },
+  "bottom": {
+   "lat": 46.88667,
+   "lon": 10.71915,
+   "ele": 2179
+  },
+  "regions": [
+   "AT-07-19",
+   "IT-32-BZ-02-01"
+  ],
+  "outside": 0
+ },
+ "pitztal": {
+  "name": "Pitztal Glacier & Rifflsee",
+  "top": {
+   "lat": 46.91279,
+   "lon": 10.86247,
+   "ele": 3415
+  },
+  "bottom": {
+   "lat": 46.97078,
+   "lon": 10.8695,
+   "ele": 1673
+  },
+  "regions": [
+   "AT-07-20"
+  ],
+  "outside": 0
+ },
+ "planneralm": {
+  "name": "Planneralm",
+  "top": {
+   "lat": 47.39144,
+   "lon": 14.20295,
+   "ele": 1952
+  },
+  "bottom": {
+   "lat": 47.40585,
+   "lon": 14.20092,
+   "ele": 1593
+  },
+  "regions": [
+   "AT-06-05"
+  ],
+  "outside": 0
+ },
+ "garmisch-zugspitze": {
+  "name": "Garmisch-Classic & Zugspitze",
+  "top": {
+   "lat": 47.42132,
+   "lon": 10.98546,
+   "ele": 2939
+  },
+  "bottom": {
+   "lat": 47.4898,
+   "lon": 11.09639,
+   "ele": 708
+  },
+  "regions": [
+   "AT-07-03",
+   "DE-BY-30"
+  ],
+  "outside": 0
+ },
+ "feldberg": {
+  "name": "Feldberg",
+  "top": {
+   "lat": 47.86521,
+   "lon": 8.02504,
+   "ele": 1444
+  },
+  "bottom": {
+   "lat": 47.85608,
+   "lon": 8.00486,
+   "ele": 934
+  },
+  "regions": [],
+  "outside": 41
+ },
+ "carezza": {
+  "name": "Carezza",
+  "top": {
+   "lat": 46.44233,
+   "lon": 11.61202,
+   "ele": 2327
+  },
+  "bottom": {
+   "lat": 46.47078,
+   "lon": 11.56039,
+   "ele": 1124
+  },
+  "regions": [
+   "IT-32-BZ-18-02",
+   "IT-32-TN-09"
+  ],
+  "outside": 0
+ },
+ "pila": {
+  "name": "Pila",
+  "top": {
+   "lat": 45.65378,
+   "lon": 7.31177,
+   "ele": 2707
+  },
+  "bottom": {
+   "lat": 45.73192,
+   "lon": 7.31926,
+   "ele": 568
+  },
+  "regions": [
+   "IT-23-AO-02",
+   "IT-23-AO-04",
+   "IT-23-AO-12"
+  ],
+  "outside": 1
+ },
+ "madesimo": {
+  "name": "Madesimo & Campodolcino",
+  "top": {
+   "lat": 46.41602,
+   "lon": 9.37958,
+   "ele": 2237
+  },
+  "bottom": {
+   "lat": 46.41073,
+   "lon": 9.34875,
+   "ele": 1089
+  },
+  "regions": [
+   "IT-25-SO-01"
+  ],
+  "outside": 1
+ },
+ "tonale-ponte-di-legno": {
+  "name": "Pontedilegno-Tonale",
+  "top": {
+   "lat": 46.2201,
+   "lon": 10.58529,
+   "ele": 2987
+  },
+  "bottom": {
+   "lat": 46.24648,
+   "lon": 10.47284,
+   "ele": 1120
+  },
+  "regions": [
+   "IT-25-BS-01",
+   "IT-32-TN-19"
+  ],
+  "outside": 1
+ },
+ "mondole": {
+  "name": "Mondolè Ski (Prato Nevoso, Artesina & Frabosa)",
+  "top": {
+   "lat": 44.23115,
+   "lon": 7.73341,
+   "ele": 2085
+  },
+  "bottom": {
+   "lat": 44.26856,
+   "lon": 7.73746,
+   "ele": 791
+  },
+  "regions": [
+   "IT-21-CN-01"
+  ],
+  "outside": 0
+ },
+ "jasna": {
+  "name": "Jasná Nízke Tatry",
+  "top": {
+   "lat": 48.9439,
+   "lon": 19.59007,
+   "ele": 2001
+  },
+  "bottom": {
+   "lat": 48.97932,
+   "lon": 19.59351,
+   "ele": 945
+  },
+  "regions": [],
+  "outside": 52
+ },
+ "bansko": {
+  "name": "Bansko",
+  "top": {
+   "lat": 41.75796,
+   "lon": 23.43485,
+   "ele": 2523
+  },
+  "bottom": {
+   "lat": 41.82702,
+   "lon": 23.47727,
+   "ele": 993
+  },
+  "regions": [],
+  "outside": 37
+ },
+ "kopaonik": {
+  "name": "Kopaonik",
+  "top": {
+   "lat": 43.2696,
+   "lon": 20.82584,
+   "ele": 1974
+  },
+  "bottom": {
+   "lat": 43.29283,
+   "lon": 20.87598,
+   "ele": 1087
+  },
+  "regions": [],
+  "outside": 54
+ },
+ "adelboden-lenk": {
+  "name": "Adelboden-Lenk",
+  "top": {
+   "lat": 46.43092,
+   "lon": 7.58045,
+   "ele": 2365
+  },
+  "bottom": {
+   "lat": 46.44203,
+   "lon": 7.45706,
+   "ele": 1074
+  },
+  "regions": [
+   "CH-1224",
+   "CH-1225",
+   "CH-1226",
+   "CH-1227"
+  ],
+  "outside": 0
  }
 }
