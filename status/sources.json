@@ -1137,6 +1137,131 @@
   "reader": "lumiplan",
   "station": "vaujany"
  },
+ "liftie/sugarbush": {
+  "liftie": "sugarbush",
+  "area": "sugarbush"
+ },
+ "liftie/okemo": {
+  "liftie": "okemo",
+  "area": "okemo",
+  "aliases": {
+   "Ski and Ride School Carpet": "Ski School Carpet"
+  }
+ },
+ "liftie/sunday-river": {
+  "liftie": "sunday-river",
+  "area": "sunday-river",
+  "aliases": {
+   "Aurora Peak Quad #12": "Aurora Peak Quad",
+   "Barker 6 #1": "Barker 6",
+   "Jordan 8 Lift #14": "Jordan 8",
+   "Jordan Mountain Double #13": "Jordan Mountain Double",
+   "Little White Cap Quad #11": "Little White Cap Quad",
+   "Lower Sundance Surface Lift #16": "Lower Sundance Surface Lift",
+   "Merrill Hill Triple #19": "Merrill Hill Triple",
+   "Middle Sundance Surface Lift #17": "Middle Sundance Surface Lift",
+   "North Peak Express #6": "North Peak Express",
+   "OZ Quad #15": "Oz Quad",
+   "South Ridge Express #2": "South Ridge Express",
+   "Upper Sundance Surface Lift #18": "Upper Sundance Surface Lift",
+   "White Heat Quad #10": "White Heat Quad"
+  }
+ },
+ "liftie/sugarloaf": {
+  "liftie": "sugarloaf",
+  "area": "sugarloaf",
+  "aliases": {
+   "#3 T-Bar/Bateau": "Bateau T-Bar"
+  }
+ },
+ "liftie/mtbachelor": {
+  "liftie": "mtbachelor",
+  "area": "mt-bachelor"
+ },
+ "liftie/crystal-mountain": {
+  "liftie": "crystal-mountain",
+  "area": "crystal-mountain"
+ },
+ "liftie/solitude": {
+  "liftie": "solitude",
+  "area": "solitude-brighton"
+ },
+ "liftie/brighton": {
+  "liftie": "brighton",
+  "area": "solitude-brighton"
+ },
+ "liftie/abasin": {
+  "liftie": "abasin",
+  "area": "arapahoe-basin"
+ },
+ "liftie/northstar": {
+  "liftie": "northstar",
+  "area": "northstar"
+ },
+ "liftie/kirkwood": {
+  "liftie": "kirkwood",
+  "area": "kirkwood"
+ },
+ "liftie/stratton": {
+  "liftie": "stratton",
+  "area": "stratton",
+  "aliases": {
+   "Gondola": "Summit Gondola",
+   "Tyro Tube": "Tryo Tube"
+  }
+ },
+ "liftie/mountsnow": {
+  "liftie": "mountsnow",
+  "area": "mount-snow",
+  "aliases": {
+   "Apollo": "Apollo #27",
+   "Bear Trap": "Beartrap #14",
+   "Bluebird Express": "Bluebird Express #17",
+   "Canyon Express": "Canyon Express #9",
+   "Challenger": "Challenger #18",
+   "Discovery Shuttle": "Discovery Shuttle #28",
+   "Gemini": "Gemini #25",
+   "Grand Summit Express": "Grand Summit Express #11",
+   "Nitro Express": "Nitro Express #2",
+   "Outpost": "Outpost #10",
+   "Seasons": "Seasons #16",
+   "Sunbrook Express": "Sunbrook Express #19",
+   "Sundance Express": "Sundance Express #7",
+   "Voyager": "Voyager #24"
+  }
+ },
+ "liftie/loon": {
+  "liftie": "loon",
+  "area": "loon"
+ },
+ "liftie/jay-peak": {
+  "liftie": "jay-peak",
+  "area": "jay-peak"
+ },
+ "liftie/red-mountain": {
+  "liftie": "red-mountain",
+  "area": "red-mountain",
+  "aliases": {
+   "Grey Quad": "Grey Mountain Chair",
+   "Red Double": "Red Chair",
+   "Topping Triple": "Topping Creek"
+  }
+ },
+ "pisteur/taos": {
+  "reader": "taos",
+  "page": "https://www.skitaos.com/lifts",
+  "zone": "America/Denver",
+  "area": "taos"
+ },
+ "pisteur/fernie": {
+  "reader": "rcr",
+  "api": "https://skifernie.com/wp-json/rcr/v1/lift-status",
+  "zone": "America/Edmonton",
+  "area": "fernie",
+  "aliases": {
+   "Deer Triple Chair": "Deer Chair"
+  }
+ },
  "pisteur/kronplatz": {
   "reader": "intermaps",
   "map": "kronplatz",
