@@ -2684,6 +2684,21 @@
   "regions": [],
   "outside": 40
  },
+ "kirkwood": {
+  "name": "Kirkwood",
+  "top": {
+   "lat": 38.66127,
+   "lon": -120.05768,
+   "ele": 2881
+  },
+  "bottom": {
+   "lat": 38.6888,
+   "lon": -120.07472,
+   "ele": 2379
+  },
+  "regions": [],
+  "outside": 26
+ },
  "stratton": {
   "name": "Stratton",
   "top": {
@@ -2818,5 +2833,224 @@
   },
   "regions": [],
   "outside": 52
+ },
+ "le-grand-domaine": {
+  "name": "Le Grand Domaine (Valmorel)",
+  "top": {
+   "lat": 45.44394,
+   "lon": 6.35859,
+   "ele": 2515
+  },
+  "bottom": {
+   "lat": 45.46882,
+   "lon": 6.45055,
+   "ele": 1220
+  },
+  "regions": [
+   "FR-10"
+  ],
+  "outside": 0
+ },
+ "hochzillertal": {
+  "name": "Hochzillertal-Hochfügen",
+  "top": {
+   "lat": 47.25707,
+   "lon": 11.80725,
+   "ele": 2366
+  },
+  "bottom": {
+   "lat": 47.28923,
+   "lon": 11.87286,
+   "ele": 553
+  },
+  "regions": [
+   "AT-07-16"
+  ],
+  "outside": 0
+ },
+ "isola-2000": {
+  "name": "Isola 2000",
+  "top": {
+   "lat": 44.17322,
+   "lon": 7.12454,
+   "ele": 2588
+  },
+  "bottom": {
+   "lat": 44.19308,
+   "lon": 7.1326,
+   "ele": 1830
+  },
+  "regions": [
+   "FR-23",
+   "IT-21-CN-03"
+  ],
+  "outside": 0
+ },
+ "les-orres": {
+  "name": "Les Orres",
+  "top": {
+   "lat": 44.46728,
+   "lon": 6.57913,
+   "ele": 2685
+  },
+  "bottom": {
+   "lat": 44.49721,
+   "lon": 6.55545,
+   "ele": 1555
+  },
+  "regions": [
+   "FR-20"
+  ],
+  "outside": 0
+ },
+ "zao-onsen": {
+  "name": "Zao Onsen",
+  "top": {
+   "lat": 38.15473,
+   "lon": 140.43118,
+   "ele": 1667
+  },
+  "bottom": {
+   "lat": 38.15758,
+   "lon": 140.38394,
+   "ele": 799
+  },
+  "regions": [],
+  "outside": 70
+ },
+ "nozawa-onsen": {
+  "name": "Nozawa Onsen",
+  "top": {
+   "lat": 36.89799,
+   "lon": 138.48616,
+   "ele": 1640
+  },
+  "bottom": {
+   "lat": 36.91534,
+   "lon": 138.44359,
+   "ele": 565
+  },
+  "regions": [],
+  "outside": 34
+ },
+ "shiga-kogen": {
+  "name": "Shiga Kogen",
+  "top": {
+   "lat": 36.67031,
+   "lon": 138.52503,
+   "ele": 2308
+  },
+  "bottom": {
+   "lat": 36.72187,
+   "lon": 138.49741,
+   "ele": 1332
+  },
+  "regions": [],
+  "outside": 100
+ },
+ "myoko": {
+  "name": "Myoko Kogen",
+  "top": {
+   "lat": 36.87658,
+   "lon": 138.1157,
+   "ele": 1854
+  },
+  "bottom": {
+   "lat": 36.89835,
+   "lon": 138.18265,
+   "ele": 692
+  },
+  "regions": [],
+  "outside": 74
+ },
+ "naeba": {
+  "name": "Mt. Naeba (Naeba & Kagura)",
+  "top": {
+   "lat": 36.85698,
+   "lon": 138.71435,
+   "ele": 1843
+  },
+  "bottom": {
+   "lat": 36.89312,
+   "lon": 138.775,
+   "ele": 630
+  },
+  "regions": [],
+  "outside": 66
+ },
+ "yongpyong": {
+  "name": "Yongpyong",
+  "top": {
+   "lat": 37.61191,
+   "lon": 128.67188,
+   "ele": 1438
+  },
+  "bottom": {
+   "lat": 37.64439,
+   "lon": 128.68063,
+   "ele": 759
+  },
+  "regions": [],
+  "outside": 30
+ },
+ "high1": {
+  "name": "High1",
+  "top": {
+   "lat": 37.179,
+   "lon": 128.83003,
+   "ele": 1375
+  },
+  "bottom": {
+   "lat": 37.20406,
+   "lon": 128.83898,
+   "ele": 717
+  },
+  "regions": [],
+  "outside": 18
+ },
+ "gudauri": {
+  "name": "Gudauri",
+  "top": {
+   "lat": 42.50898,
+   "lon": 44.50321,
+   "ele": 3237
+  },
+  "bottom": {
+   "lat": 42.55672,
+   "lon": 44.49752,
+   "ele": 1980
+  },
+  "regions": [],
+  "outside": 32
+ },
+ "geilo": {
+  "name": "Geilo",
+  "top": {
+   "lat": 60.55502,
+   "lon": 8.18453,
+   "ele": 1158
+  },
+  "bottom": {
+   "lat": 60.52137,
+   "lon": 8.19859,
+   "ele": 791
+  },
+  "regions": [],
+  "outside": 40
+ },
+ "vemdalen": {
+  "name": "Vemdalen",
+  "top": {
+   "lat": 62.41472,
+   "lon": 13.99152,
+   "ele": 930
+  },
+  "bottom": {
+   "lat": 62.50904,
+   "lon": 14.16899,
+   "ele": 468
+  },
+  "regions": [],
+  "outside": 90
  }
 }
