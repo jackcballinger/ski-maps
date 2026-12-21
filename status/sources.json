@@ -864,7 +864,10 @@
  },
  "liftie/crested-butte": {
   "liftie": "crested-butte",
-  "area": "crested-butte"
+  "area": "crested-butte",
+  "aliases": {
+   "High Lift T-Bar": "The High Lift"
+  }
  },
  "liftie/big-white": {
   "liftie": "big-white",
@@ -880,11 +883,21 @@
  },
  "liftie/thredbo": {
   "liftie": "thredbo",
-  "area": "thredbo"
+  "area": "thredbo",
+  "aliases": {
+   "Kosciuszko Chairlift (Scenic)": "Kosciusko",
+   "Kosciuszko Chairlift (MTB)": "Kosciusko",
+   "Merritts Gondola (Scenic)": "Merritts",
+   "Merritts Gondola (MTB)": "Merritts"
+  }
  },
  "liftie/perisher": {
   "liftie": "perisher",
-  "area": "perisher"
+  "area": "perisher",
+  "aliases": {
+   "Quad Express": "Perisher Quad Express Chair",
+   "Blue Cow T-Bar, Access to Blue Cow only": "Blue Cow T-Bar"
+  }
  },
  "liftie/falls-creek": {
   "liftie": "falls-creek",
